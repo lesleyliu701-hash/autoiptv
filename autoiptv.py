@@ -149,7 +149,7 @@ def update(cfg,out):
     tasks=[]
     for g,cap in zip(GROUPS,CAPS):
         lists=buckets[g]
-        lists.sort(key=lambda x:(not bool(PRIORITY.search(x[0]['name'])),order(x[0])))
+        lists.sort(key=lambda x:(not bool(PRIORITY.search(x[0]['name'])),order(x[0]['name'])))
         selected=[]
         for i in range(int(cfg.get('max_candidates_per_channel',4))):
             for rows in lists:
