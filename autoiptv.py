@@ -10,25 +10,56 @@ import threading
 ROOT = Path(__file__).resolve().parent
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 
-def channel(name):
-    n = re.sub(r'\s+', '', name.upper()).replace('中央电视台', 'CCTV').replace('央视', 'CCTV')
-    if '山东卫视' in n or n == 'SDTV': return '山东卫视'
-    m = re.search(r'CCTV[-_]?((?:[48]K)|(?:1[0-7]|[1-9])(?:\+|PLUS)?)(?!\d)', n)
-    if not m: return None
-    x = m.group(1).replace('PLUS', '+')
-    if '+' in x and x != '5+': return None
-    return 'CCTV-' + x
+GROUPS = ['央视频道','超高清频道','省级卫视','山东频道','国内地方台','港澳频道','英国频道','国际频道']
+CAPS = [65,45,70,65,90,35,45,75]
+PRIORITY = re.compile(r'BBC|Sky News|NHK|France.?24|DW|CGTN|Bloomberg|ABC News|Al Jazeera|CNA|Arirang|KBS|凤凰|鳳凰|山东|齐鲁|济南|青岛',re.I)
+FOREIGN = re.compile(r'BBC (News|World)|Sky News|NHK World|France.?24|DW(?:\b| Deutsch)|CGTN|Al Jazeera|ABC News|CNA\b|Arirang|KBS World|Bloomberg|Euronews|TRT World|UN Web TV|NASA|PBS News|GB News|TalkTV|SBS World',re.I)
+PROVINCES = {'Beijing':'北京','Hunan':'湖南','Zhejiang':'浙江','Jiangsu':'江苏','Shandong':'山东','Shanghai':'东方','Dragon':'东方','Guangdong':'广东','Shenzhen':'深圳','Anhui':'安徽','Tianjin':'天津','Henan':'河南','Hebei':'河北','Hubei':'湖北','Jiangxi':'江西','Sichuan':'四川','Chongqing':'重庆','Fujian':'福建','Liaoning':'辽宁','Guangxi':'广西','Guizhou':'贵州','Yunnan':'云南','Shaanxi':'陕西','Shanxi':'山西','Heilongjiang':'黑龙江','Jilin':'吉林','Hainan':'海南','Gansu':'甘肃','Ningxia':'宁夏','Qinghai':'青海','Xinjiang':'新疆','Tibet':'西藏','Inner Mongolia':'内蒙古'}
+
+def classify(name, attrs, region=''):
+    hint=attrs.get('group-title',''); ident=attrs.get('tvg-id','')
+    name=re.sub(r'\s*\((?:\d{3,4}[pi]|not 24/7|geo-blocked|[48]k)\)\s*$', '', name, flags=re.I).strip()
+    if not name or re.search(r'adult|xxx|porn|成人|色情|购物|shopping|teleshopping',name+' '+hint,re.I): return None
+    # Named, openly available international news/public-service channels only.
+    if region in ('英国频道','国际频道') and not FOREIGN.search(name): return None
+    n=re.sub(r'\s+','',name.upper()).replace('中央电视台','CCTV').replace('央视','CCTV')
+    m=re.search(r'CCTV[-_]?([48]K|(?:1[0-7]|[1-9])(?:\+|PLUS)?)(?!\d)',n)
+    uhd=re.search(r'4K|8K|UHD|超高清',name+' '+hint,re.I)
+    if m:
+        x=m.group(1).replace('PLUS','+')
+        if '+' in x and x!='5+': return None
+        name='CCTV-'+x
+        if x in ('4K','8K'): return name,'超高清频道'
+        if uhd: return name+' 4K','超高清频道'
+        return name,'央视频道'
+    for en,cn in PROVINCES.items():
+        if re.match(re.escape(en)+r'\s+(?:Satellite|TV Satellite)',name,re.I) or (en=='Dragon' and name.lower().startswith('dragon tv')):
+            name=cn+'卫视'+(' 4K' if uhd else ''); break
+    name=re.sub(r'[\x00-\x1f",]',' ',name).strip()[:100]
+    if uhd:
+        if not re.search(r'4K|8K|UHD|超高清',name,re.I): name+=' 4K'
+        return name,'超高清频道'
+    if region=='港澳频道' or re.search(r'\.(hk|mo)$',ident,re.I): return name,'港澳频道'
+    if region in ('英国频道','国际频道'): return name,region
+    if re.search(r'山东|齐鲁|济南|青岛|烟台|潍坊|淄博|威海|东营|德州|滨州|临沂|日照|济宁|泰安|聊城|菏泽|枣庄|SHANDONG|QILU|JINAN|QINGDAO',name,re.I): return name,'山东频道'
+    if re.search(r'卫视|衛視|satellite',name+' '+hint,re.I): return name,'省级卫视'
+    if region=='国内地方台' or re.search(r'[\u4e00-\u9fff]',name): return name,'国内地方台'
+    return (name,'国际频道') if FOREIGN.search(name) else None
+
+def group_of(name,row):
+    g=row.get('group') or (classify(name,{}) or (name,'国内地方台'))[1]
+    return g if g in GROUPS else '国内地方台'
 
 def order(n):
-    x = n.removeprefix('CCTV-')
-    return (int(x.rstrip('+')), bool('+' in x)) if x.rstrip('+').isdigit() else (99, {'4K':0,'8K':1,'山东卫视':2}.get(x,3))
+    x=n.removeprefix('CCTV-')
+    return (int(x.rstrip('+')),bool('+' in x),n) if x.rstrip('+').isdigit() else (99,False,n)
 
 def http_url(u):
     try:
         p = urlsplit(u); return p.scheme in ('http','https') and bool(p.hostname) and not p.username and not p.password and not any(c in u for c in '\r\n\x00')
     except ValueError: return False
 
-def parse_m3u(text):
+def parse_m3u(text, region=''):
     pending = None
     for line in text.splitlines():
         line = line.strip().lstrip('\ufeff')
@@ -36,17 +67,20 @@ def parse_m3u(text):
             # Split at the first comma outside quoted attributes.
             parts = re.split(r',(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)', line, maxsplit=1)
             attrs = dict(ATTR.findall(parts[0])); name = parts[-1] if len(parts)>1 else ''
-            pending = {'name': channel(name) or channel(attrs.get('tvg-name','')) or channel(attrs.get('tvg-id','')), 'attrs':attrs}
+            c=classify(name,attrs,region)
+            pending={'name':c[0],'group':c[1],'attrs':attrs} if c else None
         elif line.startswith('#EXTVLCOPT:') and pending:
             k,_,v=line[11:].partition('=')
             if k in ('http-user-agent','http-referrer','http-referer'):
                 pending['attrs']['http-referer' if k != 'http-user-agent' else k]=v
         elif line and not line.startswith('#'):
             if pending and pending['name'] and http_url(line):
-                attrs=pending['attrs']; yield {'name':pending['name'],'url':line,'ua':attrs.get('http-user-agent',''),'referer':attrs.get('http-referer',attrs.get('http-referrer',''))}
+                attrs=pending['attrs']; yield {'name':pending['name'],'group':pending['group'],'url':line,'ua':attrs.get('http-user-agent',''),'referer':attrs.get('http-referer',attrs.get('http-referrer',''))}
             pending=None
 
 def load_source(src):
+    region=''
+    if isinstance(src,dict): region=src.get('group',''); src=src['url']
     if http_url(src):
         with urlopen(Request(src,headers={'User-Agent':'AutoIPTV/1.0'}),timeout=15) as r:
             if not http_url(r.geturl()): raise ValueError('invalid redirect')
@@ -55,7 +89,7 @@ def load_source(src):
     else:
         p=Path(src); p=p if p.is_absolute() else ROOT/p
         raw=p.read_bytes()
-    return list(parse_m3u(raw.decode('utf-8-sig',errors='replace')))
+    return list(parse_m3u(raw.decode('utf-8-sig',errors='replace'),region))
 
 def safe_header(s): return not any(c in s for c in '\r\n\x00')
 def probe(item, timeout):
@@ -72,6 +106,9 @@ def probe(item, timeout):
         if not streams or len(packets)<2: return None
         w=int(streams[0].get('width',0)); h=int(streams[0].get('height',0))
         if not w or not h: return None
+        if item.get('group')=='超高清频道':
+            minw,minh=(7680,4320) if '8K' in item['name'].upper() else (3840,2160)
+            if w<minw or h<minh: return None
         return dict(item,width=w,height=h,seconds=round(time.monotonic()-start,2),checked=datetime.now(timezone.utc).isoformat(),stale=False)
     except (OSError,ValueError,subprocess.TimeoutExpired): return None
 
@@ -84,10 +121,10 @@ def read_state(path):
 
 def render(channels):
     lines=['#EXTM3U']
-    for name, rows in sorted(channels.items(),key=lambda x:order(x[0])):
+    for name, rows in sorted(channels.items(),key=lambda x:(GROUPS.index(group_of(x[0],x[1][0])),order(x[0]))):
         for i,r in enumerate(rows):
             label=name+('（待复核）' if r.get('stale') else '')+(f' 备用{i}' if i else '')
-            group='待复核' if r.get('stale') else ('备用线路' if i else ('山东频道' if name=='山东卫视' else '央视频道'))
+            group='待复核' if r.get('stale') else ('备用线路' if i else group_of(name,r))
             extra=''.join(f' {key}="{r.get(k,"").replace(chr(34),"")}"' for key,k in [('http-user-agent','ua'),('http-referer','referer')] if r.get(k))
             lines.extend([f'#EXTINF:-1 tvg-id="{name.replace("-", "")}" tvg-name="{name}" group-title="{group}"{extra},{label}',r['url']])
     return '\n'.join(lines)+'\n'
@@ -104,10 +141,22 @@ def update(cfg,out):
         for r in rows:
             if http_url(r['url']): candidates.setdefault(name,{}).setdefault((r['url'],r.get('ua',''),r.get('referer','')),r)
     # Previously working URLs first, then round of newly discovered candidates.
-    tasks=[]
+    buckets={g:[] for g in GROUPS}
     for name, rows in candidates.items():
-        known={r['url'] for r in old.get(name,[])}; vals=list(rows.values()); vals.sort(key=lambda r:r['url'] not in known)
-        tasks.extend(vals[:int(cfg.get('max_candidates_per_channel',16))])
+        known={r['url'] for r in old.get(name,[])}; vals=list(rows.values())
+        vals.sort(key=lambda r:r['url'] not in known)
+        buckets[group_of(name,vals[0])].append(vals[:int(cfg.get('max_candidates_per_channel',4))])
+    tasks=[]
+    for g,cap in zip(GROUPS,CAPS):
+        lists=buckets[g]
+        lists.sort(key=lambda x:(not bool(PRIORITY.search(x[0]['name'])),order(x[0])))
+        selected=[]
+        for i in range(int(cfg.get('max_candidates_per_channel',4))):
+            for rows in lists:
+                if i<len(rows): selected.append(rows[i])
+                if len(selected)>=cap: break
+            if len(selected)>=cap: break
+        tasks.extend(selected)
     good={}; workers=max(1,min(12,int(cfg.get('workers',6))))
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
         for r in pool.map(lambda x:probe(x,int(cfg.get('timeout_seconds',15))),tasks):

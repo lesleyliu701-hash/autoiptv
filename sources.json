@@ -1,7 +1,32 @@
 {
-  "sources": ["https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"],
-  "workers": 6,
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "group": "国内地方台"
+    },
+    {
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "group": "国内地方台"
+    },
+    {
+      "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
+      "group": "港澳频道"
+    },
+    {
+      "url": "https://iptv-org.github.io/iptv/countries/mo.m3u",
+      "group": "港澳频道"
+    },
+    {
+      "url": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+      "group": "英国频道"
+    },
+    {
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+      "group": "国际频道"
+    }
+  ],
+  "workers": 12,
   "timeout_seconds": 15,
-  "max_candidates_per_channel": 16,
+  "max_candidates_per_channel": 4,
   "lines_per_channel": 3
 }
