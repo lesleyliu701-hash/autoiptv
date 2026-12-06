@@ -1,0 +1,99 @@
+{
+  "updated_utc": "2026-12-06T17:03:46.064686+00:00",
+  "tested": 21,
+  "working_channels": 7,
+  "source_errors": [],
+  "channels": {
+    "CCTV-9": [
+      {
+        "name": "CCTV-9",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV9",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "width": 1280,
+        "height": 720,
+        "seconds": 2.93,
+        "checked": "2026-12-06T17:03:36.082493+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-14": [
+      {
+        "name": "CCTV-14",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV14",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.57,
+        "checked": "2026-12-06T17:03:39.656522+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-3": [
+      {
+        "name": "CCTV-3",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV3",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "width": 1280,
+        "height": 720,
+        "seconds": 5.29,
+        "checked": "2026-12-06T17:03:31.344389+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-11": [
+      {
+        "name": "CCTV-11",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV11",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.97,
+        "checked": "2026-12-06T17:03:37.127065+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-8": [
+      {
+        "name": "CCTV-8",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV8",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.73,
+        "checked": "2026-12-06T17:03:35.397942+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-4": [
+      {
+        "name": "CCTV-4",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV4",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "width": 1280,
+        "height": 720,
+        "seconds": 5.62,
+        "checked": "2026-12-06T17:03:31.671871+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-6": [
+      {
+        "name": "CCTV-6",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV6",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.97,
+        "checked": "2026-12-06T17:03:33.291394+00:00",
+        "stale": false
+      }
+    ]
+  }
+}
