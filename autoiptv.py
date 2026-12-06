@@ -16,6 +16,14 @@ PRIORITY = re.compile(r'BBC|Sky News|NHK|France.?24|DW|CGTN|Bloomberg|ABC News|A
 FOREIGN = re.compile(r'BBC (News|World)|Sky News|NHK World|France.?24|DW(?:\b| Deutsch)|CGTN|Al Jazeera|ABC News|CNA\b|Arirang|KBS World|Bloomberg|Euronews|TRT World|UN Web TV|NASA|PBS News|GB News|TalkTV|SBS World',re.I)
 PROVINCES = {'Beijing':'北京','Hunan':'湖南','Zhejiang':'浙江','Jiangsu':'江苏','Shandong':'山东','Shanghai':'东方','Dragon':'东方','Guangdong':'广东','Shenzhen':'深圳','Anhui':'安徽','Tianjin':'天津','Henan':'河南','Hebei':'河北','Hubei':'湖北','Jiangxi':'江西','Sichuan':'四川','Chongqing':'重庆','Fujian':'福建','Liaoning':'辽宁','Guangxi':'广西','Guizhou':'贵州','Yunnan':'云南','Shaanxi':'陕西','Shanxi':'山西','Heilongjiang':'黑龙江','Jilin':'吉林','Hainan':'海南','Gansu':'甘肃','Ningxia':'宁夏','Qinghai':'青海','Xinjiang':'新疆','Tibet':'西藏','Inner Mongolia':'内蒙古'}
 
+# Public broadcaster CDN candidates; availability must be tested on the viewer's network.
+SD_CHANNELS = {'山东卫视':'sdtv','山东齐鲁':'qlpd','山东体育':'typd','山东新闻':'ggpd','山东生活':'shpd','山东综艺':'zypd','山东农科':'nkpd','山东文旅':'yspd','山东少儿':'sepd'}
+META_KEYS = ('tvg-id','tvg-name','tvg-logo','catchup','catchup-source','catchup-days','catchup-correction')
+
+def shandong_candidates():
+    for name, code in SD_CHANNELS.items():
+        yield {'name':name,'group':'山东频道','url':f'https://livealone302.iqilu.com/iqilu/{code}hjOF03kn.m3u8','ua':'','referer':'','local_candidate':True}
+
 def classify(name, attrs, region=''):
     hint=attrs.get('group-title',''); ident=attrs.get('tvg-id','')
     name=re.sub(r'\s*\((?:\d{3,4}[pi]|not 24/7|geo-blocked|[48]k)\)\s*$', '', name, flags=re.I).strip()
@@ -36,6 +44,10 @@ def classify(name, attrs, region=''):
         if re.match(re.escape(en)+r'\s+(?:Satellite|TV Satellite)',name,re.I) or (en=='Dragon' and name.lower().startswith('dragon tv')):
             name=cn+'卫视'+(' 4K' if uhd else ''); break
     name=re.sub(r'[\x00-\x1f",]',' ',name).strip()[:100]
+    if not uhd:
+        alias=re.sub(r'[\s\-·]+','',name).replace('频道','').replace('高清','').replace('休闲','')
+        if alias in SD_CHANNELS: return alias,'山东频道'
+        if alias=='齐鲁': return '山东齐鲁','山东频道'
     if uhd:
         if not re.search(r'4K|8K|UHD|超高清',name,re.I): name+=' 4K'
         return name,'超高清频道'
@@ -61,12 +73,15 @@ def http_url(u):
 
 def parse_m3u(text, region=''):
     pending = None
+    defaults = {}
     for line in text.splitlines():
         line = line.strip().lstrip('\ufeff')
-        if line.startswith('#EXTINF:'):
+        if line.startswith('#EXTM3U'):
+            defaults={k:v for k,v in ATTR.findall(line) if k.startswith('catchup')}
+        elif line.startswith('#EXTINF:'):
             # Split at the first comma outside quoted attributes.
             parts = re.split(r',(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)', line, maxsplit=1)
-            attrs = dict(ATTR.findall(parts[0])); name = parts[-1] if len(parts)>1 else ''
+            attrs = {**defaults, **dict(ATTR.findall(parts[0]))}; name = parts[-1] if len(parts)>1 else ''
             c=classify(name,attrs,region)
             pending={'name':c[0],'group':c[1],'attrs':attrs} if c else None
         elif line.startswith('#EXTVLCOPT:') and pending:
@@ -75,7 +90,7 @@ def parse_m3u(text, region=''):
                 pending['attrs']['http-referer' if k != 'http-user-agent' else k]=v
         elif line and not line.startswith('#'):
             if pending and pending['name'] and http_url(line):
-                attrs=pending['attrs']; yield {'name':pending['name'],'group':pending['group'],'url':line,'ua':attrs.get('http-user-agent',''),'referer':attrs.get('http-referer',attrs.get('http-referrer',''))}
+                attrs=pending['attrs']; yield {'name':pending['name'],'group':pending['group'],'url':line,'ua':attrs.get('http-user-agent',''),'referer':attrs.get('http-referer',attrs.get('http-referrer','')), 'meta':{k:attrs[k] for k in META_KEYS if k in attrs}}
             pending=None
 
 def load_source(src):
@@ -120,13 +135,17 @@ def read_state(path):
     except (OSError,ValueError): return {}
 
 def render(channels):
-    lines=['#EXTM3U']
+    lines=['#EXTM3U url-tvg="https://epg.aptv.app/pp.xml.gz"']
     for name, rows in sorted(channels.items(),key=lambda x:(GROUPS.index(group_of(x[0],x[1][0])),order(x[0]))):
         for i,r in enumerate(rows):
-            label=name+('（待复核）' if r.get('stale') else '')+(f' 备用{i}' if i else '')
-            group='待复核' if r.get('stale') else ('备用线路' if i else group_of(name,r))
+            label=name+('（本地待测）' if r.get('local_candidate') and r.get('stale') else '（待复核）' if r.get('stale') else '')+(f' 备用{i}' if i else '')
+            group=group_of(name,r) if r.get('local_candidate') and r.get('stale') else '待复核' if r.get('stale') else ('备用线路' if i else group_of(name,r))
             extra=''.join(f' {key}="{r.get(k,"").replace(chr(34),"")}"' for key,k in [('http-user-agent','ua'),('http-referer','referer')] if r.get(k))
-            lines.extend([f'#EXTINF:-1 tvg-id="{name.replace("-", "")}" tvg-name="{name}" group-title="{group}"{extra},{label}',r['url']])
+            meta=dict(r.get('meta',{}))
+            meta.setdefault('tvg-id',name.replace('-', ''))
+            meta.setdefault('tvg-name',name)
+            fields=''.join(f' {key}="{str(meta[key]).replace(chr(34), "")}"' for key in META_KEYS if key in meta and safe_header(str(meta[key])))
+            lines.extend([f'#EXTINF:-1{fields} group-title="{group}"{extra},{label}',r['url']])
     return '\n'.join(lines)+'\n'
 
 def update(cfg,out):
@@ -137,6 +156,8 @@ def update(cfg,out):
         try:
             for r in load_source(src): candidates.setdefault(r['name'],{})[(r['url'],r['ua'],r['referer'])]=r
         except Exception as e: errors.append(f'来源 {i+1}: {type(e).__name__}'); print(errors[-1],file=sys.stderr)
+    for r in shandong_candidates():
+        candidates.setdefault(r['name'],{})[(r['url'],r['ua'],r['referer'])]=r
     for name, rows in old.items():
         for r in rows:
             if http_url(r['url']): candidates.setdefault(name,{}).setdefault((r['url'],r.get('ua',''),r.get('referer','')),r)
@@ -144,7 +165,7 @@ def update(cfg,out):
     buckets={g:[] for g in GROUPS}
     for name, rows in candidates.items():
         known={r['url'] for r in old.get(name,[])}; vals=list(rows.values())
-        vals.sort(key=lambda r:r['url'] not in known)
+        vals.sort(key=lambda r:(not r.get('local_candidate',False),r['url'] not in known))
         buckets[group_of(name,vals[0])].append(vals[:int(cfg.get('max_candidates_per_channel',4))])
     tasks=[]
     for g,cap in zip(GROUPS,CAPS):
@@ -165,6 +186,10 @@ def update(cfg,out):
     for name in set(candidates)|set(old):
         rows=sorted(good.get(name,[]),key=lambda r:(-r['height'],-r['width'],r['seconds']))
         if rows: result[name]=rows[:limit]
+        elif name in SD_CHANNELS:
+            local=[dict(r,stale=True) for r in candidates.get(name,{}).values() if r.get('local_candidate')]
+            prior=[dict(r,stale=True) for r in old.get(name,[]) if r['url'] not in {a['url'] for a in local}]
+            if local or prior: result[name]=(local+prior)[:limit]
         elif old.get(name): result[name]=[dict(r,stale=True) for r in old[name][:limit]]
     status={'updated_utc':datetime.now(timezone.utc).isoformat(),'tested':len(tasks),'working_channels':len(good),'source_errors':errors,'channels':result}
     if result: atomic(out/'live.m3u',render(result))
