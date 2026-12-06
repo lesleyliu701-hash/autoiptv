@@ -1,303 +1,337 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+#EXTM3U url-tvg="https://epg.aptv.app/pp.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1.cn@SD" tvg-name="CCTV-1" tvg-logo="https://i.imgur.com/TpA3cUl.png" group-title="央视频道",CCTV-1
 http://74.91.26.218:82/live/cctv1hd.m3u8
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-1 备用1
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-1 备用1
 http://101.35.240.114:88/live.php?id=CCTV1
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+#EXTINF:-1 tvg-id="CCTV2.cn@SD" tvg-name="CCTV-2" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="央视频道",CCTV-2
 http://74.91.26.218:82/live/cctv2hd.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" group-title="央视频道",CCTV-3
+#EXTINF:-1 tvg-id="CCTV3.cn@SD" tvg-name="CCTV-3" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="央视频道",CCTV-3
 http://74.91.26.218:82/live/cctv3hd.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-3 备用1
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-3 备用1
 http://101.35.240.114:88/live.php?id=CCTV3
-#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-4
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-4
 http://101.35.240.114:88/live.php?id=CCTV4
-#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" group-title="央视频道" http-user-agent="iPhone",CCTV-5
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="央视频道" http-user-agent="iPhone",CCTV-5
 http://101.35.240.114:88/live.php?id=CCTV5
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV-5+" group-title="央视频道" http-user-agent="iPhone",CCTV-5+
+#EXTINF:-1 tvg-id="CCTV5PLUS" tvg-name="CCTV5+" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="央视频道" http-user-agent="iPhone",CCTV-5+
 http://101.35.240.114:88/live.php?id=CCTV5p
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" group-title="央视频道",CCTV-6
+#EXTINF:-1 tvg-id="CCTV6.cn@HD" tvg-name="CCTV-6" tvg-logo="https://i.imgur.com/rFiaef7.png" group-title="央视频道",CCTV-6
 http://69.30.245.50/live/cctv6.m3u8
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-6 备用1
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-6 备用1
 http://101.35.240.114:88/live.php?id=CCTV6
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" group-title="央视频道",CCTV-7
+#EXTINF:-1 tvg-id="CCTV7.cn@SD" tvg-name="CCTV-7" tvg-logo="https://i.imgur.com/CKcPMQC.png" group-title="央视频道",CCTV-7
 http://74.91.26.218:82/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-7 备用1
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-7 备用1
 http://101.35.240.114:88/live.php?id=CCTV7
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" group-title="央视频道",CCTV-8
+#EXTINF:-1 tvg-id="CCTV8.cn@SD" tvg-name="CCTV-8" tvg-logo="https://i.imgur.com/GyHaZ8X.png" group-title="央视频道",CCTV-8
 http://74.91.26.218:82/live/cctv8hd.m3u8
-#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-8 备用1
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-8 备用1
 http://101.35.240.114:88/live.php?id=CCTV8
-#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9" group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-9
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="央视频道" http-user-agent="AptvPlayer-UA",CCTV-9
 http://101.35.240.114:88/live.php?id=CCTV9
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" group-title="央视频道",CCTV-10
+#EXTINF:-1 tvg-id="CCTV10.cn@SD" tvg-name="CCTV-10" tvg-logo="https://i.imgur.com/sSSO7UD.png" group-title="央视频道",CCTV-10
 http://74.91.26.218:82/live/cctv10hd.m3u8
-#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-10 备用1
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-10 备用1
 http://101.35.240.114:88/live.php?id=CCTV10
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" group-title="央视频道",CCTV-11
+#EXTINF:-1 tvg-id="CCTV11.cn@SD" tvg-name="CCTV-11" tvg-logo="https://i.imgur.com/CjOWx7L.png" group-title="央视频道",CCTV-11
 http://74.91.26.218:82/live/cctv11hd.m3u8
-#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-11 备用1
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-11 备用1
 http://101.35.240.114:88/live.php?id=CCTV11
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" group-title="央视频道",CCTV-12
+#EXTINF:-1 tvg-id="CCTV12.cn@SD" tvg-name="CCTV-12" tvg-logo="https://i.imgur.com/3yTuiOM.png" group-title="央视频道",CCTV-12
 http://74.91.26.218:82/live/cctv12hd.m3u8
-#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-12 备用1
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-12 备用1
 http://101.35.240.114:88/live.php?id=CCTV12
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" group-title="央视频道",CCTV-13
+#EXTINF:-1 tvg-id="CCTV13.cn@SD" tvg-name="CCTV-13" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="央视频道",CCTV-13
 http://74.91.26.218:82/live/cctv13hd.m3u8
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-13 备用1
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-13 备用1
 http://101.35.240.114:88/live.php?id=CCTV13
-#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" group-title="备用线路",CCTV-13 备用2
+#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="备用线路",CCTV-13 备用2
 http://go.bkpcp.top/mg/cctv13
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" group-title="央视频道",CCTV-14
+#EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="央视频道",CCTV-14
 http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-14 备用1
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-14 备用1
 http://101.35.240.114:88/live.php?id=CCTV14
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" group-title="央视频道",CCTV-15
+#EXTINF:-1 tvg-id="CCTV15.cn@SD" tvg-name="CCTV-15" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="央视频道",CCTV-15
 http://74.91.26.218:82/live/cctv15hd.m3u8
-#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-15 备用1
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-15 备用1
 http://101.35.240.114:88/live.php?id=CCTV15
-#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17" group-title="央视频道",CCTV-17
+#EXTINF:-1 tvg-id="CCTV17.cn@HD" tvg-name="CCTV-17" tvg-logo="https://i.imgur.com/jSQURxS.png" group-title="央视频道",CCTV-17
 http://74.91.26.218:82/live/cctv17hd.m3u8
-#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-17 备用1
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-17 备用1
 http://101.35.240.114:88/live.php?id=CCTV17
-#EXTINF:-1 tvg-id="河北4K" tvg-name="河北4K" group-title="超高清频道",河北4K
+#EXTINF:-1 tvg-id="河北4K" tvg-name="河北4K" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="超高清频道",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
-#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" group-title="超高清频道" http-user-agent="aliplayer",浙江卫视4K
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="超高清频道" http-user-agent="aliplayer",浙江卫视4K
 http://101.35.240.114:88/live.php?id=浙江卫视4K
-#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" group-title="超高清频道" http-user-agent="AptvPlayer-UA",深圳卫视4K
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="超高清频道" http-user-agent="AptvPlayer-UA",深圳卫视4K
 http://101.35.240.114:88/live.php?id=深圳卫视4K
-#EXTINF:-1 tvg-id="苏州4K" tvg-name="苏州4K" group-title="超高清频道",苏州4K
+#EXTINF:-1 tvg-id="苏州4K" tvg-name="苏州4K" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="超高清频道",苏州4K
 https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",东方卫视
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",东方卫视
 http://101.35.240.114:88/live.php?id=东方卫视
-#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" group-title="省级卫视" http-user-agent="iPhone",五星体育
+#EXTINF:-1 tvg-id="五星体育" tvg-name="五星体育" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="iPhone",五星体育
 http://101.35.240.114:88/live.php?id=五星体育
-#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" group-title="省级卫视" http-user-agent="iPhone",凤凰中文
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="iPhone",凤凰中文
 http://101.35.240.114:88/phenix.php?id=fhzw
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="省级卫视",北京卫视
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="iPhone",凤凰资讯
+http://101.35.240.114:88/phenix.php?id=fhzx
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="iPhone",凤凰香港
+http://101.35.240.114:88/phenix.php?id=fhhk
+#EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-name="北京卫视" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="省级卫视",北京卫视
 http://go.bkpcp.top/mg/bjws
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",天津卫视
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",天津卫视
 http://101.35.240.114:88/live.php?id=天津卫视
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="省级卫视",广东卫视
+#EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-name="广东卫视" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="省级卫视",广东卫视
 https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="备用线路" http-user-agent="AptvPlayer-UA",广东卫视 备用1
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",广东卫视 备用1
 http://101.35.240.114:88/live.php?id=广东卫视
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",江苏卫视
 http://101.35.240.114:88/live.php?id=江苏卫视
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",江西卫视
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",江西卫视
 http://101.35.240.114:88/live.php?id=江西卫视
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",浙江卫视
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",浙江卫视
 http://101.35.240.114:88/live.php?id=浙江卫视
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",深圳卫视
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",深圳卫视
 http://101.35.240.114:88/live.php?id=深圳卫视
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",湖北卫视
 http://101.35.240.114:88/live.php?id=湖北卫视
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",西藏卫视
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",西藏卫视
 http://101.35.240.114:88/live.php?id=西藏卫视
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",贵州卫视
 http://101.35.240.114:88/live.php?id=贵州卫视
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",重庆卫视
 http://101.35.240.114:88/live.php?id=重庆卫视
-#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" group-title="省级卫视" http-user-agent="AptvPlayer-UA",重温经典
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" group-title="待复核" http-user-agent="AptvPlayer-UA",重温经典（待复核）
 http://101.35.240.114:88/live.php?id=重温经典
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="省级卫视" http-user-agent="AptvPlayer-UA",陕西卫视
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",陕西卫视
 http://101.35.240.114:88/live.php?id=陕西卫视
-#EXTINF:-1 tvg-id="ABN China" tvg-name="ABN China" group-title="国内地方台",ABN China
+#EXTINF:-1 tvg-id="山东体育" tvg-name="山东体育" group-title="山东频道",山东体育（本地待测）
+https://livealone302.iqilu.com/iqilu/typdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东农科" tvg-name="山东农科" group-title="山东频道",山东农科（本地待测）
+https://livealone302.iqilu.com/iqilu/nkpdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="山东频道",山东卫视（本地待测）
+https://livealone302.iqilu.com/iqilu/sdtvhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东少儿" tvg-name="山东少儿" group-title="山东频道",山东少儿（本地待测）
+https://livealone302.iqilu.com/iqilu/sepdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东文旅" tvg-name="山东文旅" group-title="山东频道",山东文旅（本地待测）
+https://livealone302.iqilu.com/iqilu/yspdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东新闻" tvg-name="山东新闻" group-title="山东频道",山东新闻（本地待测）
+https://livealone302.iqilu.com/iqilu/ggpdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东生活" tvg-name="山东生活" group-title="山东频道",山东生活（本地待测）
+https://livealone302.iqilu.com/iqilu/shpdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东综艺" tvg-name="山东综艺" group-title="山东频道",山东综艺（本地待测）
+https://livealone302.iqilu.com/iqilu/zypdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="山东齐鲁" tvg-name="山东齐鲁" group-title="山东频道",山东齐鲁（本地待测）
+https://livealone302.iqilu.com/iqilu/qlpdhjOF03kn.m3u8
+#EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN China" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="国内地方台",ABN China
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
-#EXTINF:-1 tvg-id="Ando TV" tvg-name="Ando TV" group-title="国内地方台",Ando TV
+#EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-name="Ando TV" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="国内地方台",Ando TV
 http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:-1 tvg-id="Angel TV Chinese" tvg-name="Angel TV Chinese" group-title="国内地方台",Angel TV Chinese
+#EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-name="Angel TV Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="国内地方台",Angel TV Chinese
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
-#EXTINF:-1 tvg-id="Baicheng TV [Geoblocked]" tvg-name="Baicheng TV [Geo-blocked]" group-title="国内地方台",Baicheng TV [Geo-blocked]
+#EXTINF:-1 tvg-id="AnhuiTV.cn@SD" tvg-name="Anhui TV" tvg-logo="https://i.imgur.com/gDn101f.png" group-title="国内地方台",Anhui TV
+https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
+#EXTINF:-1 tvg-id="BaichengTV.cn@SD" tvg-name="Baicheng TV [Geo-blocked]" tvg-logo="https://www.tvchinese.net/uploads/tv/baicheng.jpg" group-title="国内地方台",Baicheng TV [Geo-blocked]
 https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
-#EXTINF:-1 tvg-id="CCTV+ 2 (600p) [Not 24/7]" tvg-name="CCTV+ 2 (600p) [Not 24/7]" group-title="国内地方台",CCTV+ 2 (600p) [Not 24/7]
+#EXTINF:-1 tvg-id="CCTVPlus1.cn@SD" tvg-name="CCTV+ 1 (600p) [Not 24/7]" tvg-logo="https://i.imgur.com/U8d4Is6.png" group-title="国内地方台",CCTV+ 1 (600p) [Not 24/7]
+https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CCTVPlus2.cn@SD" tvg-name="CCTV+ 2 (600p) [Not 24/7]" tvg-logo="https://i.imgur.com/qSg862A.png" group-title="国内地方台",CCTV+ 2 (600p) [Not 24/7]
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CCTVBilliards" tvg-name="CCTV-Billiards" group-title="国内地方台",CCTV-Billiards
+#EXTINF:-1 tvg-id="CCTVBilliards.cn@HD" tvg-name="CCTV-Billiards" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="国内地方台",CCTV-Billiards
 http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVCulture of Quality SD" tvg-name="CCTV-Culture of Quality SD" group-title="国内地方台",CCTV-Culture of Quality SD
+#EXTINF:-1 tvg-id="CCTVCultureofQuality.cn@SD" tvg-name="CCTV-Culture of Quality SD" tvg-logo="https://i.imgur.com/Paig8gG.png" group-title="国内地方台",CCTV-Culture of Quality SD
 http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVGolf & Tennis" tvg-name="CCTV-Golf & Tennis" group-title="国内地方台",CCTV-Golf & Tennis
+#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV-Golf & Tennis" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="国内地方台",CCTV-Golf & Tennis
 http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVHealth" tvg-name="CCTV-Health" group-title="国内地方台",CCTV-Health
+#EXTINF:-1 tvg-id="CCTVHealth.cn@HD" tvg-name="CCTV-Health" tvg-logo="https://i.imgur.com/AzpRtCz.png" group-title="国内地方台",CCTV-Health
 http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVNostalgia Theater" tvg-name="CCTV-Nostalgia Theater" group-title="国内地方台",CCTV-Nostalgia Theater
+#EXTINF:-1 tvg-id="CCTVNostalgiaTheater.cn@HD" tvg-name="CCTV-Nostalgia Theater" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="国内地方台",CCTV-Nostalgia Theater
 http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVStorm Football" tvg-name="CCTV-Storm Football" group-title="国内地方台",CCTV-Storm Football
+#EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="国内地方台",CCTV-Storm Football
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVStorm Music" tvg-name="CCTV-Storm Music" group-title="国内地方台",CCTV-Storm Music
+#EXTINF:-1 tvg-id="CCTVStormMusic.cn@HD" tvg-name="CCTV-Storm Music" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="国内地方台",CCTV-Storm Music
 http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVStorm Theater" tvg-name="CCTV-Storm Theater" group-title="国内地方台",CCTV-Storm Theater
+#EXTINF:-1 tvg-id="CCTVStormTheater.cn@HD" tvg-name="CCTV-Storm Theater" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="国内地方台",CCTV-Storm Theater
 http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVThe First Theater" tvg-name="CCTV-The First Theater" group-title="国内地方台",CCTV-The First Theater
+#EXTINF:-1 tvg-id="CCTVTheFirstTheater.cn@HD" tvg-name="CCTV-The First Theater" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="国内地方台",CCTV-The First Theater
 http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVWeapon & Technology" tvg-name="CCTV-Weapon & Technology" group-title="国内地方台",CCTV-Weapon & Technology
+#EXTINF:-1 tvg-id="CCTVWeaponTechnology.cn@HD" tvg-name="CCTV-Weapon & Technology" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="国内地方台",CCTV-Weapon & Technology
 http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVWomen's Fashion SD" tvg-name="CCTV-Women's Fashion SD" group-title="国内地方台",CCTV-Women's Fashion SD
+#EXTINF:-1 tvg-id="CCTVWomensFashion.cn@SD" tvg-name="CCTV-Women's Fashion SD" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="国内地方台",CCTV-Women's Fashion SD
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CCTVWorld Geography SD" tvg-name="CCTV-World Geography SD" group-title="国内地方台",CCTV-World Geography SD
+#EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="国内地方台",CCTV-World Geography SD
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="国内地方台",CGTN纪录
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="国内地方台",CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-#EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" group-title="国内地方台",CGTN英语
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="国内地方台",CGTN英语
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-#EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN西语" group-title="国内地方台",CGTN西语
+#EXTINF:-1 tvg-id="CGTN西语" tvg-name="CGTN西语" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="国内地方台",CGTN西语
 https://0472.org/hls/cgtnx.m3u8
-#EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN阿语" group-title="国内地方台",CGTN阿语
+#EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN阿语" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="国内地方台",CGTN阿语
 https://0472.org/hls/cgtna.m3u8
-#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" group-title="国内地方台" http-user-agent="AptvPlayer-UA",CHC影迷电影
+#EXTINF:-1 tvg-id="CHC影迷电影" tvg-name="CHC影迷电影" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="国内地方台" http-user-agent="AptvPlayer-UA",CHC影迷电影
 http://101.35.240.114:88/live.php?id=CHC影迷电影
-#EXTINF:-1 tvg-id="Chifeng Comprehensive News Chanel" tvg-name="Chifeng Comprehensive News Chanel" group-title="国内地方台",Chifeng Comprehensive News Chanel
+#EXTINF:-1 tvg-id="ChifengComprehensiveNewsChanel.cn@SD" tvg-name="Chifeng Comprehensive News Chanel" tvg-logo="https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg" group-title="国内地方台",Chifeng Comprehensive News Chanel
 http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
-#EXTINF:-1 tvg-id="Chuxiong News Channel [Not 24/7]" tvg-name="Chuxiong News Channel [Not 24/7]" group-title="国内地方台",Chuxiong News Channel [Not 24/7]
+#EXTINF:-1 tvg-id="ChuxiongNewsChannel.cn@SD" tvg-name="Chuxiong News Channel [Not 24/7]" tvg-logo="https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg" group-title="国内地方台",Chuxiong News Channel [Not 24/7]
 http://hwapi.yntv.net/ew265l/848y54.m3u8
-#EXTINF:-1 tvg-id="Dongguan Comprehensive News Channel" tvg-name="Dongguan Comprehensive News Channel" group-title="国内地方台",Dongguan Comprehensive News Channel
+#EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-name="Dongguan Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/dgtv1.jpg" group-title="国内地方台",Dongguan Comprehensive News Channel
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
-#EXTINF:-1 tvg-id="Guangxi Variety & Travel Channel" tvg-name="Guangxi Variety & Travel Channel" group-title="国内地方台",Guangxi Variety & Travel Channel
+#EXTINF:-1 tvg-id="GuangxiVarietyTravelChannel.cn@SD" tvg-name="Guangxi Variety & Travel Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/gxzypd.jpg" group-title="国内地方台",Guangxi Variety & Travel Channel
 http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
-#EXTINF:-1 tvg-id="Guangzhou TV" tvg-name="Guangzhou TV" group-title="国内地方台",Guangzhou TV
+#EXTINF:-1 tvg-id="GuangzhouTV.cn@SD" tvg-name="Guangzhou TV" tvg-logo="https://i.imgur.com/ff3KQXp.png" group-title="国内地方台",Guangzhou TV
 https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-#EXTINF:-1 tvg-id="Harbin Comprehensive News Channel" tvg-name="Harbin Comprehensive News Channel" group-title="国内地方台",Harbin Comprehensive News Channel
+#EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD" tvg-name="Harbin Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="国内地方台",Harbin Comprehensive News Channel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-#EXTINF:-1 tvg-id="Harbin Movie Channel" tvg-name="Harbin Movie Channel" group-title="国内地方台",Harbin Movie Channel
+#EXTINF:-1 tvg-id="HarbinMovieChannel.cn@SD" tvg-name="Harbin Movie Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/haerbin.jpg" group-title="国内地方台",Harbin Movie Channel
 https://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:-1 tvg-id="Hebei TV" tvg-name="Hebei TV" group-title="国内地方台",Hebei TV
+#EXTINF:-1 tvg-id="HebeiTV.cn@SD" tvg-name="Hebei TV" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="国内地方台",Hebei TV
 https://event.pull.hebtv.com/live/live101.m3u8
-#EXTINF:-1 tvg-id="Hunan Economy Channel" tvg-name="Hunan Economy Channel" group-title="国内地方台",Hunan Economy Channel
+#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-name="Hunan Economy Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="国内地方台",Hunan Economy Channel
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-#EXTINF:-1 tvg-id="Hunan TV" tvg-name="Hunan TV" group-title="国内地方台",Hunan TV
+#EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-name="Hunan TV" tvg-logo="https://parco-zh.github.io/demo/HNWS.png" group-title="国内地方台",Hunan TV
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="Jingmen Comprehensive News Channel" tvg-name="Jingmen Comprehensive News Channel" group-title="国内地方台",Jingmen Comprehensive News Channel
+#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="国内地方台",Jingmen Comprehensive News Channel
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
-#EXTINF:-1 tvg-id="Kangba TV" tvg-name="Kangba TV" group-title="国内地方台",Kangba TV
+#EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="国内地方台",Kangba TV
 http://110.185.237.164:8888/hls/30/index.m3u8
-#EXTINF:-1 tvg-id="Lanzhou Comprehensive News Channel" tvg-name="Lanzhou Comprehensive News Channel" group-title="国内地方台",Lanzhou Comprehensive News Channel
+#EXTINF:-1 tvg-id="LanzhouComprehensiveNewsChannel.cn@SD" tvg-name="Lanzhou Comprehensive News Channel" tvg-logo="https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662" group-title="国内地方台",Lanzhou Comprehensive News Channel
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
-#EXTINF:-1 tvg-id="Lanzhou Culture & Tourism Channel" tvg-name="Lanzhou Culture & Tourism Channel" group-title="国内地方台",Lanzhou Culture & Tourism Channel
+#EXTINF:-1 tvg-id="LanzhouCultureTourismChannel.cn@SD" tvg-name="Lanzhou Culture & Tourism Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/lanzhou.jpg" group-title="国内地方台",Lanzhou Culture & Tourism Channel
 https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
-#EXTINF:-1 tvg-id="Nei Monggol TV" tvg-name="Nei Monggol TV" group-title="国内地方台" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",Nei Monggol TV
+#EXTINF:-1 tvg-id="NeiMonggolTV.cn@SD" tvg-name="Nei Monggol TV" tvg-logo="https://i.imgur.com/WeugJBE.png" group-title="国内地方台" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",Nei Monggol TV
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
-#EXTINF:-1 tvg-id="Pet Club TV" tvg-name="Pet Club TV" group-title="港澳频道",Pet Club TV
+#EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Pet Club TV" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="港澳频道",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RTHK TV 31 (1080p) [Geoblocked]" tvg-name="RTHK TV 31 (1080p) [Geo-blocked]" group-title="港澳频道",RTHK TV 31 (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31 (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="港澳频道",RTHK TV 31 (1080p) [Geo-blocked]
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 tvg-id="BBC News Pashto" tvg-name="BBC News Pashto" group-title="英国频道",BBC News Pashto
+#EXTINF:-1 tvg-id="BBCNewsPashto.uk@HD" tvg-name="BBC News Pashto" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png" group-title="英国频道",BBC News Pashto
 https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd
-#EXTINF:-1 tvg-id="Sky News Weather" tvg-name="Sky News Weather" group-title="英国频道",Sky News Weather
+#EXTINF:-1 tvg-id="SkyNewsWeather.uk@SD" tvg-name="Sky News Weather" tvg-logo="https://pbs.twimg.com/profile_images/1604994875459518464/lGt2wEqM_400x400.jpg" group-title="英国频道",Sky News Weather
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-id="TalkTV" tvg-name="TalkTV" group-title="英国频道",TalkTV
+#EXTINF:-1 tvg-id="TalkTV.uk@SD" tvg-name="TalkTV" tvg-logo="https://i.imgur.com/KxHWpQB.png" group-title="英国频道",TalkTV
 https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC News (Australia)" tvg-name="ABC News (Australia)" group-title="国际频道",ABC News (Australia)
+#EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-name="ABC News (Australia)" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="国际频道",ABC News (Australia)
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:-1 tvg-id="ABC News (India)" tvg-name="ABC News (India)" group-title="国际频道",ABC News (India)
+#EXTINF:-1 tvg-id="ABCNews.in@SD" tvg-name="ABC News (India)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png" group-title="国际频道",ABC News (India)
 https://stream.ottlive.co.in/abcnews/index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live" tvg-name="ABC News Live" group-title="国际频道",ABC News Live
+#EXTINF:-1 tvg-id="ABC News Live" tvg-name="ABC News Live" group-title="待复核",ABC News Live（待复核）
 https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 1" tvg-name="ABC News Live 1" group-title="国际频道",ABC News Live 1
+#EXTINF:-1 tvg-id="ABCNewsLive1.us@SD" tvg-name="ABC News Live 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 1
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 10" tvg-name="ABC News Live 10" group-title="国际频道",ABC News Live 10
+#EXTINF:-1 tvg-id="ABCNewsLive10.us@SD" tvg-name="ABC News Live 10" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 10
 https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 2" tvg-name="ABC News Live 2" group-title="国际频道",ABC News Live 2
+#EXTINF:-1 tvg-id="ABCNewsLive2.us@SD" tvg-name="ABC News Live 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 2
 https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 3" tvg-name="ABC News Live 3" group-title="国际频道",ABC News Live 3
+#EXTINF:-1 tvg-id="ABCNewsLive3.us@SD" tvg-name="ABC News Live 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 3
 https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 4" tvg-name="ABC News Live 4" group-title="国际频道",ABC News Live 4
+#EXTINF:-1 tvg-id="ABCNewsLive4.us@SD" tvg-name="ABC News Live 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 4
 https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 5" tvg-name="ABC News Live 5" group-title="国际频道",ABC News Live 5
+#EXTINF:-1 tvg-id="ABCNewsLive5.us@SD" tvg-name="ABC News Live 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 5
 https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 6" tvg-name="ABC News Live 6" group-title="国际频道",ABC News Live 6
+#EXTINF:-1 tvg-id="ABCNewsLive6.us@SD" tvg-name="ABC News Live 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 6
 https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 7" tvg-name="ABC News Live 7" group-title="国际频道",ABC News Live 7
+#EXTINF:-1 tvg-id="ABCNewsLive7.us@SD" tvg-name="ABC News Live 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 7
 https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 8" tvg-name="ABC News Live 8" group-title="国际频道",ABC News Live 8
+#EXTINF:-1 tvg-id="ABCNewsLive8.us@SD" tvg-name="ABC News Live 8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 8
 https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
-#EXTINF:-1 tvg-id="ABC News Live 9" tvg-name="ABC News Live 9" group-title="国际频道",ABC News Live 9
+#EXTINF:-1 tvg-id="ABCNewsLive9.us@SD" tvg-name="ABC News Live 9" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="国际频道",ABC News Live 9
 https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
-#EXTINF:-1 tvg-id="Al Jazeera" tvg-name="Al Jazeera" group-title="国际频道",Al Jazeera
+#EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="国际频道",Al Jazeera
 https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
-#EXTINF:-1 tvg-id="Al Jazeera 2" tvg-name="Al Jazeera 2" group-title="国际频道",Al Jazeera 2
+#EXTINF:-1 tvg-id="AlJazeera2.qa@HD" tvg-name="Al Jazeera 2" tvg-logo="https://i.imgur.com/miq8O1Q.png" group-title="国际频道",Al Jazeera 2
 https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
-#EXTINF:-1 tvg-id="Al Jazeera English" tvg-name="Al Jazeera English" group-title="国际频道",Al Jazeera English
+#EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-name="Al Jazeera English" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="国际频道",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
-#EXTINF:-1 tvg-id="Al Jazeera Mubasher" tvg-name="Al Jazeera Mubasher" group-title="国际频道",Al Jazeera Mubasher
+#EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-name="Al Jazeera Mubasher" tvg-logo="https://i.imgur.com/X80DQvF.png" group-title="国际频道",Al Jazeera Mubasher
 https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
-#EXTINF:-1 tvg-id="Al Jazeera Mubasher 24" tvg-name="Al Jazeera Mubasher 24" group-title="国际频道",Al Jazeera Mubasher 24
+#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24" tvg-logo="https://i.imgur.com/LMCcIZ2.png" group-title="国际频道",Al Jazeera Mubasher 24
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
-#EXTINF:-1 tvg-id="Al Jazeera Mubasher Broadcast 2" tvg-name="Al Jazeera Mubasher Broadcast 2" group-title="国际频道",Al Jazeera Mubasher Broadcast 2
+#EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2" tvg-logo="https://i.imgur.com/nJmi6G6.png" group-title="国际频道",Al Jazeera Mubasher Broadcast 2
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
-#EXTINF:-1 tvg-id="Arirang TV" tvg-name="Arirang TV" group-title="国际频道",Arirang TV
+#EXTINF:-1 tvg-id="ArirangTV.kr@SD" tvg-name="Arirang TV" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="国际频道",Arirang TV
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Arirang UN" tvg-name="Arirang UN" group-title="国际频道",Arirang UN
+#EXTINF:-1 tvg-id="ArirangUN.kr@SD" tvg-name="Arirang UN" tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="国际频道",Arirang UN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="BBC News North America" tvg-name="BBC News North America" group-title="国际频道",BBC News North America
+#EXTINF:-1 tvg-id="BBCNews.uk@NorthAmerica" tvg-name="BBC News North America" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="国际频道",BBC News North America
 http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
-#EXTINF:-1 tvg-id="BBC News South Asia" tvg-name="BBC News South Asia" group-title="国际频道",BBC News South Asia
+#EXTINF:-1 tvg-id="BBCNews.uk@SouthAsia" tvg-name="BBC News South Asia" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="国际频道",BBC News South Asia
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="国际频道",CGTN
+#EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="国际频道",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="CGTN Arabic" tvg-name="CGTN Arabic" group-title="国际频道",CGTN Arabic
+#EXTINF:-1 tvg-id="CGTNArabic.cn@SD" tvg-name="CGTN Arabic" tvg-logo="https://i.imgur.com/AkFFrS7.png" group-title="国际频道",CGTN Arabic
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTN French" tvg-name="CGTN French" group-title="国际频道",CGTN French
+#EXTINF:-1 tvg-id="CGTNFrench.cn@SD" tvg-name="CGTN French" tvg-logo="https://i.imgur.com/BwhledK.png" group-title="国际频道",CGTN French
 https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTN Russian" tvg-name="CGTN Russian" group-title="国际频道",CGTN Russian
+#EXTINF:-1 tvg-id="CGTNRussian.cn@SD" tvg-name="CGTN Russian" tvg-logo="https://i.imgur.com/nDWkCmL.png" group-title="国际频道",CGTN Russian
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTN Spanish" tvg-name="CGTN Spanish" group-title="国际频道",CGTN Spanish
+#EXTINF:-1 tvg-id="CGTNSpanish.cn@SD" tvg-name="CGTN Spanish" tvg-logo="https://i.imgur.com/Poz3xfi.png" group-title="国际频道",CGTN Spanish
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="CNA (Singapore) (1080p) [Geoblocked]" tvg-name="CNA (Singapore) (1080p) [Geo-blocked]" group-title="国际频道",CNA (Singapore) (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="CNA.sg@SD" tvg-name="CNA (Singapore) (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="国际频道",CNA (Singapore) (1080p) [Geo-blocked]
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
-#EXTINF:-1 tvg-id="DW Arabic" tvg-name="DW Arabic" group-title="国际频道",DW Arabic
+#EXTINF:-1 tvg-id="DW Arabic" tvg-name="DW Arabic" group-title="待复核",DW Arabic（待复核）
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
-#EXTINF:-1 tvg-id="DW Espanol" tvg-name="DW Espanol" group-title="国际频道",DW Espanol
+#EXTINF:-1 tvg-id="DW Espanol" tvg-name="DW Espanol" group-title="待复核",DW Espanol（待复核）
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 tvg-id="DW Russian" tvg-name="DW Russian" group-title="国际频道",DW Russian
+#EXTINF:-1 tvg-id="DW Russian" tvg-name="DW Russian" group-title="待复核",DW Russian（待复核）
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 tvg-id="Euronews" tvg-name="Euronews" group-title="国际频道",Euronews
+#EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-name="Euronews" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" group-title="国际频道",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
-#EXTINF:-1 tvg-id="Euronews Bulgaria" tvg-name="Euronews Bulgaria" group-title="国际频道" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",Euronews Bulgaria
+#EXTINF:-1 tvg-id="EuronewsBulgaria.bg@SD" tvg-name="Euronews Bulgaria" tvg-logo="https://i.imgur.com/RrQVoOg.png" group-title="国际频道" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",Euronews Bulgaria
 http://213.91.179.28:8000/play/a05e
-#EXTINF:-1 tvg-id="Euronews English HD" tvg-name="Euronews English HD" group-title="国际频道",Euronews English HD
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-name="Euronews English HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png" group-title="国际频道",Euronews English HD
 https://dash4.antik.sk/live/test_euronews/playlist.m3u8
-#EXTINF:-1 tvg-id="Euronews Georgia" tvg-name="Euronews Georgia" group-title="国际频道",Euronews Georgia
+#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-name="Euronews French" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews French
+https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="EuronewsGeorgia.ge@SD" tvg-name="Euronews Georgia" tvg-logo="https://i.imgur.com/VNJ4soR.png" group-title="国际频道",Euronews Georgia
 http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts
-#EXTINF:-1 tvg-id="Euronews Greek" tvg-name="Euronews Greek" group-title="国际频道",Euronews Greek
+#EXTINF:-1 tvg-id="EuronewsGerman.fr@SD" tvg-name="Euronews German" tvg-logo="https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png" group-title="国际频道",Euronews German
+https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8
+#EXTINF:-1 tvg-id="EuronewsGreek.fr@SD" tvg-name="Euronews Greek" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Greek
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
-#EXTINF:-1 tvg-id="Euronews Hungarian" tvg-name="Euronews Hungarian" group-title="国际频道",Euronews Hungarian
+#EXTINF:-1 tvg-id="EuronewsHungarian.fr@SD" tvg-name="Euronews Hungarian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Hungarian
 https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
-#EXTINF:-1 tvg-id="Euronews Italian" tvg-name="Euronews Italian" group-title="国际频道",Euronews Italian
+#EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" tvg-name="Euronews Italian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Italian
 https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="Euronews Romania" tvg-name="Euronews Romania" group-title="国际频道",Euronews Romania
+#EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" tvg-name="Euronews Portuguese" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Portuguese
+https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
+#EXTINF:-1 tvg-id="EuronewsRomania.ro@SD" tvg-name="Euronews Romania" tvg-logo="https://i.imgur.com/jUOVUXt.png" group-title="国际频道",Euronews Romania
 https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8
-#EXTINF:-1 tvg-id="Euronews Russian" tvg-name="Euronews Russian" group-title="国际频道",Euronews Russian
+#EXTINF:-1 tvg-id="EuronewsRussian.fr@SD" tvg-name="Euronews Russian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Russian
 https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Euronews Spanish" tvg-name="Euronews Spanish" group-title="国际频道",Euronews Spanish
+#EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD" tvg-name="Euronews Spanish" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Spanish
 https://iptv.bitred.cl/euronews/index.m3u8
-#EXTINF:-1 tvg-id="France 24 Arabic" tvg-name="France 24 Arabic" group-title="国际频道",France 24 Arabic
+#EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="国际频道",France 24 Arabic
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="France 24 Spanish" tvg-name="France 24 Spanish" group-title="国际频道",France 24 Spanish
+#EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 Spanish" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="国际频道",France 24 Spanish
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="NHK WorldJapan" tvg-name="NHK World-Japan" group-title="国际频道",NHK World-Japan
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World-Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" group-title="国际频道",NHK World-Japan
 https://cdn.pishow.tv/ott/live/455/master.m3u8
-#EXTINF:-1 tvg-id="Radio Uno Tacna" tvg-name="Radio Uno Tacna" group-title="国际频道",Radio Uno Tacna
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-name="NHK World-Japan HD" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" group-title="国际频道",NHK World-Japan HD
+https://freem3u.xyz/api/live/play.m3u8?vid=106
+#EXTINF:-1 tvg-id="RadioUnoTacna.pe@SD" tvg-name="Radio Uno Tacna" tvg-logo="https://i.imgur.com/PswowQP.png" group-title="国际频道",Radio Uno Tacna
 https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8
-#EXTINF:-1 tvg-id="SABC News (720p) [Geoblocked]" tvg-name="SABC News (720p) [Geo-blocked]" group-title="国际频道",SABC News (720p) [Geo-blocked]
+#EXTINF:-1 tvg-id="SABC News (720p) [Geoblocked]" tvg-name="SABC News (720p) [Geo-blocked]" group-title="待复核",SABC News (720p) [Geo-blocked]（待复核）
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
-#EXTINF:-1 tvg-id="Sky News" tvg-name="Sky News" group-title="国际频道",Sky News
+#EXTINF:-1 tvg-id="SkyNews.ie@SD" tvg-name="Sky News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="国际频道",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
-#EXTINF:-1 tvg-id="Sky News Arabia" tvg-name="Sky News Arabia" group-title="国际频道",Sky News Arabia
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae@HD" tvg-name="Sky News Arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="国际频道",Sky News Arabia
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 tvg-id="Sky News Arabia SD (1080p) [Not 24/7]" tvg-name="Sky News Arabia SD (1080p) [Not 24/7]" group-title="国际频道",Sky News Arabia SD (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="SkyNewsArabia.ae@SD" tvg-name="Sky News Arabia SD (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="国际频道",Sky News Arabia SD (1080p) [Not 24/7]
 https://stream.skynewsarabia.com/ott/ott.m3u8
-#EXTINF:-1 tvg-id="Sky News Arabia Vertical" tvg-name="Sky News Arabia Vertical" group-title="国际频道",Sky News Arabia Vertical
+#EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae@HD" tvg-name="Sky News Arabia Vertical" tvg-logo="https://i.imgur.com/FjtzQQs.png" group-title="国际频道",Sky News Arabia Vertical
 https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
-#EXTINF:-1 tvg-id="Sky News Arabia Vertical SD (1280p) [Not 24/7]" tvg-name="Sky News Arabia Vertical SD (1280p) [Not 24/7]" group-title="国际频道",Sky News Arabia Vertical SD (1280p) [Not 24/7]
+#EXTINF:-1 tvg-id="SkyNewsArabiaVertical.ae@SD" tvg-name="Sky News Arabia Vertical SD (1280p) [Not 24/7]" tvg-logo="https://i.imgur.com/FjtzQQs.png" group-title="国际频道",Sky News Arabia Vertical SD (1280p) [Not 24/7]
 https://stream.skynewsarabia.com/vertical/vertical.m3u8
-#EXTINF:-1 tvg-id="Sky News Extra 1" tvg-name="Sky News Extra 1" group-title="国际频道",Sky News Extra 1
+#EXTINF:-1 tvg-id="SkyNewsExtra1.au@SD" tvg-name="Sky News Extra 1" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="国际频道",Sky News Extra 1
 https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
-#EXTINF:-1 tvg-id="Sky News Extra 2 (540p) [Not 24/7]" tvg-name="Sky News Extra 2 (540p) [Not 24/7]" group-title="国际频道",Sky News Extra 2 (540p) [Not 24/7]
+#EXTINF:-1 tvg-id="SkyNewsExtra2.au@SD" tvg-name="Sky News Extra 2 (540p) [Not 24/7]" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="国际频道",Sky News Extra 2 (540p) [Not 24/7]
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
-#EXTINF:-1 tvg-id="Sky News Extra 3" tvg-name="Sky News Extra 3" group-title="国际频道",Sky News Extra 3
+#EXTINF:-1 tvg-id="SkyNewsExtra3.au@SD" tvg-name="Sky News Extra 3" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="国际频道",Sky News Extra 3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
-#EXTINF:-1 tvg-id="TRT World" tvg-name="TRT World" group-title="国际频道",TRT World
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="国际频道",TRT World
 https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
-#EXTINF:-1 tvg-id="TRT World HD" tvg-name="TRT World HD" group-title="国际频道",TRT World HD
+#EXTINF:-1 tvg-id="TRTWorld.tr@HD" tvg-name="TRT World HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="国际频道",TRT World HD
 https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="UN Web TV" tvg-name="UN Web TV" group-title="国际频道",UN Web TV
+#EXTINF:-1 tvg-id="UNWebTV.us@SD" tvg-name="UN Web TV" tvg-logo="https://i.imgur.com/UcAwBep.png" group-title="国际频道",UN Web TV
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
