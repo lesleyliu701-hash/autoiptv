@@ -1,0 +1,35 @@
+name: Refresh personal IPTV list
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: autoiptv-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Refresh playlist
+        run: |
+          set +e
+          python3 autoiptv.py
+          rc=$?
+          set -e
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then exit "$rc"; fi
+          if [ "$rc" -eq 2 ]; then echo '::warning::No currently verified channels'; fi
+      - name: Save results
+        run: |
+          git config user.name 'AutoIPTV Bot'
+          git config user.email 'autoiptv@users.noreply.github.com'
+          git add output/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh IPTV availability'
+            git push
+          fi
