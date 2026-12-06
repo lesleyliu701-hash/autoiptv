@@ -1,0 +1,7 @@
+{
+  "sources": ["https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"],
+  "workers": 6,
+  "timeout_seconds": 15,
+  "max_candidates_per_channel": 16,
+  "lines_per_channel": 3
+}
