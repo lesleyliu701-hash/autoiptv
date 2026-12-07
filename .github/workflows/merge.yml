@@ -1,4 +1,4 @@
-name: Merge IPTV playlists
+name: Curate IPTV playlists
 on:
   workflow_dispatch:
   schedule:
@@ -9,125 +9,169 @@ concurrency:
   group: autoiptv-refresh
   cancel-in-progress: false
 jobs:
-  merge:
+  curate:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Merge playlists
+      - name: Ensure FFmpeg
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Check live video and replay samples
         run: |
           python3 - <<'PYTHON'
-          import re
-          import sys
+          import re, json, subprocess, concurrent.futures, hashlib, time
+          from datetime import datetime, timedelta, timezone
           from pathlib import Path
           from urllib.request import Request, urlopen
-          from urllib.parse import urljoin, urlsplit
+          from urllib.parse import urlsplit, urljoin
 
           SOURCES = [
-              ('APTV', 'https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u', True, ''),
-              ('itvlist', 'https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u', True, ''),
-              ('山东地方台', 'https://raw.githubusercontent.com/plsy1/iqilu/main/iqilu-generic.m3u', False, '山东地方台'),
-              ('AutoIPTV', 'output/live.m3u', False, ''),
+           ('APTV','https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u'),
+           ('itvlist','https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u'),
+           ('山东动态','https://raw.githubusercontent.com/plsy1/iqilu/main/iqilu-generic.m3u'),
+           ('补充','output/live.m3u'),
           ]
           ATTR = re.compile(r'([\w-]+)="([^"]*)"')
+          SD = {'山东卫视':'山东卫视','山东齐鲁':'山东齐鲁','齐鲁':'山东齐鲁','山东体育':'山东体育休闲','山东体育休闲':'山东体育休闲','山东新闻':'山东新闻','山东生活':'山东生活','山东综艺':'山东综艺','山东农科':'山东农科','山东文旅':'山东文旅','山东少儿':'山东少儿'}
+          PROVINCES = '北京 天津 河北 山西 内蒙古 辽宁 吉林 黑龙江 东方 江苏 浙江 安徽 福建 江西 河南 湖北 湖南 广东 深圳 广西 海南 重庆 四川 贵州 云南 西藏 陕西 甘肃 青海 宁夏 新疆 东南 厦门'.split()
+          HK = {'翡翠台':'翡翠台','tvb翡翠台':'翡翠台','tvbjade':'翡翠台','jade':'翡翠台','明珠台':'明珠台','tvb明珠台':'明珠台','tvbpearl':'明珠台','pearl':'明珠台','凤凰中文':'凤凰中文','凤凰资讯':'凤凰资讯','无线新闻':'无线新闻','tvbnews':'无线新闻','港台电视31':'港台电视31','rthktv31':'港台电视31'}
+          FOREIGN = {'bbcnews':'BBC News','skynews':'Sky News','nhkworldjapan':'NHK World-Japan','nhkworld':'NHK World-Japan','dw':'DW','dwenglish':'DW','france24english':'France 24 English','france24':'France 24','euronewsenglish':'Euronews English','aljazeeraenglish':'Al Jazeera English','cgtn':'CGTN','cna':'CNA','trtworld':'TRT World','abcnewslive':'ABC News Live'}
 
-          def split_info(line):
-              quoted = False
-              for i, ch in enumerate(line):
-                  if ch == '"':
-                      quoted = not quoted
-                  elif ch == ',' and not quoted:
-                      return line[:i], line[i:]
-              raise ValueError('Invalid EXTINF')
+          def canonical(name):
+           n=name.strip().lower().translate(str.maketrans('翡翠臺鳳凰資訊齊魯體育衛視無線','翡翠台凤凰资讯齐鲁体育卫视无线'))
+           if re.search(r'4k|8k|uhd|超高清|待测|待复核|春晚|备用|geo.blocked|not 24/7',n): return None
+           n=re.sub(r'\([^)]*\)|\[[^]]*\]','',n)
+           n=re.sub(r'高清|标清|频道|1080[pi]?|720[pi]?|\s|[-_·]','',n)
+           m=re.fullmatch(r'cctv(1[0-7]|[1-9])(plus|\+)?(?:综合|财经|综艺|国际|体育|电影|军事|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|奥林匹克|农业农村)?',n)
+           if m and (not m[2] or m[1]=='5'): return ('央视频道','CCTV-'+m[1]+('+' if m[2] else ''))
+           if n in SD: return ('山东频道',SD[n])
+           if n in HK: return ('港澳频道',HK[n])
+           if n.endswith('台') and n[:-1] in HK: return ('港澳频道',HK[n[:-1]])
+           if n in FOREIGN: return ('国际频道',FOREIGN[n])
+           if n in [x+'卫视' for x in PROVINCES]: return ('省级卫视',n)
+           return None
 
-          def parse(text, base='', group=''):
-              lines = text.lstrip('\ufeff').splitlines()
-              if not lines or not lines[0].strip().startswith('#EXTM3U'):
-                  raise ValueError('Not an M3U playlist')
-              header = dict(ATTR.findall(lines[0]))
-              defaults = {k:v for k,v in header.items() if k.startswith('catchup') or k in ('tvg-shift','http-user-agent','http-referrer','http-referer')}
-              epg = [s.strip() for k in ('x-tvg-url','url-tvg','tvg-url') for s in header.get(k,'').split(',') if s.strip()]
-              rows = []
-              pending = []
-              for raw in lines[1:]:
-                  line = raw.strip()
-                  if line.startswith('#EXTINF:'):
-                      pending = [line]
-                  elif pending and line.startswith('#'):
-                      if not line.startswith(('#EXT-X-SUB-URL', '#EXT-X-APTV-TYPE')):
-                          pending.append(line)
-                  elif pending and line:
-                      info, name = split_info(pending[0])
-                      attrs = dict(ATTR.findall(info))
-                      additions = dict(defaults)
-                      if group and not attrs.get('group-title'):
-                          if 'group-title' not in attrs:
-                              additions['group-title'] = group
-                      for k,v in additions.items():
-                          if k not in attrs:
-                              info += f' {k}="{v}"'
-                      if re.search(r'adult|porn|成人|色情', name + ' ' + attrs.get('group-title',''), re.I):
-                          pending = []
-                          continue
-                      if base and not urlsplit(line).scheme:
-                          line = urljoin(base,line)
-                      if urlsplit(line).scheme:
-                          rows.append(tuple([info+name, *pending[1:], line]))
-                      pending = []
-              if not rows:
-                  raise ValueError('No channel entries')
-              return epg, rows
+          def parse(text, base, source):
+           lines=text.lstrip('\ufeff').splitlines(); assert lines and lines[0].startswith('#EXTM3U')
+           head=dict(ATTR.findall(lines[0])); epg=[u.strip() for k in ('x-tvg-url','url-tvg','tvg-url') for u in head.get(k,'').split(',') if u.strip().startswith('https://')]
+           defaults={k:v for k,v in head.items() if k.startswith('catchup') or k in ('tvg-shift','http-user-agent','http-referer','http-referrer')}
+           info=None; extra=[]
+           for line in lines[1:]:
+            line=line.strip()
+            if line.startswith('#EXTINF:'):
+             parts=re.split(r',(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)',line,maxsplit=1)
+             info=(parts[0],parts[1]) if len(parts)==2 else None; extra=[]
+            elif info and line.startswith('#'): extra.append(line)
+            elif info and line:
+             attr={**defaults,**dict(ATTR.findall(info[0]))}; name=info[1]
+             canon=canonical(name)
+             if not canon and not re.search(r'4k|8k|uhd|超高清|待测|待复核|春晚|备用|geo.blocked|not 24/7',name,re.I): canon=canonical(attr.get('tvg-name',''))
+             u=urljoin(base,line); p=urlsplit(u)
+             if canon and p.scheme in ('http','https') and p.hostname and not p.username and not p.password and '|' not in u:
+              for x in extra:
+               if x.startswith('#EXTVLCOPT:'):
+                k,_,v=x[len('#EXTVLCOPT:'):].partition('=')
+                if k in ('http-user-agent','http-referrer','http-referer'): attr[k]=v
+              yield dict(group=canon[0],name=canon[1],url=u,attrs=attr,extra=extra,source=source,epg=epg)
+             info=None; extra=[]
 
-          def load(source):
-              if source.startswith(('https://','http://')):
-                  with urlopen(Request(source, headers={'User-Agent':'AutoIPTV/4.0'}), timeout=30) as r:
-                      data = r.read(12_000_001)
-                      base = r.geturl()
-              else:
-                  data = Path(source).read_bytes()
-                  base = ''
-              if len(data)>12_000_000:
-                  raise ValueError('Playlist too large')
-              return data.decode('utf-8-sig'), base
+          def load(path):
+           if path.startswith('https://'):
+            with urlopen(Request(path,headers={'User-Agent':'AutoIPTV/5.0'}),timeout=25) as r:
+             data=r.read(12_000_001); base=r.geturl()
+           else: data=Path(path).read_bytes(); base=''
+           if len(data)>12_000_000: raise ValueError('too large')
+           return data.decode('utf-8-sig'),base
 
-          def merge(sources, output):
-              entries = {}
-              epgs = {}
-              for label, source, required, group in sources:
-                  try:
-                      data, base = load(source)
-                      epg, rows = parse(data, base, group)
-                      for row in rows:
-                          entries.setdefault(row, None)
-                      for url in epg:
-                          epgs.setdefault(url, None)
-                      print(f'{label}: {len(rows)} entries')
-                  except Exception as exc:
-                      print(f'{label}: {type(exc).__name__}', file=sys.stderr)
-                      if required:
-                          raise
-              if not entries:
-                  raise ValueError('No entries to publish')
-              header = '#EXTM3U'
-              if epgs:
-                  header += ' x-tvg-url="' + ','.join(epgs) + '"'
-              text = header+'\n'+'\n'.join('\n'.join(row) for row in entries)+'\n'
-              output.parent.mkdir(parents=True, exist_ok=True)
-              tmp = output.with_suffix('.tmp')
-              tmp.write_text(text, encoding='utf-8')
-              tmp.replace(output)
-              print(f'Merged: {len(entries)} distinct entries')
+          def frame(row,url):
+           a=row['attrs']; cmd=['ffmpeg','-nostdin','-hide_banner','-loglevel','info','-rw_timeout','6000000','-protocol_whitelist','http,https,tcp,tls,crypto']
+           for flag,val in [('-user_agent',a.get('http-user-agent')),('-referer',a.get('http-referer') or a.get('http-referrer'))]:
+            if val and not re.search(r'[\r\n\x00]',val): cmd.extend([flag,val])
+           cmd+=['-i',url,'-map','0:v:0','-an','-sn','-vf','scale=32:18,format=gray','-frames:v','1','-threads','1','-f','rawvideo','pipe:1']
+           try:
+            start=time.monotonic(); r=subprocess.run(cmd,capture_output=True,timeout=12)
+            if r.returncode or len(r.stdout)!=576: return None
+            video=next((x for x in r.stderr.decode(errors='replace').splitlines() if 'Stream #' in x and 'Video:' in x),'')
+            dim=re.search(r'\b(\d{3,5})x(\d{3,5})\b',video)
+            return (hashlib.sha256(r.stdout).hexdigest(),int(dim[2]) if dim else 0,time.monotonic()-start)
+           except (OSError,subprocess.TimeoutExpired): return None
 
-          if __name__ == '__main__':
-              merge(SOURCES, Path('output/merged.m3u'))
+          def replay_url(row,start):
+           a=row['attrs']; template=a.get('catchup-source','')
+           if a.get('catchup')!='append' or not template: return None
+           end=start+timedelta(minutes=3)
+           for k,d in [('b',start),('e',end)]:
+            template=template.replace('${('+k+')yyyyMMddHHmmss}',d.strftime('%Y%m%d%H%M%S'))
+           if '$' in template or '{' in template or '}' in template: return None
+           u=row['url']; p=urlsplit(u)
+           if not template.startswith(('?','&')): return None
+           if p.fragment: return None
+           if p.query and template.startswith('?'): template='&'+template[1:]
+           return u+template
+
+          def check(row):
+           live=frame(row,row['url'])
+           if not live: return None
+           now=datetime.now(timezone(timedelta(hours=8)))
+           a=replay_url(row,(now-timedelta(hours=2)).replace(minute=0,second=0,microsecond=0))
+           b=replay_url(row,(now-timedelta(hours=24)).replace(minute=0,second=0,microsecond=0))
+           replay=False
+           if a and b and a!=b:
+            x=frame(row,a); y=frame(row,b)
+            if x and y and x[0]!=y[0] and x[0]!=live[0]:
+             z=frame(row,a); replay=bool(z and z[0]==x[0])
+           return dict(row,live=True,replay=replay,height=live[1],latency=round(live[2],2))
+
+          def select(rows,checker=check):
+           buckets={}
+           for r in rows:
+            b=buckets.setdefault(r['name'],{}); a=r['attrs']; key=(r['url'],a.get('http-user-agent',''),a.get('http-referer',a.get('http-referrer','')),a.get('catchup-source',''))
+            b.setdefault(key,r)
+           tasks=[]
+           for b in buckets.values():
+            pool=list(b.values()); pool.sort(key=lambda r:(not bool(r['attrs'].get('catchup-source')),r['source']!='APTV'))
+            tasks+=pool[:4]
+           with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex: good=[x for x in ex.map(checker,tasks) if x]
+           best={}
+           for x in good:
+            def rank(r): return (not r['replay'],not 480<=r['height']<=1080,r['latency'])
+            if x['name'] not in best or rank(x)<rank(best[x['name']]): best[x['name']]=x
+           return best,len(tasks)
+
+          def render(best):
+           epg=list(dict.fromkeys(u for r in best.values() for u in r['epg']))
+           lines=['#EXTM3U'+(' x-tvg-url="'+','.join(epg)+'"' if epg else '')]
+           for r in sorted(best.values(),key=lambda x:(not x['replay'],x['group'],int(x['name'][5:].rstrip('+')) if re.fullmatch(r'CCTV-\d+\+?',x['name']) else 99,x['name'])):
+            a=dict(r['attrs']); a['group-title']=('回看抽测通过 · ' if r['replay'] else '仅直播 · ')+r['group']
+            if not r['replay']:
+             a={k:v for k,v in a.items() if not k.startswith('catchup')}; a['catchup']='none'
+            a.pop('response-time',None)
+            fields=' '.join(f'{k}="{v}"' for k,v in a.items() if not re.search(r'[\r\n\x00"]',v))
+            lines.extend([f'#EXTINF:-1 {fields},{r["name"]}',*r['extra'],r['url']])
+           return '\n'.join(lines)+'\n'
+
+          def main():
+           rows=[]; errors=[]
+           for label,path in SOURCES:
+            try:
+             data,base=load(path); current=list(parse(data,base,label)); rows+=current; print(label,len(current),flush=True)
+            except Exception as e: errors.append(label); print(label,type(e).__name__,flush=True)
+           if any(x in errors for x in ('APTV','itvlist')): raise SystemExit('Main source unavailable; keep previous curated list')
+           best,tested=select(rows)
+           if not best: raise SystemExit('No verified live channels; keep previous curated list')
+           out=Path('output'); out.mkdir(exist_ok=True)
+           for name,content in [('curated.m3u',render(best)),('curated-status.json',json.dumps({'updated':datetime.now(timezone.utc).isoformat(),'tested':tested,'live_channels':len(best),'replay_sample_pass':sum(x['replay'] for x in best.values()),'errors':errors,'channels':[{k:r[k] for k in ('name','group','source','height','replay','latency')} for r in best.values()]},ensure_ascii=False,indent=2))]:
+            p=out/name; tmp=p.with_suffix('.tmp'); tmp.write_text(content,encoding='utf-8'); tmp.replace(p)
+           print('Tested',tested,'live',len(best),'replay sample',sum(x['replay'] for x in best.values()))
+          if __name__=='__main__': main()
           PYTHON
-      - name: Publish merged playlist
+      - name: Publish curated playlist
         run: |
           git config user.name 'AutoIPTV Bot'
           git config user.email 'autoiptv@users.noreply.github.com'
-          git add output/merged.m3u
+          git add output/curated.m3u output/curated-status.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Refresh merged IPTV playlist'
+            git commit -m 'Refresh curated IPTV playlist'
             git pull --rebase origin main
             git push
           fi
