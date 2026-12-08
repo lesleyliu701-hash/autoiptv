@@ -1,558 +1,91 @@
 {
-  "updated_utc": "2026-12-08T07:50:49.911259+00:00",
+  "updated_utc": "2026-12-08T13:45:27.124747+00:00",
   "tested": 308,
-  "working_channels": 139,
+  "working_channels": 141,
   "source_errors": [],
   "channels": {
-    "Kangba TV": [
+    "CCTV-World Geography SD": [
       {
-        "name": "Kangba TV",
+        "name": "CCTV-World Geography SD",
         "group": "国内地方台",
-        "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "KangbaTV.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/kangbatv.jpg"
+          "tvg-id": "CCTVWorldGeography.cn@SD",
+          "tvg-logo": "https://i.imgur.com/V2ncOXi.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 3.62,
-        "checked": "2026-12-08T07:49:53.504827+00:00",
+        "seconds": 0.55,
+        "checked": "2026-12-08T13:44:10.907406+00:00",
         "stale": false
       }
     ],
-    "江西卫视": [
+    "山东齐鲁": [
       {
-        "name": "江西卫视",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=江西卫视",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "江西卫视",
-          "tvg-name": "江西卫视",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 3.18,
-        "checked": "2026-12-08T07:49:07.222013+00:00",
-        "stale": false
-      }
-    ],
-    "山东综艺": [
-      {
-        "name": "山东综艺",
+        "name": "山东齐鲁",
         "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/zypdhjOF03kn.m3u8",
+        "url": "https://livealone302.iqilu.com/iqilu/qlpdhjOF03kn.m3u8",
         "ua": "",
         "referer": "",
         "local_candidate": true,
         "stale": true
       }
     ],
-    "CNA International": [
+    "CGTN西语": [
       {
-        "name": "CNA International",
-        "group": "国际频道",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=112",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CNAInternational.sg@SD",
-          "tvg-logo": "https://i.imgur.com/xWglicB.png"
-        },
-        "width": 854,
-        "height": 480,
-        "seconds": 13.16,
-        "checked": "2026-12-07T19:56:21.486115+00:00",
-        "stale": true
-      }
-    ],
-    "北京卫视": [
-      {
-        "name": "北京卫视",
-        "group": "省级卫视",
-        "url": "http://go.bkpcp.top/mg/bjws",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "BeijingSatelliteTV.cn@HD",
-          "tvg-logo": "https://i.imgur.com/vsktAez.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 7.91,
-        "checked": "2026-12-08T01:46:02.748687+00:00",
-        "stale": true
-      }
-    ],
-    "CCTV-7": [
-      {
-        "name": "CCTV-7",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV7.cn@SD",
-          "tvg-logo": "https://i.imgur.com/CKcPMQC.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 0.39,
-        "checked": "2026-12-08T07:48:49.474040+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-7",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV7",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV7",
-          "tvg-name": "CCTV7",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.07,
-        "checked": "2026-12-08T07:48:48.818439+00:00",
-        "stale": false
-      }
-    ],
-    "CETV-3": [
-      {
-        "name": "CETV-3",
+        "name": "CGTN西语",
         "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+        "url": "https://0472.org/hls/cgtnx.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CETV3.cn@SD",
-          "tvg-logo": "https://i.imgur.com/nkXzRJ6.png"
-        },
-        "width": 720,
-        "height": 576,
-        "seconds": 0.44,
-        "checked": "2026-12-08T07:49:30.099779+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-8": [
-      {
-        "name": "CCTV-8",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV8.cn@SD",
-          "tvg-logo": "https://i.imgur.com/GyHaZ8X.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 2.31,
-        "checked": "2026-12-08T07:48:51.772286+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-8",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV8",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV8",
-          "tvg-name": "CCTV8",
+          "tvg-id": "CGTN西语",
+          "tvg-name": "CGTN西语",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.15,
-        "checked": "2026-12-08T07:48:48.895381+00:00",
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.59,
+        "checked": "2026-12-08T13:44:05.463513+00:00",
         "stale": false
       }
     ],
-    "Sky News Extra 2 (540p) [Not 24/7]": [
+    "CCTV-Storm Theater": [
       {
-        "name": "Sky News Extra 2 (540p) [Not 24/7]",
-        "group": "国际频道",
-        "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "SkyNewsExtra2.au@SD",
-          "tvg-logo": "https://i.imgur.com/ZsPb8nL.png"
-        },
-        "width": 1024,
-        "height": 576,
-        "seconds": 7.23,
-        "checked": "2026-12-08T07:50:33.426222+00:00",
-        "stale": false
-      }
-    ],
-    "SABC News (720p) [Geo-blocked]": [
-      {
-        "name": "SABC News (720p) [Geo-blocked]",
-        "group": "国际频道",
-        "url": "https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "SABCNews.za@SD",
-          "tvg-logo": "https://i.imgur.com/liLta8j.png"
-        },
-        "width": 426,
-        "height": 240,
-        "seconds": 11.38,
-        "checked": "2026-12-08T07:50:31.591684+00:00",
-        "stale": false
-      }
-    ],
-    "Jingmen Comprehensive News Channel": [
-      {
-        "name": "Jingmen Comprehensive News Channel",
+        "name": "CCTV-Storm Theater",
         "group": "国内地方台",
-        "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "JingmenComprehensiveNewsChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg"
+          "tvg-id": "CCTVStormTheater.cn@HD",
+          "tvg-logo": "https://i.imgur.com/rEttkKm.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 7.16,
-        "checked": "2026-12-08T07:49:56.060853+00:00",
+        "seconds": 0.55,
+        "checked": "2026-12-08T13:44:10.534322+00:00",
         "stale": false
       }
     ],
-    "重温经典": [
+    "Sky News Arabia": [
       {
-        "name": "重温经典",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=重温经典",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "重温经典",
-          "tvg-name": "重温经典",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 9.62,
-        "checked": "2026-12-08T07:49:17.433539+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-9": [
-      {
-        "name": "CCTV-9",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV9",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV9",
-          "tvg-name": "CCTV9",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.06,
-        "checked": "2026-12-08T07:48:48.815645+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-3": [
-      {
-        "name": "CCTV-3",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV3.cn@SD",
-          "tvg-logo": "https://i.imgur.com/iFlkIuw.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.5,
-        "checked": "2026-12-08T07:48:50.513331+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-3",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV3",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV3",
-          "tvg-name": "CCTV3",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.28,
-        "checked": "2026-12-08T07:48:49.015640+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-12": [
-      {
-        "name": "CCTV-12",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV12.cn@SD",
-          "tvg-logo": "https://i.imgur.com/3yTuiOM.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.5,
-        "checked": "2026-12-08T07:48:51.869346+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-12",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV12",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV12",
-          "tvg-name": "CCTV12",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 4.71,
-        "checked": "2026-12-08T07:48:48.937472+00:00",
-        "stale": false
-      }
-    ],
-    "凤凰资讯": [
-      {
-        "name": "凤凰资讯",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/phenix.php?id=fhzx",
-        "ua": "iPhone",
-        "referer": "",
-        "meta": {
-          "tvg-id": "凤凰资讯",
-          "tvg-name": "凤凰资讯",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 2.77,
-        "checked": "2026-12-08T07:48:57.810355+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews French": [
-      {
-        "name": "Euronews French",
+        "name": "Sky News Arabia",
         "group": "国际频道",
-        "url": "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8",
+        "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "EuronewsFrench.fr@SD",
-          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
+          "tvg-id": "SkyNewsArabia.ae@HD",
+          "tvg-logo": "https://i.imgur.com/SvjU4h6.png"
         },
-        "width": 428,
-        "height": 240,
-        "seconds": 6.71,
-        "checked": "2026-12-08T07:50:37.503776+00:00",
-        "stale": false
-      }
-    ],
-    "DW Russian": [
-      {
-        "name": "DW Russian",
-        "group": "国际频道",
-        "url": "https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "DW.de@Russian",
-          "tvg-logo": "https://i.imgur.com/8MRNFb9.png"
-        },
-        "width": 480,
-        "height": 270,
-        "seconds": 13.93,
-        "checked": "2026-12-08T01:47:26.073725+00:00",
-        "stale": true
-      }
-    ],
-    "Harbin Movie Channel": [
-      {
-        "name": "Harbin Movie Channel",
-        "group": "国内地方台",
-        "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "HarbinMovieChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg"
-        },
-        "width": 640,
-        "height": 480,
-        "seconds": 5.42,
-        "checked": "2026-12-08T07:49:45.118722+00:00",
-        "stale": false
-      }
-    ],
-    "山东生活": [
-      {
-        "name": "山东生活",
-        "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/shpdhjOF03kn.m3u8",
-        "ua": "",
-        "referer": "",
-        "local_candidate": true,
-        "stale": true
-      }
-    ],
-    "广东卫视": [
-      {
-        "name": "广东卫视",
-        "group": "省级卫视",
-        "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "GuangdongSatelliteTV.cn@SD",
-          "tvg-logo": "https://parco-zh.github.io/demo/guangdong.jpg"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 0.98,
-        "checked": "2026-12-08T07:49:11.040369+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Hungarian": [
-      {
-        "name": "Euronews Hungarian",
-        "group": "国际频道",
-        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsHungarian.fr@SD",
-          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
-        },
-        "width": 428,
-        "height": 240,
-        "seconds": 9.12,
-        "checked": "2026-12-08T07:50:42.151862+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 1": [
-      {
-        "name": "ABC News Live 1",
-        "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive1.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 3.9,
-        "checked": "2026-12-08T07:50:05.647118+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Italian": [
-      {
-        "name": "Euronews Italian",
-        "group": "国际频道",
-        "url": "https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsItalian.fr@SD",
-          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
-        },
-        "width": 428,
-        "height": 240,
-        "seconds": 7.73,
-        "checked": "2026-12-08T07:50:40.833182+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-Women's Fashion SD": [
-      {
-        "name": "CCTV-Women's Fashion SD",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVWomensFashion.cn@SD",
-          "tvg-logo": "https://i.imgur.com/FVbP0aP.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.48,
-        "checked": "2026-12-08T07:49:29.658556+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-Storm Football": [
-      {
-        "name": "CCTV-Storm Football",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVStormFootball.cn@HD",
-          "tvg-logo": "https://i.imgur.com/Fy6HkX0.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.47,
-        "checked": "2026-12-08T07:49:28.791448+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 5": [
-      {
-        "name": "ABC News Live 5",
-        "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive5.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.27,
-        "checked": "2026-12-08T07:50:06.941284+00:00",
+        "width": 416,
+        "height": 234,
+        "seconds": 4.28,
+        "checked": "2026-12-08T13:45:05.774521+00:00",
         "stale": false
       }
     ],
@@ -569,97 +102,9 @@
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 2.44,
-        "checked": "2026-12-08T07:50:37.546909+00:00",
+        "seconds": 2.68,
+        "checked": "2026-12-08T13:45:18.427401+00:00",
         "stale": false
-      }
-    ],
-    "CCTV-1": [
-      {
-        "name": "CCTV-1",
-        "group": "央视频道",
-        "url": "http://69.30.245.50/live/cctv1.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV1.cn@HD",
-          "tvg-logo": "https://i.imgur.com/TpA3cUl.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.27,
-        "checked": "2026-12-08T07:48:53.137946+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-1",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV1.cn@SD",
-          "tvg-logo": "https://i.imgur.com/TpA3cUl.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.3,
-        "checked": "2026-12-08T07:48:50.242153+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-1",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV1",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV1",
-          "tvg-name": "CCTV1",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.34,
-        "checked": "2026-12-08T07:48:49.079523+00:00",
-        "stale": false
-      }
-    ],
-    "CGTN Spanish": [
-      {
-        "name": "CGTN Spanish",
-        "group": "国际频道",
-        "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTNSpanish.cn@SD",
-          "tvg-logo": "https://i.imgur.com/Poz3xfi.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.39,
-        "checked": "2026-12-08T07:50:16.062597+00:00",
-        "stale": false
-      }
-    ],
-    "TalkTV": [
-      {
-        "name": "TalkTV",
-        "group": "英国频道",
-        "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "TalkTV.uk@SD",
-          "tvg-logo": "https://i.imgur.com/KxHWpQB.png"
-        },
-        "width": 960,
-        "height": 540,
-        "seconds": 3.53,
-        "checked": "2026-12-07T19:55:55.513511+00:00",
-        "stale": true
       }
     ],
     "ABC News Live 6": [
@@ -675,481 +120,44 @@
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 4.58,
-        "checked": "2026-12-08T07:50:10.224898+00:00",
+        "seconds": 6.03,
+        "checked": "2026-12-08T13:44:52.706080+00:00",
         "stale": false
       }
     ],
-    "Hunan Entertainment Channel": [
+    "France 24 Spanish": [
       {
-        "name": "Hunan Entertainment Channel",
+        "name": "France 24 Spanish",
+        "group": "国际频道",
+        "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "France24.fr@Spanish",
+          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.58,
+        "checked": "2026-12-08T13:44:59.013455+00:00",
+        "stale": false
+      }
+    ],
+    "CETV-3": [
+      {
+        "name": "CETV-3",
         "group": "国内地方台",
-        "url": "http://192.151.150.154/live/hnyl.m3u8",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "HunanEntertainmentChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg"
+          "tvg-id": "CETV3.cn@SD",
+          "tvg-logo": "https://i.imgur.com/nkXzRJ6.png"
         },
-        "width": 1280,
-        "height": 720,
-        "seconds": 0.44,
-        "checked": "2026-12-08T07:49:43.795410+00:00",
-        "stale": false
-      }
-    ],
-    "Bread TV": [
-      {
-        "name": "Bread TV",
-        "group": "国内地方台",
-        "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "BreadTV.cn@SD",
-          "tvg-logo": "https://bread-tv.com/uploads/allimg/241202/9_1836542371.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.07,
-        "checked": "2026-12-08T07:49:28.321277+00:00",
-        "stale": false
-      }
-    ],
-    "Nei Monggol TV": [
-      {
-        "name": "Nei Monggol TV",
-        "group": "国内地方台",
-        "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
-        "referer": "",
-        "meta": {
-          "tvg-id": "NeiMonggolTV.cn@SD",
-          "tvg-logo": "https://i.imgur.com/WeugJBE.png"
-        },
-        "width": 854,
-        "height": 480,
-        "seconds": 10.76,
-        "checked": "2026-12-06T19:22:46.380239+00:00",
-        "stale": true
-      }
-    ],
-    "Lanzhou Culture & Tourism Channel": [
-      {
-        "name": "Lanzhou Culture & Tourism Channel",
-        "group": "国内地方台",
-        "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "LanzhouCultureTourismChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/lanzhou.jpg"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 5.41,
-        "checked": "2026-12-08T07:49:55.679877+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-5": [
-      {
-        "name": "CCTV-5",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV5",
-        "ua": "iPhone",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV5",
-          "tvg-name": "CCTV5",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 6.18,
-        "checked": "2026-12-08T07:48:49.914480+00:00",
-        "stale": false
-      }
-    ],
-    "重庆卫视": [
-      {
-        "name": "重庆卫视",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=重庆卫视",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "重庆卫视",
-          "tvg-name": "重庆卫视",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.91,
-        "checked": "2026-12-08T07:49:08.658112+00:00",
-        "stale": false
-      }
-    ],
-    "江苏卫视": [
-      {
-        "name": "江苏卫视",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=江苏卫视",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "江苏卫视",
-          "tvg-name": "江苏卫视",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 4.29,
-        "checked": "2026-12-08T07:49:07.813772+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV+ 2 (600p) [Not 24/7]": [
-      {
-        "name": "CCTV+ 2 (600p) [Not 24/7]",
-        "group": "国内地方台",
-        "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVPlus2.cn@SD",
-          "tvg-logo": "https://i.imgur.com/qSg862A.png"
-        },
-        "width": 426,
-        "height": 240,
-        "seconds": 5.01,
-        "checked": "2026-12-08T07:49:29.732210+00:00",
-        "stale": false
-      }
-    ],
-    "山东新闻": [
-      {
-        "name": "山东新闻",
-        "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/ggpdhjOF03kn.m3u8",
-        "ua": "",
-        "referer": "",
-        "local_candidate": true,
-        "stale": true
-      }
-    ],
-    "山东体育": [
-      {
-        "name": "山东体育",
-        "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/typdhjOF03kn.m3u8",
-        "ua": "",
-        "referer": "",
-        "local_candidate": true,
-        "stale": true
-      }
-    ],
-    "Sky News Weather": [
-      {
-        "name": "Sky News Weather",
-        "group": "英国频道",
-        "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "SkyNewsWeather.uk@SD",
-          "tvg-logo": "https://pbs.twimg.com/profile_images/1604994875459518464/lGt2wEqM_400x400.jpg"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 6.13,
-        "checked": "2026-12-07T19:55:58.041150+00:00",
-        "stale": true
-      }
-    ],
-    "CCTV-14": [
-      {
-        "name": "CCTV-14",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV14.cn@HD",
-          "tvg-logo": "https://i.imgur.com/c5SXW7i.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.3,
-        "checked": "2026-12-08T07:48:52.542981+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-14",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV14",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV14",
-          "tvg-name": "CCTV14",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 3.15,
-        "checked": "2026-12-08T07:48:51.962956+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews": [
-      {
-        "name": "Euronews",
-        "group": "国际频道",
-        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "Euronews.pl@FAST",
-          "tvg-logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg"
-        },
-        "width": 428,
-        "height": 240,
-        "seconds": 9.75,
-        "checked": "2026-12-08T07:50:36.882131+00:00",
-        "stale": false
-      }
-    ],
-    "BBC News South Asia": [
-      {
-        "name": "BBC News South Asia",
-        "group": "国际频道",
-        "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "BBCNews.uk@SouthAsia",
-          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png"
-        },
-        "width": 544,
-        "height": 480,
-        "seconds": 8.12,
-        "checked": "2026-12-08T07:50:19.115832+00:00",
-        "stale": false
-      }
-    ],
-    "河北4K": [
-      {
-        "name": "河北4K",
-        "group": "超高清频道",
-        "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "河北4K",
-          "tvg-name": "河北4K",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 3840,
-        "height": 2160,
-        "seconds": 6.36,
-        "checked": "2026-12-08T07:48:59.515019+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-Culture of Quality SD": [
-      {
-        "name": "CCTV-Culture of Quality SD",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVCultureofQuality.cn@SD",
-          "tvg-logo": "https://i.imgur.com/Paig8gG.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.26,
-        "checked": "2026-12-08T07:49:26.633776+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews English": [
-      {
-        "name": "Euronews English",
-        "group": "国际频道",
-        "url": "https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsEnglish.fr@SD",
-          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 3.21,
-        "checked": "2026-12-08T01:47:26.547837+00:00",
-        "stale": true
-      }
-    ],
-    "NHK World-Japan HD": [
-      {
-        "name": "NHK World-Japan HD",
-        "group": "国际频道",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "NHKWorldJapan.jp@HD",
-          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png"
-        },
-        "width": 854,
-        "height": 480,
-        "seconds": 14.6,
-        "checked": "2026-12-07T08:06:29.892369+00:00",
-        "stale": true
-      }
-    ],
-    "Al Jazeera Mubasher Broadcast 2": [
-      {
-        "name": "Al Jazeera Mubasher Broadcast 2",
-        "group": "国际频道",
-        "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "AlJazeeraMubasherBroadcast2.qa@SD",
-          "tvg-logo": "https://i.imgur.com/nJmi6G6.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 10.76,
-        "checked": "2026-12-08T07:50:19.279611+00:00",
-        "stale": false
-      }
-    ],
-    "Arirang UN": [
-      {
-        "name": "Arirang UN",
-        "group": "国际频道",
-        "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ArirangUN.kr@SD",
-          "tvg-logo": "https://i.imgur.com/Jdy3WNm.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 5.22,
-        "checked": "2026-12-08T07:50:15.435628+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 2": [
-      {
-        "name": "ABC News Live 2",
-        "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive2.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.78,
-        "checked": "2026-12-08T07:50:06.530573+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Spanish": [
-      {
-        "name": "Euronews Spanish",
-        "group": "国际频道",
-        "url": "https://iptv.bitred.cl/euronews/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsSpanish.fr@SD",
-          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.84,
-        "checked": "2026-12-08T07:50:40.138424+00:00",
-        "stale": false
-      }
-    ],
-    "山东齐鲁": [
-      {
-        "name": "山东齐鲁",
-        "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/qlpdhjOF03kn.m3u8",
-        "ua": "",
-        "referer": "",
-        "local_candidate": true,
-        "stale": true
-      }
-    ],
-    "Euronews Russian": [
-      {
-        "name": "Euronews Russian",
-        "group": "国际频道",
-        "url": "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsRussian.fr@SD",
-          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 7.08,
-        "checked": "2026-12-08T07:50:40.511818+00:00",
-        "stale": false
-      }
-    ],
-    "CGTN French": [
-      {
-        "name": "CGTN French",
-        "group": "国际频道",
-        "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTNFrench.cn@SD",
-          "tvg-logo": "https://i.imgur.com/BwhledK.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.51,
-        "checked": "2026-12-08T07:50:15.718569+00:00",
-        "stale": false
-      }
-    ],
-    "Chifeng Comprehensive News Chanel": [
-      {
-        "name": "Chifeng Comprehensive News Chanel",
-        "group": "国内地方台",
-        "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ChifengComprehensiveNewsChanel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 2.88,
-        "checked": "2026-12-08T07:49:35.706014+00:00",
+        "width": 720,
+        "height": 576,
+        "seconds": 0.55,
+        "checked": "2026-12-08T13:44:11.086470+00:00",
         "stale": false
       }
     ],
@@ -1168,64 +176,24 @@
         "height": 270,
         "seconds": 7.08,
         "checked": "2026-12-08T07:50:23.337879+00:00",
-        "stale": false
+        "stale": true
       }
     ],
-    "湖北卫视": [
+    "CNA (Singapore) (1080p) [Geo-blocked]": [
       {
-        "name": "湖北卫视",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=湖北卫视",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "湖北卫视",
-          "tvg-name": "湖北卫视",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 3.53,
-        "checked": "2026-12-08T07:49:10.059545+00:00",
-        "stale": false
-      }
-    ],
-    "Sky News Arabia Vertical SD (1280p) [Not 24/7]": [
-      {
-        "name": "Sky News Arabia Vertical SD (1280p) [Not 24/7]",
+        "name": "CNA (Singapore) (1080p) [Geo-blocked]",
         "group": "国际频道",
-        "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8",
+        "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "SkyNewsArabiaVertical.ae@SD",
-          "tvg-logo": "https://i.imgur.com/FjtzQQs.png"
+          "tvg-id": "CNA.sg@SD",
+          "tvg-logo": "https://i.imgur.com/awIDugE.png"
         },
-        "width": 270,
-        "height": 480,
-        "seconds": 2.95,
-        "checked": "2026-12-08T07:50:27.059389+00:00",
-        "stale": false
-      }
-    ],
-    "深圳卫视4K": [
-      {
-        "name": "深圳卫视4K",
-        "group": "超高清频道",
-        "url": "http://101.35.240.114:88/live.php?id=深圳卫视4K",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "深圳卫视4K",
-          "tvg-name": "深圳卫视",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 3840,
-        "height": 2160,
-        "seconds": 9.09,
-        "checked": "2026-12-08T07:49:03.360221+00:00",
+        "width": 480,
+        "height": 270,
+        "seconds": 2.18,
+        "checked": "2026-12-08T13:44:59.038440+00:00",
         "stale": false
       }
     ],
@@ -1246,518 +214,44 @@
         "height": 720,
         "seconds": 3.31,
         "checked": "2026-12-08T07:49:11.240411+00:00",
-        "stale": false
-      }
-    ],
-    "CGTN Arabic": [
-      {
-        "name": "CGTN Arabic",
-        "group": "国际频道",
-        "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTNArabic.cn@SD",
-          "tvg-logo": "https://i.imgur.com/AkFFrS7.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.8,
-        "checked": "2026-12-08T07:50:14.670900+00:00",
-        "stale": false
-      }
-    ],
-    "France 24 Arabic": [
-      {
-        "name": "France 24 Arabic",
-        "group": "国际频道",
-        "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "France24.fr@Arabic",
-          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.76,
-        "checked": "2026-12-08T07:50:19.880183+00:00",
-        "stale": false
-      }
-    ],
-    "Al Jazeera 2": [
-      {
-        "name": "Al Jazeera 2",
-        "group": "国际频道",
-        "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "AlJazeera2.qa@HD",
-          "tvg-logo": "https://i.imgur.com/miq8O1Q.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.98,
-        "checked": "2026-12-08T07:50:11.882605+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-11": [
-      {
-        "name": "CCTV-11",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV11.cn@SD",
-          "tvg-logo": "https://i.imgur.com/CjOWx7L.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.46,
-        "checked": "2026-12-08T07:48:51.699128+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-11",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV11",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV11",
-          "tvg-name": "CCTV11",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.25,
-        "checked": "2026-12-08T07:48:49.013726+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-5+": [
-      {
-        "name": "CCTV-5+",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV5p",
-        "ua": "iPhone",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV5PLUS",
-          "tvg-name": "CCTV5+",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.06,
-        "checked": "2026-12-08T07:48:48.800023+00:00",
-        "stale": false
-      }
-    ],
-    "Chuxiong News Channel [Not 24/7]": [
-      {
-        "name": "Chuxiong News Channel [Not 24/7]",
-        "group": "国内地方台",
-        "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ChuxiongNewsChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 4.95,
-        "checked": "2026-12-08T07:49:38.315837+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 3": [
-      {
-        "name": "ABC News Live 3",
-        "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive3.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.6,
-        "checked": "2026-12-08T07:50:06.902166+00:00",
-        "stale": false
-      }
-    ],
-    "Ando TV": [
-      {
-        "name": "Ando TV",
-        "group": "国内地方台",
-        "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "AndoTV.cn@SD",
-          "tvg-logo": "https://i.imgur.com/EpTsFVu.png"
-        },
-        "width": 720,
-        "height": 576,
-        "seconds": 4.88,
-        "checked": "2026-12-08T07:49:27.392186+00:00",
-        "stale": false
-      }
-    ],
-    "Angel TV Chinese": [
-      {
-        "name": "Angel TV Chinese",
-        "group": "国内地方台",
-        "url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "AngelTV.in@Chinese",
-          "tvg-logo": "https://i.imgur.com/qKLEGU7.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 10.47,
-        "checked": "2026-12-08T07:49:33.370148+00:00",
-        "stale": false
-      }
-    ],
-    "ABN China": [
-      {
-        "name": "ABN China",
-        "group": "国内地方台",
-        "url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABNChina.us@SD",
-          "tvg-logo": "https://i.imgur.com/zagVLQH.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 0.87,
-        "checked": "2026-12-08T07:49:23.343749+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-6": [
-      {
-        "name": "CCTV-6",
-        "group": "央视频道",
-        "url": "http://69.30.245.50/live/cctv6.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV6.cn@HD",
-          "tvg-logo": "https://i.imgur.com/rFiaef7.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 0.44,
-        "checked": "2026-12-08T07:48:49.457971+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-6",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV6",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV6",
-          "tvg-name": "CCTV6",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.22,
-        "checked": "2026-12-08T07:48:48.958297+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-Billiards": [
-      {
-        "name": "CCTV-Billiards",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVBilliards.cn@HD",
-          "tvg-logo": "https://i.imgur.com/WK3keM9.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.46,
-        "checked": "2026-12-08T07:49:25.375017+00:00",
-        "stale": false
-      }
-    ],
-    "RTHK TV 31 (1080p) [Geo-blocked]": [
-      {
-        "name": "RTHK TV 31 (1080p) [Geo-blocked]",
-        "group": "港澳频道",
-        "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "RTHKTV31.hk@SD",
-          "tvg-logo": "https://i.imgur.com/kf818kM.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 11.09,
-        "checked": "2026-12-08T07:50:06.623667+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 8": [
-      {
-        "name": "ABC News Live 8",
-        "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive8.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.87,
-        "checked": "2026-12-08T07:50:10.998898+00:00",
-        "stale": false
-      }
-    ],
-    "东方卫视": [
-      {
-        "name": "东方卫视",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=东方卫视",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "东方卫视",
-          "tvg-name": "东方卫视",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 3.45,
-        "checked": "2026-12-08T07:49:01.258261+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live": [
-      {
-        "name": "ABC News Live",
-        "group": "国际频道",
-        "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 4.69,
-        "checked": "2026-12-08T07:50:05.748684+00:00",
-        "stale": false
-      }
-    ],
-    "苏州4K": [
-      {
-        "name": "苏州4K",
-        "group": "超高清频道",
-        "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "苏州4K",
-          "tvg-name": "苏州4K",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 3840,
-        "height": 2160,
-        "seconds": 13.1,
-        "checked": "2026-12-08T07:49:07.703964+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-Golf & Tennis": [
-      {
-        "name": "CCTV-Golf & Tennis",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVGolfTennis.cn@HD",
-          "tvg-logo": "https://i.imgur.com/iqJJTmH.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.89,
-        "checked": "2026-12-08T07:49:27.526174+00:00",
-        "stale": false
-      }
-    ],
-    "Sky News Extra 3": [
-      {
-        "name": "Sky News Extra 3",
-        "group": "国际频道",
-        "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "SkyNewsExtra3.au@SD",
-          "tvg-logo": "https://i.imgur.com/ZsPb8nL.png"
-        },
-        "width": 1024,
-        "height": 576,
-        "seconds": 6.08,
-        "checked": "2026-12-08T07:50:33.104766+00:00",
-        "stale": false
-      }
-    ],
-    "Al Jazeera Mubasher 24": [
-      {
-        "name": "Al Jazeera Mubasher 24",
-        "group": "国际频道",
-        "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "AlJazeeraMubasher24.qa@SD",
-          "tvg-logo": "https://i.imgur.com/LMCcIZ2.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 11.93,
-        "checked": "2026-12-08T07:50:19.448885+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 9": [
-      {
-        "name": "ABC News Live 9",
-        "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive9.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.14,
-        "checked": "2026-12-08T07:50:10.668995+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-The First Theater": [
-      {
-        "name": "CCTV-The First Theater",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVTheFirstTheater.cn@HD",
-          "tvg-logo": "https://i.imgur.com/eFxD3hq.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.93,
-        "checked": "2026-12-08T07:49:30.661259+00:00",
-        "stale": false
-      }
-    ],
-    "France 24 Spanish": [
-      {
-        "name": "France 24 Spanish",
-        "group": "国际频道",
-        "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "France24.fr@Spanish",
-          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.76,
-        "checked": "2026-12-08T07:50:20.207070+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Portuguese": [
-      {
-        "name": "Euronews Portuguese",
-        "group": "国际频道",
-        "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsPortuguese.fr@SD",
-          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 4.48,
-        "checked": "2026-12-08T01:47:31.031477+00:00",
         "stale": true
       }
     ],
-    "五星体育": [
+    "CCTV-9": [
       {
-        "name": "五星体育",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=五星体育",
-        "ua": "iPhone",
+        "name": "CCTV-9",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV9",
+        "ua": "AptvPlayer-UA",
         "referer": "",
         "meta": {
-          "tvg-id": "五星体育",
-          "tvg-name": "五星体育",
+          "tvg-id": "CCTV9",
+          "tvg-name": "CCTV9",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 1280,
         "height": 720,
-        "seconds": 12.49,
-        "checked": "2026-12-08T07:49:11.450496+00:00",
+        "seconds": 7.57,
+        "checked": "2026-12-08T13:43:33.564194+00:00",
         "stale": false
       }
     ],
-    "Arirang TV": [
+    "Baicheng TV [Geo-blocked]": [
       {
-        "name": "Arirang TV",
-        "group": "国际频道",
-        "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "name": "Baicheng TV [Geo-blocked]",
+        "group": "国内地方台",
+        "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "ArirangTV.kr@SD",
-          "tvg-logo": "https://i.imgur.com/Asu5pE9.png"
+          "tvg-id": "BaichengTV.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/baicheng.jpg"
         },
-        "width": 640,
-        "height": 360,
-        "seconds": 10.58,
-        "checked": "2026-12-08T07:50:19.557680+00:00",
+        "width": 720,
+        "height": 576,
+        "seconds": 4.59,
+        "checked": "2026-12-08T13:44:10.197091+00:00",
         "stale": false
       }
     ],
@@ -1774,140 +268,147 @@
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 0.89,
-        "checked": "2026-12-08T07:50:07.516840+00:00",
+        "seconds": 0.62,
+        "checked": "2026-12-08T13:44:49.242635+00:00",
         "stale": false
       }
     ],
-    "CGTN": [
+    "山东生活": [
       {
-        "name": "CGTN",
-        "group": "国际频道",
-        "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTN.cn@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 2.33,
-        "checked": "2026-12-08T07:50:14.208475+00:00",
-        "stale": false
-      }
-    ],
-    "France 24": [
-      {
-        "name": "France 24",
-        "group": "国际频道",
-        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "France24.fr@French",
-          "tvg-logo": "https://i.imgur.com/u8N6uoj.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 11.39,
-        "checked": "2026-12-08T07:50:28.607984+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-2": [
-      {
-        "name": "CCTV-2",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV2.cn@SD",
-          "tvg-logo": "https://i.imgur.com/ILamhwU.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 0.49,
-        "checked": "2026-12-08T07:48:44.229970+00:00",
-        "stale": false
-      }
-    ],
-    "山东文旅": [
-      {
-        "name": "山东文旅",
+        "name": "山东生活",
         "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/yspdhjOF03kn.m3u8",
+        "url": "https://livealone302.iqilu.com/iqilu/shpdhjOF03kn.m3u8",
         "ua": "",
         "referer": "",
         "local_candidate": true,
         "stale": true
       }
     ],
-    "贵州卫视": [
+    "CCTV-Culture of Quality SD": [
       {
-        "name": "贵州卫视",
+        "name": "CCTV-Culture of Quality SD",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVCultureofQuality.cn@SD",
+          "tvg-logo": "https://i.imgur.com/Paig8gG.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 2.33,
+        "checked": "2026-12-08T13:44:09.734038+00:00",
+        "stale": false
+      }
+    ],
+    "Chuxiong News Channel [Not 24/7]": [
+      {
+        "name": "Chuxiong News Channel [Not 24/7]",
+        "group": "国内地方台",
+        "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ChuxiongNewsChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.3,
+        "checked": "2026-12-08T13:44:20.026293+00:00",
+        "stale": false
+      }
+    ],
+    "广东卫视": [
+      {
+        "name": "广东卫视",
         "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=贵州卫视",
+        "url": "https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "GuangdongSatelliteTV.cn@SD",
+          "tvg-logo": "https://parco-zh.github.io/demo/guangdong.jpg"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 0.6,
+        "checked": "2026-12-08T13:43:46.811249+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-7": [
+      {
+        "name": "CCTV-7",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV7.cn@SD",
+          "tvg-logo": "https://i.imgur.com/CKcPMQC.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 0.57,
+        "checked": "2026-12-08T13:43:33.936396+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-7",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV7",
         "ua": "AptvPlayer-UA",
         "referer": "",
         "meta": {
-          "tvg-id": "贵州卫视",
-          "tvg-name": "贵州卫视",
+          "tvg-id": "CCTV7",
+          "tvg-name": "CCTV7",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 1280,
         "height": 720,
-        "seconds": 9.14,
-        "checked": "2026-12-08T07:49:16.471480+00:00",
+        "seconds": 7.18,
+        "checked": "2026-12-08T13:43:33.169510+00:00",
         "stale": false
       }
     ],
-    "Anhui TV": [
+    "五星体育": [
       {
-        "name": "Anhui TV",
-        "group": "国内地方台",
-        "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
-        "ua": "",
+        "name": "五星体育",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=五星体育",
+        "ua": "iPhone",
         "referer": "",
         "meta": {
-          "tvg-id": "AnhuiTV.cn@SD",
-          "tvg-logo": "https://i.imgur.com/gDn101f.png"
+          "tvg-id": "五星体育",
+          "tvg-name": "五星体育",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 6.68,
-        "checked": "2026-12-08T07:49:30.028277+00:00",
+        "seconds": 7.0,
+        "checked": "2026-12-08T13:43:48.751218+00:00",
         "stale": false
       }
     ],
-    "山东农科": [
+    "Euronews English": [
       {
-        "name": "山东农科",
-        "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/nkpdhjOF03kn.m3u8",
-        "ua": "",
-        "referer": "",
-        "local_candidate": true,
-        "stale": true
-      }
-    ],
-    "ABC News Live 7": [
-      {
-        "name": "ABC News Live 7",
+        "name": "Euronews English",
         "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8",
+        "url": "https://jmp2.uk/plu-61de96114757070008d33cae.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "ABCNewsLive7.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+          "tvg-id": "EuronewsEnglish.fr@SD",
+          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png"
         },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.47,
-        "checked": "2026-12-08T07:50:10.219656+00:00",
+        "width": 640,
+        "height": 360,
+        "seconds": 2.23,
+        "checked": "2026-12-08T13:45:12.453122+00:00",
         "stale": false
       }
     ],
@@ -1924,120 +425,439 @@
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 2.89,
-        "checked": "2026-12-08T07:49:44.408388+00:00",
+        "seconds": 3.17,
+        "checked": "2026-12-08T13:44:25.178909+00:00",
         "stale": false
       }
     ],
-    "NHK World-Japan": [
+    "Euronews Romania": [
       {
-        "name": "NHK World-Japan",
+        "name": "Euronews Romania",
         "group": "国际频道",
-        "url": "https://cdn.pishow.tv/ott/live/455/master.m3u8",
+        "url": "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "NHKWorldJapan.jp@SD",
-          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png"
+          "tvg-id": "EuronewsRomania.ro@SD",
+          "tvg-logo": "https://i.imgur.com/jUOVUXt.png"
         },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 9.43,
-        "checked": "2026-12-08T01:47:23.335080+00:00",
-        "stale": true
-      }
-    ],
-    "CGTN Russian": [
-      {
-        "name": "CGTN Russian",
-        "group": "国际频道",
-        "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTNRussian.cn@SD",
-          "tvg-logo": "https://i.imgur.com/nDWkCmL.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.47,
-        "checked": "2026-12-08T07:50:15.771485+00:00",
+        "width": 720,
+        "height": 576,
+        "seconds": 3.85,
+        "checked": "2026-12-08T13:45:17.563011+00:00",
         "stale": false
       }
     ],
-    "TRT World": [
+    "CCTV-Storm Football": [
       {
-        "name": "TRT World",
-        "group": "国际频道",
-        "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
+        "name": "CCTV-Storm Football",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "TRTWorld.tr@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png"
+          "tvg-id": "CCTVStormFootball.cn@HD",
+          "tvg-logo": "https://i.imgur.com/Fy6HkX0.png"
         },
-        "width": 2560,
-        "height": 1440,
-        "seconds": 6.69,
-        "checked": "2026-12-08T01:47:35.784552+00:00",
-        "stale": true
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.62,
+        "checked": "2026-12-08T13:44:10.355770+00:00",
+        "stale": false
       }
     ],
-    "浙江卫视4K": [
+    "Guangxi Variety & Travel Channel": [
       {
-        "name": "浙江卫视4K",
+        "name": "Guangxi Variety & Travel Channel",
+        "group": "国内地方台",
+        "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "GuangxiVarietyTravelChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/gxzypd.jpg"
+        },
+        "width": 720,
+        "height": 576,
+        "seconds": 2.17,
+        "checked": "2026-12-08T13:44:21.050261+00:00",
+        "stale": false
+      }
+    ],
+    "Jingmen Comprehensive News Channel": [
+      {
+        "name": "Jingmen Comprehensive News Channel",
+        "group": "国内地方台",
+        "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "JingmenComprehensiveNewsChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 10.79,
+        "checked": "2026-12-08T13:44:40.497599+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live 7": [
+      {
+        "name": "ABC News Live 7",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive7.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 4.73,
+        "checked": "2026-12-08T13:44:51.491151+00:00",
+        "stale": false
+      }
+    ],
+    "凤凰香港": [
+      {
+        "name": "凤凰香港",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/phenix.php?id=fhhk",
+        "ua": "iPhone",
+        "referer": "",
+        "meta": {
+          "tvg-id": "凤凰香港",
+          "tvg-name": "凤凰香港",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 1.51,
+        "checked": "2026-12-08T13:43:40.757879+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews French": [
+      {
+        "name": "Euronews French",
+        "group": "国际频道",
+        "url": "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsFrench.fr@SD",
+          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
+        },
+        "width": 428,
+        "height": 240,
+        "seconds": 10.13,
+        "checked": "2026-12-08T13:45:22.188364+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-3": [
+      {
+        "name": "CCTV-3",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV3.cn@SD",
+          "tvg-logo": "https://i.imgur.com/iFlkIuw.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.63,
+        "checked": "2026-12-08T13:43:33.797210+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-3",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV3",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV3",
+          "tvg-name": "CCTV3",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.11,
+        "checked": "2026-12-08T13:43:33.095344+00:00",
+        "stale": false
+      }
+    ],
+    "河北4K": [
+      {
+        "name": "河北4K",
         "group": "超高清频道",
-        "url": "http://101.35.240.114:88/live.php?id=浙江卫视4K",
-        "ua": "aliplayer",
+        "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
+        "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "浙江卫视4K",
-          "tvg-name": "浙江卫视",
+          "tvg-id": "河北4K",
+          "tvg-name": "河北4K",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 3840,
         "height": 2160,
-        "seconds": 4.9,
-        "checked": "2026-12-08T07:48:58.957291+00:00",
+        "seconds": 9.0,
+        "checked": "2026-12-08T13:43:46.123976+00:00",
         "stale": false
       }
     ],
-    "CGTN西语": [
+    "Sky News Extra 1": [
       {
-        "name": "CGTN西语",
-        "group": "国内地方台",
-        "url": "https://0472.org/hls/cgtnx.m3u8",
+        "name": "Sky News Extra 1",
+        "group": "国际频道",
+        "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CGTN西语",
-          "tvg-name": "CGTN西语",
+          "tvg-id": "SkyNewsExtra1.au@SD",
+          "tvg-logo": "https://i.imgur.com/ZsPb8nL.png"
+        },
+        "width": 1024,
+        "height": 576,
+        "seconds": 6.03,
+        "checked": "2026-12-08T13:45:12.254314+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews English HD": [
+      {
+        "name": "Euronews English HD",
+        "group": "国际频道",
+        "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsEnglish.fr@HD",
+          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 2.5,
+        "checked": "2026-12-08T13:45:14.343640+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-10": [
+      {
+        "name": "CCTV-10",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV10.cn@SD",
+          "tvg-logo": "https://i.imgur.com/sSSO7UD.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 0.62,
+        "checked": "2026-12-08T13:43:34.390240+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-10",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV10",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV10",
+          "tvg-name": "CCTV10",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.08,
+        "checked": "2026-12-08T13:43:33.072433+00:00",
+        "stale": false
+      }
+    ],
+    "SABC News (720p) [Geo-blocked]": [
+      {
+        "name": "SABC News (720p) [Geo-blocked]",
+        "group": "国际频道",
+        "url": "https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "SABCNews.za@SD",
+          "tvg-logo": "https://i.imgur.com/liLta8j.png"
+        },
+        "width": 426,
+        "height": 240,
+        "seconds": 12.88,
+        "checked": "2026-12-08T13:45:12.140038+00:00",
+        "stale": false
+      }
+    ],
+    "重温经典": [
+      {
+        "name": "重温经典",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=重温经典",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "重温经典",
+          "tvg-name": "重温经典",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 1.43,
-        "checked": "2026-12-08T07:49:23.725588+00:00",
+        "seconds": 9.02,
+        "checked": "2026-12-08T13:43:59.786291+00:00",
         "stale": false
       }
     ],
-    "Al Jazeera English": [
+    "Hunan Entertainment Channel": [
       {
-        "name": "Al Jazeera English",
-        "group": "国际频道",
-        "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
+        "name": "Hunan Entertainment Channel",
+        "group": "国内地方台",
+        "url": "http://192.151.150.154/live/hnyl.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "AlJazeera.qa@English",
-          "tvg-logo": "https://i.imgur.com/7bRVpnu.png"
+          "tvg-id": "HunanEntertainmentChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 0.62,
+        "checked": "2026-12-08T13:44:23.879293+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-2": [
+      {
+        "name": "CCTV-2",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV2.cn@SD",
+          "tvg-logo": "https://i.imgur.com/ILamhwU.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 5.93,
-        "checked": "2026-12-08T07:50:12.874648+00:00",
+        "seconds": 0.91,
+        "checked": "2026-12-08T13:43:26.893134+00:00",
+        "stale": false
+      }
+    ],
+    "CGTN Spanish": [
+      {
+        "name": "CGTN Spanish",
+        "group": "国际频道",
+        "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CGTNSpanish.cn@SD",
+          "tvg-logo": "https://i.imgur.com/Poz3xfi.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.2,
+        "checked": "2026-12-08T13:44:57.232540+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-8": [
+      {
+        "name": "CCTV-8",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV8.cn@SD",
+          "tvg-logo": "https://i.imgur.com/GyHaZ8X.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.64,
+        "checked": "2026-12-08T13:43:34.120187+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-8",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV8",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV8",
+          "tvg-name": "CCTV8",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.09,
+        "checked": "2026-12-08T13:43:33.075295+00:00",
+        "stale": false
+      }
+    ],
+    "UN Web TV": [
+      {
+        "name": "UN Web TV",
+        "group": "国际频道",
+        "url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "UNWebTV.us@SD",
+          "tvg-logo": "https://i.imgur.com/UcAwBep.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.13,
+        "checked": "2026-12-08T13:45:17.101217+00:00",
+        "stale": false
+      }
+    ],
+    "山东文旅": [
+      {
+        "name": "山东文旅",
+        "group": "山东频道",
+        "url": "https://livealone302.iqilu.com/iqilu/yspdhjOF03kn.m3u8",
+        "ua": "",
+        "referer": "",
+        "local_candidate": true,
+        "stale": true
+      }
+    ],
+    "CCTV-Weapon & Technology": [
+      {
+        "name": "CCTV-Weapon & Technology",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVWeaponTechnology.cn@HD",
+          "tvg-logo": "https://i.imgur.com/QlF96eS.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.66,
+        "checked": "2026-12-08T13:44:10.737494+00:00",
         "stale": false
       }
     ],
@@ -2056,280 +876,174 @@
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 11.38,
-        "checked": "2026-12-08T07:49:18.601412+00:00",
+        "seconds": 12.31,
+        "checked": "2026-12-08T13:44:01.795111+00:00",
         "stale": false
       }
     ],
-    "CHC影迷电影": [
+    "CCTV-17": [
       {
-        "name": "CHC影迷电影",
-        "group": "国内地方台",
-        "url": "http://101.35.240.114:88/live.php?id=CHC影迷电影",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-name": "CHC影迷电影",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 3.06,
-        "checked": "2026-12-08T07:49:33.609296+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV+ 1 (600p) [Not 24/7]": [
-      {
-        "name": "CCTV+ 1 (600p) [Not 24/7]",
-        "group": "国内地方台",
-        "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
+        "name": "CCTV-17",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CCTVPlus1.cn@SD",
-          "tvg-logo": "https://i.imgur.com/U8d4Is6.png"
-        },
-        "width": 426,
-        "height": 240,
-        "seconds": 14.82,
-        "checked": "2026-12-08T01:46:31.906515+00:00",
-        "stale": true
-      }
-    ],
-    "CCTV-Health": [
-      {
-        "name": "CCTV-Health",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVHealth.cn@HD",
-          "tvg-logo": "https://i.imgur.com/AzpRtCz.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.28,
-        "checked": "2026-12-08T07:49:28.673628+00:00",
-        "stale": false
-      }
-    ],
-    "CGTN英语": [
-      {
-        "name": "CGTN英语",
-        "group": "国内地方台",
-        "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTN",
-          "tvg-name": "CGTN",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+          "tvg-id": "CCTV17.cn@HD",
+          "tvg-logo": "https://i.imgur.com/jSQURxS.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 1.33,
-        "checked": "2026-12-08T07:49:22.438657+00:00",
+        "seconds": 0.63,
+        "checked": "2026-12-08T13:43:35.279721+00:00",
         "stale": false
-      }
-    ],
-    "浙江卫视": [
+      },
       {
-        "name": "浙江卫视",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=浙江卫视",
+        "name": "CCTV-17",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV17",
         "ua": "AptvPlayer-UA",
         "referer": "",
         "meta": {
-          "tvg-id": "浙江卫视",
+          "tvg-id": "CCTV17",
+          "tvg-name": "CCTV17",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.97,
+        "checked": "2026-12-08T13:43:37.079894+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live 9": [
+      {
+        "name": "ABC News Live 9",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive9.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 4.42,
+        "checked": "2026-12-08T13:44:52.578563+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV+ 2 (600p) [Not 24/7]": [
+      {
+        "name": "CCTV+ 2 (600p) [Not 24/7]",
+        "group": "国内地方台",
+        "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVPlus2.cn@SD",
+          "tvg-logo": "https://i.imgur.com/qSg862A.png"
+        },
+        "width": 426,
+        "height": 240,
+        "seconds": 5.77,
+        "checked": "2026-12-08T13:44:12.093477+00:00",
+        "stale": false
+      }
+    ],
+    "NHK World-Japan HD": [
+      {
+        "name": "NHK World-Japan HD",
+        "group": "国际频道",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "NHKWorldJapan.jp@HD",
+          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png"
+        },
+        "width": 854,
+        "height": 480,
+        "seconds": 14.6,
+        "checked": "2026-12-07T08:06:29.892369+00:00",
+        "stale": true
+      }
+    ],
+    "浙江卫视4K": [
+      {
+        "name": "浙江卫视4K",
+        "group": "超高清频道",
+        "url": "http://101.35.240.114:88/live.php?id=浙江卫视4K",
+        "ua": "aliplayer",
+        "referer": "",
+        "meta": {
+          "tvg-id": "浙江卫视4K",
           "tvg-name": "浙江卫视",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 3840,
         "height": 2160,
-        "seconds": 2.91,
-        "checked": "2026-12-08T07:49:07.329373+00:00",
+        "seconds": 4.79,
+        "checked": "2026-12-08T13:43:42.295026+00:00",
         "stale": false
       }
     ],
-    "BBC News Pashto": [
+    "CNA International": [
       {
-        "name": "BBC News Pashto",
-        "group": "英国频道",
-        "url": "https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "BBCNewsPashto.uk@HD",
-          "tvg-logo": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png"
-        },
-        "width": 512,
-        "height": 288,
-        "seconds": 3.88,
-        "checked": "2026-12-08T07:50:02.297620+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 4": [
-      {
-        "name": "ABC News Live 4",
+        "name": "CNA International",
         "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=112",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "ABCNewsLive4.us@SD",
-          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+          "tvg-id": "CNAInternational.sg@SD",
+          "tvg-logo": "https://i.imgur.com/xWglicB.png"
         },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 4.71,
-        "checked": "2026-12-08T07:50:07.376182+00:00",
+        "width": 854,
+        "height": 480,
+        "seconds": 14.76,
+        "checked": "2026-12-08T13:45:11.840319+00:00",
         "stale": false
       }
     ],
-    "CCTV-15": [
+    "Sky News Arabia Vertical SD (1280p) [Not 24/7]": [
       {
-        "name": "CCTV-15",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+        "name": "Sky News Arabia Vertical SD (1280p) [Not 24/7]",
+        "group": "国际频道",
+        "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CCTV15.cn@SD",
-          "tvg-logo": "https://i.imgur.com/CCV0eRG.png"
+          "tvg-id": "SkyNewsArabiaVertical.ae@SD",
+          "tvg-logo": "https://i.imgur.com/FjtzQQs.png"
         },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.3,
-        "checked": "2026-12-08T07:48:53.002206+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-15",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV15",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV15",
-          "tvg-name": "CCTV15",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 3.17,
-        "checked": "2026-12-08T07:48:51.992406+00:00",
+        "width": 270,
+        "height": 480,
+        "seconds": 3.5,
+        "checked": "2026-12-08T13:45:09.643914+00:00",
         "stale": false
       }
     ],
-    "Pet Club TV": [
+    "贵州卫视": [
       {
-        "name": "Pet Club TV",
-        "group": "港澳频道",
-        "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "PetClubTV.hk@SD",
-          "tvg-logo": "https://i.imgur.com/ykPNNwQ.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 7.86,
-        "checked": "2026-12-08T07:50:02.671572+00:00",
-        "stale": false
-      }
-    ],
-    "CGTN阿语": [
-      {
-        "name": "CGTN阿语",
-        "group": "国内地方台",
-        "url": "https://0472.org/hls/cgtna.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTN阿语",
-          "tvg-name": "CGTN阿语",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.25,
-        "checked": "2026-12-08T07:49:23.686943+00:00",
-        "stale": false
-      }
-    ],
-    "天津卫视": [
-      {
-        "name": "天津卫视",
+        "name": "贵州卫视",
         "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=天津卫视",
+        "url": "http://101.35.240.114:88/live.php?id=贵州卫视",
         "ua": "AptvPlayer-UA",
         "referer": "",
         "meta": {
-          "tvg-id": "天津卫视",
-          "tvg-name": "天津卫视",
+          "tvg-id": "贵州卫视",
+          "tvg-name": "贵州卫视",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.9,
-        "checked": "2026-12-08T07:49:03.520646+00:00",
-        "stale": false
-      }
-    ],
-    "山东卫视": [
-      {
-        "name": "山东卫视",
-        "group": "山东频道",
-        "url": "https://livealone302.iqilu.com/iqilu/sdtvhjOF03kn.m3u8",
-        "ua": "",
-        "referer": "",
-        "local_candidate": true,
-        "stale": true
-      }
-    ],
-    "Baicheng TV [Geo-blocked]": [
-      {
-        "name": "Baicheng TV [Geo-blocked]",
-        "group": "国内地方台",
-        "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "BaichengTV.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/baicheng.jpg"
-        },
-        "width": 720,
-        "height": 576,
-        "seconds": 6.82,
-        "checked": "2026-12-08T07:49:30.548311+00:00",
-        "stale": false
-      }
-    ],
-    "Radio Uno Tacna": [
-      {
-        "name": "Radio Uno Tacna",
-        "group": "国际频道",
-        "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "RadioUnoTacna.pe@SD",
-          "tvg-logo": "https://i.imgur.com/PswowQP.png"
-        },
         "width": 1280,
         "height": 720,
-        "seconds": 2.84,
-        "checked": "2026-12-08T07:50:22.834293+00:00",
+        "seconds": 9.88,
+        "checked": "2026-12-08T13:43:59.478059+00:00",
         "stale": false
       }
     ],
@@ -2346,26 +1060,134 @@
         },
         "width": 3840,
         "height": 2160,
-        "seconds": 1.15,
-        "checked": "2026-12-08T07:49:45.555307+00:00",
+        "seconds": 1.46,
+        "checked": "2026-12-08T13:44:26.640655+00:00",
         "stale": false
       }
     ],
-    "Guangxi Variety & Travel Channel": [
+    "CCTV+ 1 (600p) [Not 24/7]": [
       {
-        "name": "Guangxi Variety & Travel Channel",
+        "name": "CCTV+ 1 (600p) [Not 24/7]",
         "group": "国内地方台",
-        "url": "http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1",
+        "url": "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "GuangxiVarietyTravelChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/gxzypd.jpg"
+          "tvg-id": "CCTVPlus1.cn@SD",
+          "tvg-logo": "https://i.imgur.com/U8d4Is6.png"
         },
-        "width": 720,
-        "height": 576,
-        "seconds": 2.32,
-        "checked": "2026-12-08T07:49:40.859990+00:00",
+        "width": 426,
+        "height": 240,
+        "seconds": 4.8,
+        "checked": "2026-12-08T13:44:10.759532+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News (India)": [
+      {
+        "name": "ABC News (India)",
+        "group": "国际频道",
+        "url": "https://stream.ottlive.co.in/abcnews/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNews.in@SD",
+          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.46,
+        "checked": "2026-12-08T13:44:49.159921+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-Storm Music": [
+      {
+        "name": "CCTV-Storm Music",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVStormMusic.cn@HD",
+          "tvg-logo": "https://i.imgur.com/IiiRmrf.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.57,
+        "checked": "2026-12-08T13:44:10.534551+00:00",
+        "stale": false
+      }
+    ],
+    "Arirang TV": [
+      {
+        "name": "Arirang TV",
+        "group": "国际频道",
+        "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ArirangTV.kr@SD",
+          "tvg-logo": "https://i.imgur.com/Asu5pE9.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 8.0,
+        "checked": "2026-12-08T13:44:58.432634+00:00",
+        "stale": false
+      }
+    ],
+    "France 24 Arabic": [
+      {
+        "name": "France 24 Arabic",
+        "group": "国际频道",
+        "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "France24.fr@Arabic",
+          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.61,
+        "checked": "2026-12-08T13:44:58.725068+00:00",
+        "stale": false
+      }
+    ],
+    "NHK World-Japan": [
+      {
+        "name": "NHK World-Japan",
+        "group": "国际频道",
+        "url": "https://cdn.pishow.tv/ott/live/455/master.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "NHKWorldJapan.jp@SD",
+          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 11.49,
+        "checked": "2026-12-08T13:45:10.218242+00:00",
+        "stale": false
+      }
+    ],
+    "北京卫视": [
+      {
+        "name": "北京卫视",
+        "group": "省级卫视",
+        "url": "http://go.bkpcp.top/mg/bjws",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "BeijingSatelliteTV.cn@HD",
+          "tvg-logo": "https://i.imgur.com/vsktAez.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 6.27,
+        "checked": "2026-12-08T13:43:49.488210+00:00",
         "stale": false
       }
     ],
@@ -2387,131 +1209,95 @@
         "stale": true
       }
     ],
-    "凤凰中文": [
+    "浙江卫视": [
       {
-        "name": "凤凰中文",
+        "name": "浙江卫视",
         "group": "省级卫视",
-        "url": "http://101.35.240.114:88/phenix.php?id=fhzw",
-        "ua": "iPhone",
+        "url": "http://101.35.240.114:88/live.php?id=浙江卫视",
+        "ua": "AptvPlayer-UA",
         "referer": "",
         "meta": {
-          "tvg-id": "凤凰中文",
-          "tvg-name": "凤凰中文",
+          "tvg-id": "浙江卫视",
+          "tvg-name": "浙江卫视",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
-        "width": 1280,
-        "height": 720,
-        "seconds": 2.37,
-        "checked": "2026-12-08T01:45:52.437640+00:00",
+        "width": 3840,
+        "height": 2160,
+        "seconds": 3.93,
+        "checked": "2026-12-08T13:43:52.088438+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews Portuguese": [
+      {
+        "name": "Euronews Portuguese",
+        "group": "国际频道",
+        "url": "https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsPortuguese.fr@SD",
+          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 4.48,
+        "checked": "2026-12-08T01:47:31.031477+00:00",
         "stale": true
       }
     ],
-    "CCTV-Nostalgia Theater": [
+    "Angel TV Chinese": [
       {
-        "name": "CCTV-Nostalgia Theater",
+        "name": "Angel TV Chinese",
         "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+        "url": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CCTVNostalgiaTheater.cn@HD",
-          "tvg-logo": "https://i.imgur.com/TVs9PBc.png"
+          "tvg-id": "AngelTV.in@Chinese",
+          "tvg-logo": "https://i.imgur.com/qKLEGU7.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 9.81,
+        "checked": "2026-12-08T13:44:14.922733+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live 5": [
+      {
+        "name": "ABC News Live 5",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive5.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 2.13,
-        "checked": "2026-12-08T07:49:29.658809+00:00",
+        "seconds": 5.24,
+        "checked": "2026-12-08T13:44:51.219671+00:00",
         "stale": false
       }
     ],
-    "Hebei TV": [
+    "RTHK TV 31 (1080p) [Geo-blocked]": [
       {
-        "name": "Hebei TV",
-        "group": "国内地方台",
-        "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+        "name": "RTHK TV 31 (1080p) [Geo-blocked]",
+        "group": "港澳频道",
+        "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "HebeiTV.cn@SD",
-          "tvg-logo": "https://i.imgur.com/Z5Ppzbi.png"
+          "tvg-id": "RTHKTV31.hk@SD",
+          "tvg-logo": "https://i.imgur.com/kf818kM.png"
         },
-        "width": 3840,
-        "height": 2160,
-        "seconds": 7.7,
-        "checked": "2026-12-08T07:49:47.446858+00:00",
-        "stale": false
-      }
-    ],
-    "Guangzhou TV": [
-      {
-        "name": "Guangzhou TV",
-        "group": "国内地方台",
-        "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "GuangzhouTV.cn@SD",
-          "tvg-logo": "https://i.imgur.com/ff3KQXp.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 4.52,
-        "checked": "2026-12-08T07:49:43.475626+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Romania": [
-      {
-        "name": "Euronews Romania",
-        "group": "国际频道",
-        "url": "https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsRomania.ro@SD",
-          "tvg-logo": "https://i.imgur.com/jUOVUXt.png"
-        },
-        "width": 720,
-        "height": 576,
-        "seconds": 3.46,
-        "checked": "2026-12-08T07:50:36.887525+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News (Australia)": [
-      {
-        "name": "ABC News (Australia)",
-        "group": "国际频道",
-        "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNews.au@Sydney",
-          "tvg-logo": "https://i.imgur.com/BrW7gk8.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 8.74,
-        "checked": "2026-12-08T07:50:09.100049+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Bulgaria": [
-      {
-        "name": "Euronews Bulgaria",
-        "group": "国际频道",
-        "url": "http://213.91.179.28:8000/play/a05e",
-        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
-        "referer": "",
-        "meta": {
-          "tvg-id": "EuronewsBulgaria.bg@SD",
-          "tvg-logo": "https://i.imgur.com/RrQVoOg.png"
-        },
-        "width": 720,
-        "height": 576,
-        "seconds": 6.82,
-        "checked": "2026-12-08T07:50:34.569382+00:00",
+        "width": 640,
+        "height": 360,
+        "seconds": 9.89,
+        "checked": "2026-12-08T13:44:46.975962+00:00",
         "stale": false
       }
     ],
@@ -2528,246 +1314,583 @@
         },
         "width": 720,
         "height": 576,
-        "seconds": 2.45,
-        "checked": "2026-12-08T07:50:23.245476+00:00",
+        "seconds": 2.59,
+        "checked": "2026-12-08T13:45:04.012188+00:00",
         "stale": false
       }
     ],
-    "Harbin Comprehensive News Channel": [
+    "CCTV-Nostalgia Theater": [
       {
-        "name": "Harbin Comprehensive News Channel",
+        "name": "CCTV-Nostalgia Theater",
         "group": "国内地方台",
-        "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "HarbinComprehensiveNewsChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg"
-        },
-        "width": 640,
-        "height": 480,
-        "seconds": 5.49,
-        "checked": "2026-12-08T07:49:45.088289+00:00",
-        "stale": false
-      }
-    ],
-    "Sky News Arabia SD (1080p) [Not 24/7]": [
-      {
-        "name": "Sky News Arabia SD (1080p) [Not 24/7]",
-        "group": "国际频道",
-        "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "SkyNewsArabia.ae@SD",
-          "tvg-logo": "https://i.imgur.com/SvjU4h6.png"
-        },
-        "width": 416,
-        "height": 234,
-        "seconds": 2.95,
-        "checked": "2026-12-08T07:50:26.197106+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-World Geography SD": [
-      {
-        "name": "CCTV-World Geography SD",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVWorldGeography.cn@SD",
-          "tvg-logo": "https://i.imgur.com/V2ncOXi.png"
+          "tvg-id": "CCTVNostalgiaTheater.cn@HD",
+          "tvg-logo": "https://i.imgur.com/TVs9PBc.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 0.46,
-        "checked": "2026-12-08T07:49:29.726872+00:00",
+        "seconds": 0.58,
+        "checked": "2026-12-08T13:44:09.988261+00:00",
         "stale": false
       }
     ],
-    "CNA (Singapore) (1080p) [Geo-blocked]": [
+    "Sky News Weather": [
       {
-        "name": "CNA (Singapore) (1080p) [Geo-blocked]",
-        "group": "国际频道",
-        "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+        "name": "Sky News Weather",
+        "group": "英国频道",
+        "url": "https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CNA.sg@SD",
-          "tvg-logo": "https://i.imgur.com/awIDugE.png"
-        },
-        "width": 480,
-        "height": 270,
-        "seconds": 4.56,
-        "checked": "2026-12-08T07:50:19.993239+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News (India)": [
-      {
-        "name": "ABC News (India)",
-        "group": "国际频道",
-        "url": "https://stream.ottlive.co.in/abcnews/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNews.in@SD",
-          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ABC_News.png"
+          "tvg-id": "SkyNewsWeather.uk@SD",
+          "tvg-logo": "https://pbs.twimg.com/profile_images/1604994875459518464/lGt2wEqM_400x400.jpg"
         },
         "width": 1280,
         "height": 720,
-        "seconds": 8.6,
-        "checked": "2026-12-08T07:50:08.982151+00:00",
-        "stale": false
+        "seconds": 6.13,
+        "checked": "2026-12-07T19:55:58.041150+00:00",
+        "stale": true
       }
     ],
-    "CCTV-Storm Theater": [
+    "Sky News Extra 3": [
       {
-        "name": "CCTV-Storm Theater",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVStormTheater.cn@HD",
-          "tvg-logo": "https://i.imgur.com/rEttkKm.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 2.57,
-        "checked": "2026-12-08T07:49:31.247387+00:00",
-        "stale": false
-      }
-    ],
-    "Lanzhou Comprehensive News Channel": [
-      {
-        "name": "Lanzhou Comprehensive News Channel",
-        "group": "国内地方台",
-        "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "LanzhouComprehensiveNewsChannel.cn@SD",
-          "tvg-logo": "https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 5.66,
-        "checked": "2026-12-08T07:49:55.565351+00:00",
-        "stale": false
-      }
-    ],
-    "凤凰香港": [
-      {
-        "name": "凤凰香港",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/phenix.php?id=fhhk",
-        "ua": "iPhone",
-        "referer": "",
-        "meta": {
-          "tvg-id": "凤凰香港",
-          "tvg-name": "凤凰香港",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 4.59,
-        "checked": "2026-12-08T07:48:59.719624+00:00",
-        "stale": false
-      }
-    ],
-    "Al Jazeera Mubasher": [
-      {
-        "name": "Al Jazeera Mubasher",
+        "name": "Sky News Extra 3",
         "group": "国际频道",
-        "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+        "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "AlJazeeraMubasher.qa@SD",
-          "tvg-logo": "https://i.imgur.com/X80DQvF.png"
+          "tvg-id": "SkyNewsExtra3.au@SD",
+          "tvg-logo": "https://i.imgur.com/ZsPb8nL.png"
         },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 13.42,
-        "checked": "2026-12-08T07:50:20.795294+00:00",
+        "width": 1024,
+        "height": 576,
+        "seconds": 4.26,
+        "checked": "2026-12-08T13:45:12.053876+00:00",
         "stale": false
       }
     ],
-    "CCTV-17": [
+    "Euronews Italian": [
       {
-        "name": "CCTV-17",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV17.cn@HD",
-          "tvg-logo": "https://i.imgur.com/jSQURxS.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.28,
-        "checked": "2026-12-08T07:48:53.081243+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-17",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV17",
-        "ua": "AptvPlayer-UA",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV17",
-          "tvg-name": "CCTV17",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.15,
-        "checked": "2026-12-08T07:48:54.055284+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Greek": [
-      {
-        "name": "Euronews Greek",
+        "name": "Euronews Italian",
         "group": "国际频道",
-        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8",
+        "url": "https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "EuronewsGreek.fr@SD",
+          "tvg-id": "EuronewsItalian.fr@SD",
           "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
         },
         "width": 428,
         "height": 240,
-        "seconds": 9.31,
-        "checked": "2026-12-08T07:50:41.959801+00:00",
+        "seconds": 10.09,
+        "checked": "2026-12-08T13:45:22.741232+00:00",
         "stale": false
       }
     ],
-    "深圳卫视": [
+    "CCTV-Billiards": [
       {
-        "name": "深圳卫视",
-        "group": "省级卫视",
-        "url": "http://101.35.240.114:88/live.php?id=深圳卫视",
+        "name": "CCTV-Billiards",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVBilliards.cn@HD",
+          "tvg-logo": "https://i.imgur.com/WK3keM9.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.57,
+        "checked": "2026-12-08T13:44:07.406328+00:00",
+        "stale": false
+      }
+    ],
+    "Arirang UN": [
+      {
+        "name": "Arirang UN",
+        "group": "国际频道",
+        "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ArirangUN.kr@SD",
+          "tvg-logo": "https://i.imgur.com/Jdy3WNm.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 4.54,
+        "checked": "2026-12-08T13:44:56.029930+00:00",
+        "stale": false
+      }
+    ],
+    "Al Jazeera Mubasher 24": [
+      {
+        "name": "Al Jazeera Mubasher 24",
+        "group": "国际频道",
+        "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "AlJazeeraMubasher24.qa@SD",
+          "tvg-logo": "https://i.imgur.com/LMCcIZ2.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 12.0,
+        "checked": "2026-12-08T13:45:01.422789+00:00",
+        "stale": false
+      }
+    ],
+    "Radio Uno Tacna": [
+      {
+        "name": "Radio Uno Tacna",
+        "group": "国际频道",
+        "url": "https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "RadioUnoTacna.pe@SD",
+          "tvg-logo": "https://i.imgur.com/PswowQP.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 2.46,
+        "checked": "2026-12-08T13:45:01.498340+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-15": [
+      {
+        "name": "CCTV-15",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV15.cn@SD",
+          "tvg-logo": "https://i.imgur.com/CCV0eRG.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.66,
+        "checked": "2026-12-08T13:43:35.050587+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-15",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV15",
         "ua": "AptvPlayer-UA",
         "referer": "",
         "meta": {
-          "tvg-id": "深圳卫视",
-          "tvg-name": "深圳卫视",
+          "tvg-id": "CCTV15",
+          "tvg-name": "CCTV15",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 1280,
         "height": 720,
-        "seconds": 1.7,
-        "checked": "2026-12-08T07:49:06.973097+00:00",
+        "seconds": 3.85,
+        "checked": "2026-12-08T13:43:36.941255+00:00",
+        "stale": false
+      }
+    ],
+    "江苏卫视": [
+      {
+        "name": "江苏卫视",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=江苏卫视",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "江苏卫视",
+          "tvg-name": "江苏卫视",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.96,
+        "checked": "2026-12-08T13:43:50.767390+00:00",
+        "stale": false
+      }
+    ],
+    "Hebei TV": [
+      {
+        "name": "Hebei TV",
+        "group": "国内地方台",
+        "url": "https://event.pull.hebtv.com/live/live101.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "HebeiTV.cn@SD",
+          "tvg-logo": "https://i.imgur.com/Z5Ppzbi.png"
+        },
+        "width": 3840,
+        "height": 2160,
+        "seconds": 6.31,
+        "checked": "2026-12-08T13:44:26.916153+00:00",
+        "stale": false
+      }
+    ],
+    "Al Jazeera Mubasher Broadcast 2": [
+      {
+        "name": "Al Jazeera Mubasher Broadcast 2",
+        "group": "国际频道",
+        "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "AlJazeeraMubasherBroadcast2.qa@SD",
+          "tvg-logo": "https://i.imgur.com/nJmi6G6.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 7.94,
+        "checked": "2026-12-08T13:44:57.443895+00:00",
+        "stale": false
+      }
+    ],
+    "BBC News Pashto": [
+      {
+        "name": "BBC News Pashto",
+        "group": "英国频道",
+        "url": "https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "BBCNewsPashto.uk@HD",
+          "tvg-logo": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png"
+        },
+        "width": 512,
+        "height": 288,
+        "seconds": 3.15,
+        "checked": "2026-12-08T13:44:44.005826+00:00",
+        "stale": false
+      }
+    ],
+    "山东综艺": [
+      {
+        "name": "山东综艺",
+        "group": "山东频道",
+        "url": "https://livealone302.iqilu.com/iqilu/zypdhjOF03kn.m3u8",
+        "ua": "",
+        "referer": "",
+        "local_candidate": true,
+        "stale": true
+      }
+    ],
+    "CCTV-5+": [
+      {
+        "name": "CCTV-5+",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV5p",
+        "ua": "iPhone",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV5PLUS",
+          "tvg-name": "CCTV5+",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.13,
+        "checked": "2026-12-08T13:43:33.114781+00:00",
+        "stale": false
+      }
+    ],
+    "BBC News South Asia": [
+      {
+        "name": "BBC News South Asia",
+        "group": "国际频道",
+        "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "BBCNews.uk@SouthAsia",
+          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png"
+        },
+        "width": 544,
+        "height": 480,
+        "seconds": 6.55,
+        "checked": "2026-12-08T13:44:59.255686+00:00",
+        "stale": false
+      }
+    ],
+    "DW Russian": [
+      {
+        "name": "DW Russian",
+        "group": "国际频道",
+        "url": "https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "DW.de@Russian",
+          "tvg-logo": "https://i.imgur.com/8MRNFb9.png"
+        },
+        "width": 480,
+        "height": 270,
+        "seconds": 13.93,
+        "checked": "2026-12-08T01:47:26.073725+00:00",
+        "stale": true
+      }
+    ],
+    "Guangzhou TV": [
+      {
+        "name": "Guangzhou TV",
+        "group": "国内地方台",
+        "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "GuangzhouTV.cn@SD",
+          "tvg-logo": "https://i.imgur.com/ff3KQXp.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 5.35,
+        "checked": "2026-12-08T13:44:24.564175+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live": [
+      {
+        "name": "ABC News Live",
+        "group": "国际频道",
+        "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 2.25,
+        "checked": "2026-12-08T13:44:44.791681+00:00",
+        "stale": false
+      }
+    ],
+    "CGTN French": [
+      {
+        "name": "CGTN French",
+        "group": "国际频道",
+        "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CGTNFrench.cn@SD",
+          "tvg-logo": "https://i.imgur.com/BwhledK.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.4,
+        "checked": "2026-12-08T13:44:56.861052+00:00",
+        "stale": false
+      }
+    ],
+    "Ando TV": [
+      {
+        "name": "Ando TV",
+        "group": "国内地方台",
+        "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "AndoTV.cn@SD",
+          "tvg-logo": "https://i.imgur.com/EpTsFVu.png"
+        },
+        "width": 720,
+        "height": 576,
+        "seconds": 4.29,
+        "checked": "2026-12-08T13:44:09.385318+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews Bulgaria": [
+      {
+        "name": "Euronews Bulgaria",
+        "group": "国际频道",
+        "url": "http://213.91.179.28:8000/play/a05e",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsBulgaria.bg@SD",
+          "tvg-logo": "https://i.imgur.com/RrQVoOg.png"
+        },
+        "width": 720,
+        "height": 576,
+        "seconds": 8.19,
+        "checked": "2026-12-08T13:45:17.928982+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News (Australia)": [
+      {
+        "name": "ABC News (Australia)",
+        "group": "国际频道",
+        "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNews.au@Sydney",
+          "tvg-logo": "https://i.imgur.com/BrW7gk8.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 5.38,
+        "checked": "2026-12-08T13:44:46.674972+00:00",
+        "stale": false
+      }
+    ],
+    "凤凰资讯": [
+      {
+        "name": "凤凰资讯",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/phenix.php?id=fhzx",
+        "ua": "iPhone",
+        "referer": "",
+        "meta": {
+          "tvg-id": "凤凰资讯",
+          "tvg-name": "凤凰资讯",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 2.77,
+        "checked": "2026-12-08T07:48:57.810355+00:00",
+        "stale": true
+      }
+    ],
+    "CCTV-11": [
+      {
+        "name": "CCTV-11",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV11.cn@SD",
+          "tvg-logo": "https://i.imgur.com/CjOWx7L.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 0.52,
+        "checked": "2026-12-08T13:43:34.319949+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-11",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV11",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV11",
+          "tvg-name": "CCTV11",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.13,
+        "checked": "2026-12-08T13:43:33.125067+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews German": [
+      {
+        "name": "Euronews German",
+        "group": "国际频道",
+        "url": "https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsGerman.fr@SD",
+          "tvg-logo": "https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 3.09,
+        "checked": "2026-12-08T13:45:15.227094+00:00",
+        "stale": false
+      }
+    ],
+    "Al Jazeera English": [
+      {
+        "name": "Al Jazeera English",
+        "group": "国际频道",
+        "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "AlJazeera.qa@English",
+          "tvg-logo": "https://i.imgur.com/7bRVpnu.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 5.93,
+        "checked": "2026-12-08T07:50:12.874648+00:00",
+        "stale": true
+      }
+    ],
+    "BBC News North America": [
+      {
+        "name": "BBC News North America",
+        "group": "国际频道",
+        "url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "BBCNews.uk@NorthAmerica",
+          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.84,
+        "checked": "2026-12-08T13:44:53.527058+00:00",
+        "stale": false
+      }
+    ],
+    "Harbin Movie Channel": [
+      {
+        "name": "Harbin Movie Channel",
+        "group": "国内地方台",
+        "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "HarbinMovieChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg"
+        },
+        "width": 640,
+        "height": 480,
+        "seconds": 6.23,
+        "checked": "2026-12-08T13:44:26.424681+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live 3": [
+      {
+        "name": "ABC News Live 3",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive3.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 5.1,
+        "checked": "2026-12-08T13:44:49.101688+00:00",
         "stale": false
       }
     ],
@@ -2782,26 +1905,10 @@
           "tvg-id": "CCTV13.cn@SD",
           "tvg-logo": "https://i.imgur.com/6MTar6J.png"
         },
-        "width": 1280,
-        "height": 720,
-        "seconds": 1.29,
-        "checked": "2026-12-08T07:48:51.799393+00:00",
-        "stale": false
-      },
-      {
-        "name": "CCTV-13",
-        "group": "央视频道",
-        "url": "http://go.bkpcp.top/mg/cctv13",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTV13.cn@HD",
-          "tvg-logo": "https://i.imgur.com/6MTar6J.png"
-        },
-        "width": 1280,
-        "height": 720,
-        "seconds": 5.35,
-        "checked": "2026-12-08T07:48:57.317585+00:00",
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.65,
+        "checked": "2026-12-08T13:43:34.774955+00:00",
         "stale": false
       },
       {
@@ -2818,191 +1925,54 @@
         },
         "width": 1280,
         "height": 720,
-        "seconds": 5.47,
-        "checked": "2026-12-08T07:48:54.266769+00:00",
+        "seconds": 5.84,
+        "checked": "2026-12-08T13:43:38.909961+00:00",
         "stale": false
-      }
-    ],
-    "CCTV-Storm Music": [
+      },
       {
-        "name": "CCTV-Storm Music",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+        "name": "CCTV-13",
+        "group": "央视频道",
+        "url": "http://go.bkpcp.top/mg/cctv13",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CCTVStormMusic.cn@HD",
-          "tvg-logo": "https://i.imgur.com/IiiRmrf.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.08,
-        "checked": "2026-12-08T07:49:29.610449+00:00",
-        "stale": false
-      }
-    ],
-    "Dongguan Comprehensive News Channel": [
-      {
-        "name": "Dongguan Comprehensive News Channel",
-        "group": "国内地方台",
-        "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "DongguanComprehensiveNewsChannel.cn@SD",
-          "tvg-logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg"
+          "tvg-id": "CCTV13.cn@HD",
+          "tvg-logo": "https://i.imgur.com/6MTar6J.png"
         },
         "width": 1280,
         "height": 720,
-        "seconds": 2.12,
-        "checked": "2026-12-08T07:49:36.891581+00:00",
+        "seconds": 6.19,
+        "checked": "2026-12-08T13:43:41.133935+00:00",
         "stale": false
       }
     ],
-    "Fujian Children's Channel": [
+    "ABC News Live 1": [
       {
-        "name": "Fujian Children's Channel",
-        "group": "国内地方台",
-        "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "FujianChildrensChannel.cn@SD",
-          "tvg-logo": "https://i.imgur.com/0lhiBNa.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 3.9,
-        "checked": "2026-12-08T07:49:39.602559+00:00",
-        "stale": false
-      }
-    ],
-    "Euronews Georgia": [
-      {
-        "name": "Euronews Georgia",
+        "name": "ABC News Live 1",
         "group": "国际频道",
-        "url": "http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "EuronewsGeorgia.ge@SD",
-          "tvg-logo": "https://i.imgur.com/VNJ4soR.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.37,
-        "checked": "2026-12-08T07:50:32.654387+00:00",
-        "stale": false
-      }
-    ],
-    "BBC News North America": [
-      {
-        "name": "BBC News North America",
-        "group": "国际频道",
-        "url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "BBCNews.uk@NorthAmerica",
-          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.55,
-        "checked": "2026-12-08T07:50:11.219643+00:00",
-        "stale": false
-      }
-    ],
-    "CGTN纪录": [
-      {
-        "name": "CGTN纪录",
-        "group": "国内地方台",
-        "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CGTN纪录",
-          "tvg-name": "CGTN纪录",
-          "catchup": "append",
-          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 1.54,
-        "checked": "2026-12-08T07:49:22.293636+00:00",
-        "stale": false
-      }
-    ],
-    "CCTV-Weapon & Technology": [
-      {
-        "name": "CCTV-Weapon & Technology",
-        "group": "国内地方台",
-        "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "CCTVWeaponTechnology.cn@HD",
-          "tvg-logo": "https://i.imgur.com/QlF96eS.png"
-        },
-        "width": 1920,
-        "height": 1080,
-        "seconds": 0.47,
-        "checked": "2026-12-08T07:49:29.262676+00:00",
-        "stale": false
-      }
-    ],
-    "ABC News Live 10": [
-      {
-        "name": "ABC News Live 10",
-        "group": "国际频道",
-        "url": "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "ABCNewsLive10.us@SD",
+          "tvg-id": "ABCNewsLive1.us@SD",
           "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 4.38,
-        "checked": "2026-12-08T07:50:06.129061+00:00",
+        "seconds": 5.73,
+        "checked": "2026-12-08T13:44:49.423982+00:00",
         "stale": false
       }
     ],
-    "Sky News Arabia": [
+    "山东体育": [
       {
-        "name": "Sky News Arabia",
-        "group": "国际频道",
-        "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+        "name": "山东体育",
+        "group": "山东频道",
+        "url": "https://livealone302.iqilu.com/iqilu/typdhjOF03kn.m3u8",
         "ua": "",
         "referer": "",
-        "meta": {
-          "tvg-id": "SkyNewsArabia.ae@HD",
-          "tvg-logo": "https://i.imgur.com/SvjU4h6.png"
-        },
-        "width": 416,
-        "height": 234,
-        "seconds": 2.92,
-        "checked": "2026-12-08T07:50:25.757066+00:00",
-        "stale": false
-      }
-    ],
-    "Sky News Arabia Vertical": [
-      {
-        "name": "Sky News Arabia Vertical",
-        "group": "国际频道",
-        "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "SkyNewsArabiaVertical.ae@HD",
-          "tvg-logo": "https://i.imgur.com/FjtzQQs.png"
-        },
-        "width": 270,
-        "height": 480,
-        "seconds": 3.69,
-        "checked": "2026-12-08T07:50:27.025347+00:00",
-        "stale": false
+        "local_candidate": true,
+        "stale": true
       }
     ],
     "CCTV-4": [
@@ -3020,44 +1990,150 @@
         },
         "width": 1280,
         "height": 720,
-        "seconds": 5.28,
-        "checked": "2026-12-08T07:48:49.018600+00:00",
+        "seconds": 7.31,
+        "checked": "2026-12-08T13:43:33.296023+00:00",
         "stale": false
       }
     ],
-    "Euronews English HD": [
+    "山东农科": [
       {
-        "name": "Euronews English HD",
-        "group": "国际频道",
-        "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8",
+        "name": "山东农科",
+        "group": "山东频道",
+        "url": "https://livealone302.iqilu.com/iqilu/nkpdhjOF03kn.m3u8",
+        "ua": "",
+        "referer": "",
+        "local_candidate": true,
+        "stale": true
+      }
+    ],
+    "Fujian Children's Channel": [
+      {
+        "name": "Fujian Children's Channel",
+        "group": "国内地方台",
+        "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "EuronewsEnglish.fr@HD",
-          "tvg-logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Euro_News.png"
+          "tvg-id": "FujianChildrensChannel.cn@SD",
+          "tvg-logo": "https://i.imgur.com/0lhiBNa.png"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 2.29,
-        "checked": "2026-12-08T07:50:33.030347+00:00",
+        "seconds": 4.24,
+        "checked": "2026-12-08T13:44:20.193154+00:00",
         "stale": false
       }
     ],
-    "Sky News Extra 1": [
+    "Nei Monggol TV": [
       {
-        "name": "Sky News Extra 1",
+        "name": "Nei Monggol TV",
+        "group": "国内地方台",
+        "url": "https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8",
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+        "referer": "",
+        "meta": {
+          "tvg-id": "NeiMonggolTV.cn@SD",
+          "tvg-logo": "https://i.imgur.com/WeugJBE.png"
+        },
+        "width": 854,
+        "height": 480,
+        "seconds": 10.76,
+        "checked": "2026-12-06T19:22:46.380239+00:00",
+        "stale": true
+      }
+    ],
+    "天津卫视": [
+      {
+        "name": "天津卫视",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=天津卫视",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "天津卫视",
+          "tvg-name": "天津卫视",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.0,
+        "checked": "2026-12-08T13:43:46.212267+00:00",
+        "stale": false
+      }
+    ],
+    "CHC影迷电影": [
+      {
+        "name": "CHC影迷电影",
+        "group": "国内地方台",
+        "url": "http://101.35.240.114:88/live.php?id=CHC影迷电影",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-name": "CHC影迷电影",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 2.9,
+        "checked": "2026-12-08T13:44:13.724571+00:00",
+        "stale": false
+      }
+    ],
+    "CGTN": [
+      {
+        "name": "CGTN",
         "group": "国际频道",
-        "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8",
+        "url": "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "SkyNewsExtra1.au@SD",
-          "tvg-logo": "https://i.imgur.com/ZsPb8nL.png"
+          "tvg-id": "CGTN.cn@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png"
         },
-        "width": 1024,
-        "height": 576,
-        "seconds": 7.36,
-        "checked": "2026-12-08T07:50:33.119514+00:00",
+        "width": 640,
+        "height": 360,
+        "seconds": 4.32,
+        "checked": "2026-12-08T13:44:57.847009+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-6": [
+      {
+        "name": "CCTV-6",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV6",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV6",
+          "tvg-name": "CCTV6",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.38,
+        "checked": "2026-12-08T13:43:33.370137+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-Women's Fashion SD": [
+      {
+        "name": "CCTV-Women's Fashion SD",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVWomensFashion.cn@SD",
+          "tvg-logo": "https://i.imgur.com/FVbP0aP.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.63,
+        "checked": "2026-12-08T13:44:10.825755+00:00",
         "stale": false
       }
     ],
@@ -3074,80 +2150,400 @@
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 3.25,
-        "checked": "2026-12-08T07:49:40.141810+00:00",
+        "seconds": 4.14,
+        "checked": "2026-12-08T13:44:20.861703+00:00",
         "stale": false
       }
     ],
-    "CCTV-10": [
+    "CGTN Russian": [
       {
-        "name": "CCTV-10",
-        "group": "央视频道",
-        "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+        "name": "CGTN Russian",
+        "group": "国际频道",
+        "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "CCTV10.cn@SD",
-          "tvg-logo": "https://i.imgur.com/sSSO7UD.png"
+          "tvg-id": "CGTNRussian.cn@SD",
+          "tvg-logo": "https://i.imgur.com/nDWkCmL.png"
         },
-        "width": 1280,
-        "height": 720,
-        "seconds": 0.45,
-        "checked": "2026-12-08T07:48:50.367462+00:00",
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.27,
+        "checked": "2026-12-08T13:44:57.082598+00:00",
         "stale": false
-      },
+      }
+    ],
+    "Lanzhou Culture & Tourism Channel": [
       {
-        "name": "CCTV-10",
-        "group": "央视频道",
-        "url": "http://101.35.240.114:88/live.php?id=CCTV10",
+        "name": "Lanzhou Culture & Tourism Channel",
+        "group": "国内地方台",
+        "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "LanzhouCultureTourismChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/lanzhou.jpg"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 9.76,
+        "checked": "2026-12-08T13:44:40.856602+00:00",
+        "stale": false
+      }
+    ],
+    "Al Jazeera 2": [
+      {
+        "name": "Al Jazeera 2",
+        "group": "国际频道",
+        "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "AlJazeera2.qa@HD",
+          "tvg-logo": "https://i.imgur.com/miq8O1Q.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 3.97,
+        "checked": "2026-12-08T13:44:53.071370+00:00",
+        "stale": false
+      }
+    ],
+    "深圳卫视": [
+      {
+        "name": "深圳卫视",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=深圳卫视",
         "ua": "AptvPlayer-UA",
         "referer": "",
         "meta": {
-          "tvg-id": "CCTV10",
-          "tvg-name": "CCTV10",
+          "tvg-id": "深圳卫视",
+          "tvg-name": "深圳卫视",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 2.01,
+        "checked": "2026-12-08T13:43:50.762733+00:00",
+        "stale": false
+      }
+    ],
+    "江西卫视": [
+      {
+        "name": "江西卫视",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=江西卫视",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "江西卫视",
+          "tvg-name": "江西卫视",
           "catchup": "append",
           "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 1280,
         "height": 720,
-        "seconds": 5.15,
-        "checked": "2026-12-08T07:48:48.905109+00:00",
-        "stale": false
+        "seconds": 3.18,
+        "checked": "2026-12-08T07:49:07.222013+00:00",
+        "stale": true
       }
     ],
-    "Euronews German": [
+    "CGTN纪录": [
       {
-        "name": "Euronews German",
-        "group": "国际频道",
-        "url": "https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8",
+        "name": "CGTN纪录",
+        "group": "国内地方台",
+        "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
         "ua": "",
         "referer": "",
         "meta": {
-          "tvg-id": "EuronewsGerman.fr@SD",
-          "tvg-logo": "https://staticcyl.euronews.com/wp-content/uploads/2023/03/Logo_Euronews_white-on-neon_german_RGB.png"
-        },
-        "width": 640,
-        "height": 360,
-        "seconds": 3.52,
-        "checked": "2026-12-08T07:50:35.108999+00:00",
-        "stale": false
-      }
-    ],
-    "UN Web TV": [
-      {
-        "name": "UN Web TV",
-        "group": "国际频道",
-        "url": "https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8",
-        "ua": "",
-        "referer": "",
-        "meta": {
-          "tvg-id": "UNWebTV.us@SD",
-          "tvg-logo": "https://i.imgur.com/UcAwBep.png"
+          "tvg-id": "CGTN纪录",
+          "tvg-name": "CGTN纪录",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
         },
         "width": 1920,
         "height": 1080,
-        "seconds": 0.81,
-        "checked": "2026-12-08T07:50:36.694346+00:00",
+        "seconds": 1.73,
+        "checked": "2026-12-08T13:44:04.663382+00:00",
+        "stale": false
+      }
+    ],
+    "France 24": [
+      {
+        "name": "France 24",
+        "group": "国际频道",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "France24.fr@French",
+          "tvg-logo": "https://i.imgur.com/u8N6uoj.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 9.95,
+        "checked": "2026-12-08T13:45:07.797507+00:00",
+        "stale": false
+      }
+    ],
+    "东方卫视": [
+      {
+        "name": "东方卫视",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=东方卫视",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "东方卫视",
+          "tvg-name": "东方卫视",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.45,
+        "checked": "2026-12-08T07:49:01.258261+00:00",
+        "stale": true
+      }
+    ],
+    "ABC News Live 8": [
+      {
+        "name": "ABC News Live 8",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive8.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 5.56,
+        "checked": "2026-12-08T13:44:52.536055+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live 4": [
+      {
+        "name": "ABC News Live 4",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive4.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 3.36,
+        "checked": "2026-12-08T13:44:48.155947+00:00",
+        "stale": false
+      }
+    ],
+    "Lanzhou Comprehensive News Channel": [
+      {
+        "name": "Lanzhou Comprehensive News Channel",
+        "group": "国内地方台",
+        "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "LanzhouComprehensiveNewsChannel.cn@SD",
+          "tvg-logo": "https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 9.77,
+        "checked": "2026-12-08T13:44:40.860741+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-14": [
+      {
+        "name": "CCTV-14",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV14.cn@HD",
+          "tvg-logo": "https://i.imgur.com/c5SXW7i.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.62,
+        "checked": "2026-12-08T13:43:34.943932+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-14",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV14",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV14",
+          "tvg-name": "CCTV14",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.53,
+        "checked": "2026-12-08T13:43:36.607856+00:00",
+        "stale": false
+      }
+    ],
+    "TRT World": [
+      {
+        "name": "TRT World",
+        "group": "国际频道",
+        "url": "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "TRTWorld.tr@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png"
+        },
+        "width": 2560,
+        "height": 1440,
+        "seconds": 11.9,
+        "checked": "2026-12-08T13:45:27.123722+00:00",
+        "stale": false
+      }
+    ],
+    "France 24 English": [
+      {
+        "name": "France 24 English",
+        "group": "国际频道",
+        "url": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "France24.fr@English",
+          "tvg-logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
+        },
+        "width": 854,
+        "height": 480,
+        "seconds": 14.48,
+        "checked": "2026-12-08T13:45:12.843666+00:00",
+        "stale": false
+      }
+    ],
+    "CGTN英语": [
+      {
+        "name": "CGTN英语",
+        "group": "国内地方台",
+        "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CGTN",
+          "tvg-name": "CGTN",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.81,
+        "checked": "2026-12-08T13:44:05.610407+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-1": [
+      {
+        "name": "CCTV-1",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV1.cn@SD",
+          "tvg-logo": "https://i.imgur.com/TpA3cUl.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.65,
+        "checked": "2026-12-08T13:43:33.767232+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-1",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV1",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV1",
+          "tvg-name": "CCTV1",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.12,
+        "checked": "2026-12-08T13:43:33.103041+00:00",
+        "stale": false
+      }
+    ],
+    "凤凰中文": [
+      {
+        "name": "凤凰中文",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/phenix.php?id=fhzw",
+        "ua": "iPhone",
+        "referer": "",
+        "meta": {
+          "tvg-id": "凤凰中文",
+          "tvg-name": "凤凰中文",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 1.61,
+        "checked": "2026-12-08T13:43:40.751852+00:00",
+        "stale": false
+      }
+    ],
+    "CGTN阿语": [
+      {
+        "name": "CGTN阿语",
+        "group": "国内地方台",
+        "url": "https://0472.org/hls/cgtna.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CGTN阿语",
+          "tvg-name": "CGTN阿语",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.66,
+        "checked": "2026-12-08T13:44:06.320747+00:00",
+        "stale": false
+      }
+    ],
+    "ABN China": [
+      {
+        "name": "ABN China",
+        "group": "国内地方台",
+        "url": "https://mediaserver.abnvideos.com/streams/abnchina.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABNChina.us@SD",
+          "tvg-logo": "https://i.imgur.com/zagVLQH.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 1.13,
+        "checked": "2026-12-08T13:44:05.959335+00:00",
         "stale": false
       }
     ],
@@ -3160,6 +2556,596 @@
         "referer": "",
         "local_candidate": true,
         "stale": true
+      }
+    ],
+    "Kangba TV": [
+      {
+        "name": "Kangba TV",
+        "group": "国内地方台",
+        "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "KangbaTV.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/kangbatv.jpg"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 3.82,
+        "checked": "2026-12-08T13:44:34.763581+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews Spanish": [
+      {
+        "name": "Euronews Spanish",
+        "group": "国际频道",
+        "url": "https://iptv.bitred.cl/euronews/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsSpanish.fr@SD",
+          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 6.92,
+        "checked": "2026-12-08T13:45:20.959490+00:00",
+        "stale": false
+      }
+    ],
+    "山东新闻": [
+      {
+        "name": "山东新闻",
+        "group": "山东频道",
+        "url": "https://livealone302.iqilu.com/iqilu/ggpdhjOF03kn.m3u8",
+        "ua": "",
+        "referer": "",
+        "local_candidate": true,
+        "stale": true
+      }
+    ],
+    "Euronews Georgia": [
+      {
+        "name": "Euronews Georgia",
+        "group": "国际频道",
+        "url": "http://nue01-edge01.itdc.ge/euronewsgeorgia/mpegts",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsGeorgia.ge@SD",
+          "tvg-logo": "https://i.imgur.com/VNJ4soR.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.63,
+        "checked": "2026-12-08T13:45:13.760280+00:00",
+        "stale": false
+      }
+    ],
+    "Sky News Arabia SD (1080p) [Not 24/7]": [
+      {
+        "name": "Sky News Arabia SD (1080p) [Not 24/7]",
+        "group": "国际频道",
+        "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "SkyNewsArabia.ae@SD",
+          "tvg-logo": "https://i.imgur.com/SvjU4h6.png"
+        },
+        "width": 416,
+        "height": 234,
+        "seconds": 3.53,
+        "checked": "2026-12-08T13:45:07.539281+00:00",
+        "stale": false
+      }
+    ],
+    "苏州4K": [
+      {
+        "name": "苏州4K",
+        "group": "超高清频道",
+        "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "苏州4K",
+          "tvg-name": "苏州4K",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 3840,
+        "height": 2160,
+        "seconds": 9.96,
+        "checked": "2026-12-08T13:43:48.822815+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews Hungarian": [
+      {
+        "name": "Euronews Hungarian",
+        "group": "国际频道",
+        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsHungarian.fr@SD",
+          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
+        },
+        "width": 428,
+        "height": 240,
+        "seconds": 12.37,
+        "checked": "2026-12-08T13:45:24.821990+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-5": [
+      {
+        "name": "CCTV-5",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV5",
+        "ua": "iPhone",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV5",
+          "tvg-name": "CCTV5",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 7.21,
+        "checked": "2026-12-08T13:43:33.200769+00:00",
+        "stale": false
+      }
+    ],
+    "山东卫视": [
+      {
+        "name": "山东卫视",
+        "group": "山东频道",
+        "url": "https://livealone302.iqilu.com/iqilu/sdtvhjOF03kn.m3u8",
+        "ua": "",
+        "referer": "",
+        "local_candidate": true,
+        "stale": true
+      }
+    ],
+    "CGTN Arabic": [
+      {
+        "name": "CGTN Arabic",
+        "group": "国际频道",
+        "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CGTNArabic.cn@SD",
+          "tvg-logo": "https://i.imgur.com/AkFFrS7.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.2,
+        "checked": "2026-12-08T13:44:55.816391+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live 2": [
+      {
+        "name": "ABC News Live 2",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive2.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 6.47,
+        "checked": "2026-12-08T13:44:50.434568+00:00",
+        "stale": false
+      }
+    ],
+    "Sky News Arabia Vertical": [
+      {
+        "name": "Sky News Arabia Vertical",
+        "group": "国际频道",
+        "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "SkyNewsArabiaVertical.ae@HD",
+          "tvg-logo": "https://i.imgur.com/FjtzQQs.png"
+        },
+        "width": 270,
+        "height": 480,
+        "seconds": 3.87,
+        "checked": "2026-12-08T13:45:09.643160+00:00",
+        "stale": false
+      }
+    ],
+    "ABC News Live 10": [
+      {
+        "name": "ABC News Live 10",
+        "group": "国际频道",
+        "url": "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ABCNewsLive10.us@SD",
+          "tvg-logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 5.54,
+        "checked": "2026-12-08T13:44:49.507042+00:00",
+        "stale": false
+      }
+    ],
+    "TalkTV": [
+      {
+        "name": "TalkTV",
+        "group": "英国频道",
+        "url": "https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "TalkTV.uk@SD",
+          "tvg-logo": "https://i.imgur.com/KxHWpQB.png"
+        },
+        "width": 960,
+        "height": 540,
+        "seconds": 3.53,
+        "checked": "2026-12-07T19:55:55.513511+00:00",
+        "stale": true
+      }
+    ],
+    "Euronews Greek": [
+      {
+        "name": "Euronews Greek",
+        "group": "国际频道",
+        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsGreek.fr@SD",
+          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
+        },
+        "width": 428,
+        "height": 240,
+        "seconds": 12.95,
+        "checked": "2026-12-08T13:45:25.202622+00:00",
+        "stale": false
+      }
+    ],
+    "湖北卫视": [
+      {
+        "name": "湖北卫视",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=湖北卫视",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "湖北卫视",
+          "tvg-name": "湖北卫视",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 2.96,
+        "checked": "2026-12-08T13:43:51.784923+00:00",
+        "stale": false
+      }
+    ],
+    "Bread TV": [
+      {
+        "name": "Bread TV",
+        "group": "国内地方台",
+        "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "BreadTV.cn@SD",
+          "tvg-logo": "https://bread-tv.com/uploads/allimg/241202/9_1836542371.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 3.6,
+        "checked": "2026-12-08T13:44:09.411063+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-Golf & Tennis": [
+      {
+        "name": "CCTV-Golf & Tennis",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVGolfTennis.cn@HD",
+          "tvg-logo": "https://i.imgur.com/iqJJTmH.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 2.21,
+        "checked": "2026-12-08T13:44:10.082124+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-12": [
+      {
+        "name": "CCTV-12",
+        "group": "央视频道",
+        "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV12.cn@SD",
+          "tvg-logo": "https://i.imgur.com/3yTuiOM.png"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 0.57,
+        "checked": "2026-12-08T13:43:34.509065+00:00",
+        "stale": false
+      },
+      {
+        "name": "CCTV-12",
+        "group": "央视频道",
+        "url": "http://101.35.240.114:88/live.php?id=CCTV12",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTV12",
+          "tvg-name": "CCTV12",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 6.22,
+        "checked": "2026-12-08T13:43:33.114276+00:00",
+        "stale": false
+      }
+    ],
+    "Harbin Comprehensive News Channel": [
+      {
+        "name": "Harbin Comprehensive News Channel",
+        "group": "国内地方台",
+        "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "HarbinComprehensiveNewsChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg"
+        },
+        "width": 640,
+        "height": 480,
+        "seconds": 6.51,
+        "checked": "2026-12-08T13:44:26.531972+00:00",
+        "stale": false
+      }
+    ],
+    "Pet Club TV": [
+      {
+        "name": "Pet Club TV",
+        "group": "港澳频道",
+        "url": "https://petclub-samsungaus.amagi.tv/playlist.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "PetClubTV.hk@SD",
+          "tvg-logo": "https://i.imgur.com/ykPNNwQ.png"
+        },
+        "width": 640,
+        "height": 360,
+        "seconds": 5.35,
+        "checked": "2026-12-08T13:44:41.292534+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews Russian": [
+      {
+        "name": "Euronews Russian",
+        "group": "国际频道",
+        "url": "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "EuronewsRussian.fr@SD",
+          "tvg-logo": "https://i.imgur.com/8t9mdg9.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 7.38,
+        "checked": "2026-12-08T13:45:21.142232+00:00",
+        "stale": false
+      }
+    ],
+    "Chifeng Comprehensive News Chanel": [
+      {
+        "name": "Chifeng Comprehensive News Chanel",
+        "group": "国内地方台",
+        "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "ChifengComprehensiveNewsChanel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 4.49,
+        "checked": "2026-12-08T13:44:16.724594+00:00",
+        "stale": false
+      }
+    ],
+    "Dongguan Comprehensive News Channel": [
+      {
+        "name": "Dongguan Comprehensive News Channel",
+        "group": "国内地方台",
+        "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "DongguanComprehensiveNewsChannel.cn@SD",
+          "tvg-logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg"
+        },
+        "width": 1280,
+        "height": 720,
+        "seconds": 3.23,
+        "checked": "2026-12-08T13:44:18.877172+00:00",
+        "stale": false
+      }
+    ],
+    "Al Jazeera Mubasher": [
+      {
+        "name": "Al Jazeera Mubasher",
+        "group": "国际频道",
+        "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "AlJazeeraMubasher.qa@SD",
+          "tvg-logo": "https://i.imgur.com/X80DQvF.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 6.22,
+        "checked": "2026-12-08T13:44:55.465167+00:00",
+        "stale": false
+      }
+    ],
+    "Euronews": [
+      {
+        "name": "Euronews",
+        "group": "国际频道",
+        "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "Euronews.pl@FAST",
+          "tvg-logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg"
+        },
+        "width": 428,
+        "height": 240,
+        "seconds": 12.31,
+        "checked": "2026-12-08T13:45:21.950141+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-Health": [
+      {
+        "name": "CCTV-Health",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVHealth.cn@HD",
+          "tvg-logo": "https://i.imgur.com/AzpRtCz.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.58,
+        "checked": "2026-12-08T13:44:09.964257+00:00",
+        "stale": false
+      }
+    ],
+    "Sky News Extra 2 (540p) [Not 24/7]": [
+      {
+        "name": "Sky News Extra 2 (540p) [Not 24/7]",
+        "group": "国际频道",
+        "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "SkyNewsExtra2.au@SD",
+          "tvg-logo": "https://i.imgur.com/ZsPb8nL.png"
+        },
+        "width": 1024,
+        "height": 576,
+        "seconds": 6.17,
+        "checked": "2026-12-08T13:45:13.708886+00:00",
+        "stale": false
+      }
+    ],
+    "重庆卫视": [
+      {
+        "name": "重庆卫视",
+        "group": "省级卫视",
+        "url": "http://101.35.240.114:88/live.php?id=重庆卫视",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "重庆卫视",
+          "tvg-name": "重庆卫视",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 1.03,
+        "checked": "2026-12-08T13:43:51.668333+00:00",
+        "stale": false
+      }
+    ],
+    "深圳卫视4K": [
+      {
+        "name": "深圳卫视4K",
+        "group": "超高清频道",
+        "url": "http://101.35.240.114:88/live.php?id=深圳卫视4K",
+        "ua": "AptvPlayer-UA",
+        "referer": "",
+        "meta": {
+          "tvg-id": "深圳卫视4K",
+          "tvg-name": "深圳卫视",
+          "catchup": "append",
+          "catchup-source": "?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
+        },
+        "width": 3840,
+        "height": 2160,
+        "seconds": 8.23,
+        "checked": "2026-12-08T13:43:46.164383+00:00",
+        "stale": false
+      }
+    ],
+    "Anhui TV": [
+      {
+        "name": "Anhui TV",
+        "group": "国内地方台",
+        "url": "https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "AnhuiTV.cn@SD",
+          "tvg-logo": "https://i.imgur.com/gDn101f.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 4.92,
+        "checked": "2026-12-08T13:44:10.031971+00:00",
+        "stale": false
+      }
+    ],
+    "CCTV-The First Theater": [
+      {
+        "name": "CCTV-The First Theater",
+        "group": "国内地方台",
+        "url": "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+        "ua": "",
+        "referer": "",
+        "meta": {
+          "tvg-id": "CCTVTheFirstTheater.cn@HD",
+          "tvg-logo": "https://i.imgur.com/eFxD3hq.png"
+        },
+        "width": 1920,
+        "height": 1080,
+        "seconds": 0.59,
+        "checked": "2026-12-08T13:44:10.621110+00:00",
+        "stale": false
       }
     ]
   }
