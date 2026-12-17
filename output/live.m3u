@@ -45,6 +45,8 @@ http://101.35.240.114:88/live.php?id=CCTV12
 http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-13 备用1
 http://101.35.240.114:88/live.php?id=CCTV13
+#EXTINF:-1 tvg-id="CCTV13.cn@HD" tvg-name="CCTV-13" tvg-logo="https://i.imgur.com/6MTar6J.png" group-title="备用线路",CCTV-13 备用2
+http://go.bkpcp.top/mg/cctv13
 #EXTINF:-1 tvg-id="CCTV14.cn@HD" tvg-name="CCTV-14" tvg-logo="https://i.imgur.com/c5SXW7i.png" group-title="央视频道",CCTV-14
 http://74.91.26.218:82/live/cctv14hd.m3u8
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="备用线路" http-user-agent="AptvPlayer-UA",CCTV-14 备用1
@@ -123,7 +125,7 @@ https://livealone302.iqilu.com/iqilu/qlpdhjOF03kn.m3u8
 https://mediaserver.abnvideos.com/streams/abnchina.m3u8
 #EXTINF:-1 tvg-id="AndoTV.cn@SD" tvg-name="Ando TV" tvg-logo="https://i.imgur.com/EpTsFVu.png" group-title="国内地方台",Ando TV
 http://play.kankanlive.com/live/1711956137852982.m3u8
-#EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-name="Angel TV Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="待复核",Angel TV Chinese（待复核）
+#EXTINF:-1 tvg-id="AngelTV.in@Chinese" tvg-name="Angel TV Chinese" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="国内地方台",Angel TV Chinese
 https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AnhuiTV.cn@SD" tvg-name="Anhui TV" tvg-logo="https://i.imgur.com/gDn101f.png" group-title="国内地方台",Anhui TV
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
@@ -191,7 +193,7 @@ https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 https://stream.hrbtv.net/yspd/playlist.m3u8
 #EXTINF:-1 tvg-id="HebeiTV.cn@SD" tvg-name="Hebei TV" tvg-logo="https://i.imgur.com/Z5Ppzbi.png" group-title="国内地方台",Hebei TV
 https://event.pull.hebtv.com/live/live101.m3u8
-#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-name="Hunan Economy Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="国内地方台",Hunan Economy Channel
+#EXTINF:-1 tvg-id="HunanEconomyChannel.cn@SD" tvg-name="Hunan Economy Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnjs.jpg" group-title="待复核",Hunan Economy Channel（待复核）
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn@SD" tvg-name="Hunan Entertainment Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="国内地方台",Hunan Entertainment Channel
 http://192.151.150.154/live/hnyl.m3u8
@@ -245,13 +247,13 @@ https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d
 https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@Arabic" tvg-name="Al Jazeera" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="国际频道",Al Jazeera
 https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
-#EXTINF:-1 tvg-id="AlJazeera2.qa@HD" tvg-name="Al Jazeera 2" tvg-logo="https://i.imgur.com/miq8O1Q.png" group-title="待复核",Al Jazeera 2（待复核）
+#EXTINF:-1 tvg-id="AlJazeera2.qa@HD" tvg-name="Al Jazeera 2" tvg-logo="https://i.imgur.com/miq8O1Q.png" group-title="国际频道",Al Jazeera 2
 https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@English" tvg-name="Al Jazeera English" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="国际频道",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" tvg-name="Al Jazeera Mubasher" tvg-logo="https://i.imgur.com/X80DQvF.png" group-title="国际频道",Al Jazeera Mubasher
 https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
-#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24" tvg-logo="https://i.imgur.com/LMCcIZ2.png" group-title="待复核",Al Jazeera Mubasher 24（待复核）
+#EXTINF:-1 tvg-id="AlJazeeraMubasher24.qa@SD" tvg-name="Al Jazeera Mubasher 24" tvg-logo="https://i.imgur.com/LMCcIZ2.png" group-title="国际频道",Al Jazeera Mubasher 24
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasherBroadcast2.qa@SD" tvg-name="Al Jazeera Mubasher Broadcast 2" tvg-logo="https://i.imgur.com/nJmi6G6.png" group-title="国际频道",Al Jazeera Mubasher Broadcast 2
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
@@ -279,11 +281,11 @@ https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1 tvg-id="CNAInternational.sg@SD" tvg-name="CNA International" tvg-logo="https://i.imgur.com/xWglicB.png" group-title="待复核",CNA International（待复核）
 https://freem3u.xyz/api/live/play.m3u8?vid=112
-#EXTINF:-1 tvg-id="DW.de@Arabic" tvg-name="DW Arabic" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="待复核",DW Arabic（待复核）
+#EXTINF:-1 tvg-id="DW.de@Arabic" tvg-name="DW Arabic" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="国际频道",DW Arabic
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 #EXTINF:-1 tvg-id="DW.de@Espanol" tvg-name="DW Espanol" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="国际频道",DW Espanol
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 tvg-id="DW.de@Russian" tvg-name="DW Russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="待复核",DW Russian（待复核）
+#EXTINF:-1 tvg-id="DW.de@Russian" tvg-name="DW Russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="国际频道",DW Russian
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-name="Euronews" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" group-title="国际频道",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
@@ -303,7 +305,7 @@ https://jmp2.uk/plu-6639d7d4b18d700008da5316.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsHungarian.fr@SD" tvg-name="Euronews Hungarian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Hungarian
 https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/index.m3u8
-#EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" tvg-name="Euronews Italian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Italian
+#EXTINF:-1 tvg-id="EuronewsItalian.fr@SD" tvg-name="Euronews Italian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="待复核",Euronews Italian（待复核）
 https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="EuronewsPortuguese.fr@SD" tvg-name="Euronews Portuguese" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Portuguese
 https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
@@ -315,7 +317,7 @@ https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 #EXTINF:-1 tvg-id="EuronewsSpanish.fr@SD" tvg-name="Euronews Spanish" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="国际频道",Euronews Spanish
 https://iptv.bitred.cl/euronews/index.m3u8
-#EXTINF:-1 tvg-id="France24.fr@French" tvg-name="France 24" tvg-logo="https://i.imgur.com/u8N6uoj.png" group-title="待复核",France 24（待复核）
+#EXTINF:-1 tvg-id="France24.fr@French" tvg-name="France 24" tvg-logo="https://i.imgur.com/u8N6uoj.png" group-title="国际频道",France 24
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
 #EXTINF:-1 tvg-id="France24.fr@Arabic" tvg-name="France 24 Arabic" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="国际频道",France 24 Arabic
 https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8
@@ -347,7 +349,7 @@ https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
 #EXTINF:-1 tvg-id="SkyNewsExtra3.au@SD" tvg-name="Sky News Extra 3" tvg-logo="https://i.imgur.com/ZsPb8nL.png" group-title="国际频道",Sky News Extra 3
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
-#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="待复核",TRT World（待复核）
+#EXTINF:-1 tvg-id="TRTWorld.tr@SD" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="国际频道",TRT World
 https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr@HD" tvg-name="TRT World HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="国际频道",TRT World HD
 https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
