@@ -1,17 +1,25 @@
 {
-  "updated": "2026-12-18T19:30:24.163146+00:00",
-  "tested": 221,
-  "live_channels": 38,
-  "replay_sample_pass": 3,
+  "updated": "2026-12-19T01:42:17.784754+00:00",
+  "tested": 211,
+  "live_channels": 55,
+  "replay_sample_pass": 24,
   "errors": [],
   "channels": [
     {
       "name": "CCTV-1",
       "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 4.41
+    },
+    {
+      "name": "CCTV-2",
+      "group": "央视频道",
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 7.0
+      "latency": 3.34
     },
     {
       "name": "CCTV-3",
@@ -19,7 +27,7 @@
       "source": "APTV",
       "height": 720,
       "replay": true,
-      "latency": 5.05
+      "latency": 4.14
     },
     {
       "name": "CCTV-4",
@@ -27,7 +35,7 @@
       "source": "APTV",
       "height": 720,
       "replay": true,
-      "latency": 3.11
+      "latency": 2.78
     },
     {
       "name": "CCTV-5",
@@ -35,31 +43,103 @@
       "source": "APTV",
       "height": 720,
       "replay": true,
-      "latency": 3.01
+      "latency": 3.04
+    },
+    {
+      "name": "CCTV-5+",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 2.82
+    },
+    {
+      "name": "CCTV-6",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 2.98
+    },
+    {
+      "name": "CCTV-7",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 2.85
+    },
+    {
+      "name": "CCTV-8",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 4.09
     },
     {
       "name": "CCTV-9",
       "group": "央视频道",
-      "source": "itvlist",
-      "height": 1080,
-      "replay": false,
-      "latency": 9.29
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.6
     },
     {
       "name": "CCTV-10",
       "group": "央视频道",
-      "source": "itvlist",
-      "height": 1080,
-      "replay": false,
-      "latency": 7.0
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.08
+    },
+    {
+      "name": "CCTV-11",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 2.77
+    },
+    {
+      "name": "CCTV-12",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 5.12
+    },
+    {
+      "name": "CCTV-13",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 2.96
+    },
+    {
+      "name": "CCTV-14",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.17
+    },
+    {
+      "name": "CCTV-15",
+      "group": "央视频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 2.86
     },
     {
       "name": "CCTV-17",
       "group": "央视频道",
-      "source": "itvlist",
-      "height": 1080,
-      "replay": false,
-      "latency": 7.55
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.11
     },
     {
       "name": "CGTN",
@@ -67,7 +147,7 @@
       "source": "APTV",
       "height": 1080,
       "replay": false,
-      "latency": 0.95
+      "latency": 1.88
     },
     {
       "name": "翡翠台",
@@ -75,15 +155,31 @@
       "source": "itvlist",
       "height": 576,
       "replay": false,
-      "latency": 4.37
+      "latency": 6.96
+    },
+    {
+      "name": "凤凰资讯",
+      "group": "港澳频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 1.8
     },
     {
       "name": "凤凰中文",
       "group": "港澳频道",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 1.47
+    },
+    {
+      "name": "湖南卫视",
+      "group": "省级卫视",
       "source": "itvlist",
-      "height": 576,
+      "height": 1080,
       "replay": false,
-      "latency": 11.26
+      "latency": 2.21
     },
     {
       "name": "北京卫视",
@@ -91,7 +187,7 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 11.86
+      "latency": 2.3
     },
     {
       "name": "深圳卫视",
@@ -99,7 +195,7 @@
       "source": "APTV",
       "height": 1080,
       "replay": false,
-      "latency": 0.95
+      "latency": 1.01
     },
     {
       "name": "浙江卫视",
@@ -107,31 +203,63 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 11.59
+      "latency": 2.25
+    },
+    {
+      "name": "江苏卫视",
+      "group": "省级卫视",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.03
     },
     {
       "name": "陕西卫视",
       "group": "省级卫视",
-      "source": "itvlist",
-      "height": 1080,
-      "replay": false,
-      "latency": 3.64
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.21
+    },
+    {
+      "name": "湖北卫视",
+      "group": "省级卫视",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.14
     },
     {
       "name": "内蒙古卫视",
       "group": "省级卫视",
       "source": "itvlist",
-      "height": 1080,
+      "height": 576,
       "replay": false,
-      "latency": 2.99
+      "latency": 2.72
     },
     {
       "name": "江西卫视",
       "group": "省级卫视",
-      "source": "itvlist",
-      "height": 1080,
-      "replay": false,
-      "latency": 5.04
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.12
+    },
+    {
+      "name": "广东卫视",
+      "group": "省级卫视",
+      "source": "APTV",
+      "height": 480,
+      "replay": true,
+      "latency": 2.73
+    },
+    {
+      "name": "东方卫视",
+      "group": "省级卫视",
+      "source": "APTV",
+      "height": 720,
+      "replay": true,
+      "latency": 3.06
     },
     {
       "name": "西藏卫视",
@@ -139,7 +267,7 @@
       "source": "itvlist",
       "height": 576,
       "replay": false,
-      "latency": 2.02
+      "latency": 2.65
     },
     {
       "name": "新疆卫视",
@@ -147,7 +275,7 @@
       "source": "itvlist",
       "height": 576,
       "replay": false,
-      "latency": 1.99
+      "latency": 1.74
     },
     {
       "name": "青海卫视",
@@ -155,7 +283,15 @@
       "source": "itvlist",
       "height": 576,
       "replay": false,
-      "latency": 6.62
+      "latency": 2.06
+    },
+    {
+      "name": "东南卫视",
+      "group": "省级卫视",
+      "source": "itvlist",
+      "height": 1080,
+      "replay": false,
+      "latency": 2.95
     },
     {
       "name": "吉林卫视",
@@ -163,7 +299,15 @@
       "source": "itvlist",
       "height": 576,
       "replay": false,
-      "latency": 2.03
+      "latency": 2.82
+    },
+    {
+      "name": "四川卫视",
+      "group": "省级卫视",
+      "source": "itvlist",
+      "height": 576,
+      "replay": false,
+      "latency": 1.61
     },
     {
       "name": "天津卫视",
@@ -171,7 +315,15 @@
       "source": "APTV",
       "height": 1080,
       "replay": false,
-      "latency": 0.93
+      "latency": 1.06
+    },
+    {
+      "name": "安徽卫视",
+      "group": "省级卫视",
+      "source": "itvlist",
+      "height": 1080,
+      "replay": false,
+      "latency": 2.16
     },
     {
       "name": "山东卫视",
@@ -179,7 +331,7 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 2.55
+      "latency": 3.59
     },
     {
       "name": "山西卫视",
@@ -187,7 +339,7 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 3.86
+      "latency": 3.0
     },
     {
       "name": "河北卫视",
@@ -195,7 +347,7 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 9.57
+      "latency": 2.24
     },
     {
       "name": "河南卫视",
@@ -203,15 +355,7 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 2.58
-    },
-    {
-      "name": "甘肃卫视",
-      "group": "省级卫视",
-      "source": "itvlist",
-      "height": 576,
-      "replay": false,
-      "latency": 2.05
+      "latency": 2.72
     },
     {
       "name": "贵州卫视",
@@ -219,15 +363,15 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 2.26
+      "latency": 3.12
     },
     {
       "name": "重庆卫视",
       "group": "省级卫视",
-      "source": "itvlist",
-      "height": 576,
+      "source": "APTV",
+      "height": 2160,
       "replay": false,
-      "latency": 2.21
+      "latency": 4.19
     },
     {
       "name": "黑龙江卫视",
@@ -235,7 +379,7 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 2.69
+      "latency": 2.75
     },
     {
       "name": "海南卫视",
@@ -243,7 +387,7 @@
       "source": "itvlist",
       "height": 1080,
       "replay": false,
-      "latency": 2.84
+      "latency": 8.52
     },
     {
       "name": "宁夏卫视",
@@ -251,23 +395,15 @@
       "source": "itvlist",
       "height": 576,
       "replay": false,
-      "latency": 3.31
+      "latency": 1.96
     },
     {
       "name": "广西卫视",
       "group": "省级卫视",
       "source": "itvlist",
-      "height": 576,
+      "height": 1080,
       "replay": false,
-      "latency": 2.05
-    },
-    {
-      "name": "云南卫视",
-      "group": "省级卫视",
-      "source": "itvlist",
-      "height": 576,
-      "replay": false,
-      "latency": 2.2
+      "latency": 10.17
     },
     {
       "name": "厦门卫视",
@@ -275,15 +411,15 @@
       "source": "itvlist",
       "height": 576,
       "replay": false,
-      "latency": 2.01
+      "latency": 1.87
     },
     {
-      "name": "山东体育休闲",
-      "group": "山东频道",
+      "name": "云南卫视",
+      "group": "省级卫视",
       "source": "itvlist",
-      "height": 1080,
+      "height": 576,
       "replay": false,
-      "latency": 7.07
+      "latency": 2.23
     },
     {
       "name": "Al Jazeera English",
@@ -291,7 +427,7 @@
       "source": "补充",
       "height": 1080,
       "replay": false,
-      "latency": 7.03
+      "latency": 11.55
     },
     {
       "name": "Sky News",
@@ -299,7 +435,7 @@
       "source": "补充",
       "height": 576,
       "replay": false,
-      "latency": 2.07
+      "latency": 3.04
     },
     {
       "name": "TRT World",
@@ -307,7 +443,7 @@
       "source": "补充",
       "height": 1440,
       "replay": false,
-      "latency": 6.3
+      "latency": 7.18
     }
   ]
 }
