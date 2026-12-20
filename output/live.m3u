@@ -71,7 +71,7 @@ http://101.35.240.114:88/live.php?id=湖南卫视4K
 https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="超高清频道" http-user-agent="AptvPlayer-UA",贵州卫视4K
 http://101.35.240.114:88/live.php?id=贵州卫视4K
-#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="超高清频道" http-user-agent="AptvPlayer-UA",重庆卫视4K
+#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="待复核" http-user-agent="AptvPlayer-UA",重庆卫视4K（待复核）
 http://101.35.240.114:88/live.php?id=重庆卫视4K
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",东方卫视
 http://101.35.240.114:88/live.php?id=东方卫视
@@ -79,9 +79,9 @@ http://101.35.240.114:88/live.php?id=东方卫视
 http://101.35.240.114:88/live.php?id=五星体育
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="iPhone",凤凰中文
 http://101.35.240.114:88/phenix.php?id=fhzw
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="iPhone",凤凰资讯
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="待复核" http-user-agent="iPhone",凤凰资讯（待复核）
 http://101.35.240.114:88/phenix.php?id=fhzx
-#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="待复核" http-user-agent="iPhone",凤凰香港（待复核）
+#EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="iPhone",凤凰香港
 http://101.35.240.114:88/phenix.php?id=fhhk
 #EXTINF:-1 tvg-id="BeijingSatelliteTV.cn@HD" tvg-name="北京卫视" tvg-logo="https://i.imgur.com/vsktAez.png" group-title="省级卫视",北京卫视
 http://go.bkpcp.top/mg/bjws
@@ -103,9 +103,9 @@ http://101.35.240.114:88/live.php?id=湖北卫视
 http://101.35.240.114:88/live.php?id=西藏卫视
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",贵州卫视
 http://101.35.240.114:88/live.php?id=贵州卫视
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="待复核" http-user-agent="AptvPlayer-UA",重庆卫视（待复核）
 http://101.35.240.114:88/live.php?id=重庆卫视
-#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",重温经典
+#EXTINF:-1 tvg-id="重温经典" tvg-name="重温经典" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="待复核" http-user-agent="AptvPlayer-UA",重温经典（待复核）
 http://101.35.240.114:88/live.php?id=重温经典
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="省级卫视" http-user-agent="AptvPlayer-UA",陕西卫视
 http://101.35.240.114:88/live.php?id=陕西卫视
@@ -169,7 +169,7 @@ http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVWorldGeography.cn@SD" tvg-name="CCTV-World Geography SD" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="国内地方台",CCTV-World Geography SD
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="CETV-3" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="待复核",CETV-3（待复核）
+#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="CETV-3" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="国内地方台",CETV-3
 http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}" group-title="国内地方台",CGTN纪录
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
@@ -207,7 +207,7 @@ https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 http://192.151.150.154/live/hnyl.m3u8
 #EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-name="Hunan TV" tvg-logo="https://parco-zh.github.io/demo/HNWS.png" group-title="国内地方台",Hunan TV
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="国内地方台",Jingmen Comprehensive News Channel
+#EXTINF:-1 tvg-id="JingmenComprehensiveNewsChannel.cn@SD" tvg-name="Jingmen Comprehensive News Channel" tvg-logo="https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg" group-title="待复核",Jingmen Comprehensive News Channel（待复核）
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-id="KangbaTV.cn@SD" tvg-name="Kangba TV" tvg-logo="https://www.tvchinese.net/uploads/tv/kangbatv.jpg" group-title="国内地方台",Kangba TV
 http://110.185.237.164:8888/hls/30/index.m3u8
@@ -219,7 +219,7 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
 #EXTINF:-1 tvg-id="PetClubTV.hk@SD" tvg-name="Pet Club TV" tvg-logo="https://i.imgur.com/ykPNNwQ.png" group-title="港澳频道",Pet Club TV
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31 (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="港澳频道",RTHK TV 31 (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="RTHKTV31.hk@SD" tvg-name="RTHK TV 31 (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/kf818kM.png" group-title="待复核",RTHK TV 31 (1080p) [Geo-blocked]（待复核）
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 tvg-id="BBCNewsPashto.uk@HD" tvg-name="BBC News Pashto" tvg-logo="https://static.files.bbci.co.uk/ws/simorgh-assets/public/pashto/images/metadata/poster-1024x576.png" group-title="英国频道",BBC News Pashto
 https://vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_afghan_tv/pc_hd_abr_v2.mpd
@@ -297,7 +297,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=112
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 #EXTINF:-1 tvg-id="DW.de@Espanol" tvg-name="DW Espanol" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="待复核",DW Espanol（待复核）
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
-#EXTINF:-1 tvg-id="DW.de@Russian" tvg-name="DW Russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="待复核",DW Russian（待复核）
+#EXTINF:-1 tvg-id="DW.de@Russian" tvg-name="DW Russian" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="国际频道",DW Russian
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 tvg-id="Euronews.pl@FAST" tvg-name="Euronews" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/bc84c3b7-6008-4ee3-8f6a-e4bb4365f082-width200-quality90.jpeg" group-title="国际频道",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
@@ -343,7 +343,7 @@ https://cdn.pishow.tv/ott/live/455/master.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=106
 #EXTINF:-1 tvg-id="RadioUnoTacna.pe@SD" tvg-name="Radio Uno Tacna" tvg-logo="https://i.imgur.com/PswowQP.png" group-title="国际频道",Radio Uno Tacna
 https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8
-#EXTINF:-1 tvg-id="SABCNews.za@SD" tvg-name="SABC News (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/liLta8j.png" group-title="待复核",SABC News (720p) [Geo-blocked]（待复核）
+#EXTINF:-1 tvg-id="SABCNews.za@SD" tvg-name="SABC News (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/liLta8j.png" group-title="国际频道",SABC News (720p) [Geo-blocked]
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/master.m3u8
 #EXTINF:-1 tvg-id="SkyNews.ie@SD" tvg-name="Sky News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1404.png" group-title="国际频道",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
